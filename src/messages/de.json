@@ -33,9 +33,30 @@
     "faqTitle": "Kruittoren: Häufige Fragen",
     "faqLead": "Kurze Antworten zum mittelalterlichen Pulverturm von Nijmegen.",
     "faqItems": [
-      { "q": "Was ist der Kruittoren?", "a": "Der Kruittoren ist ein runder mittelalterlicher Turm aus der Zeit um 1425, gebaut zur Lagerung von Schießpulver als Teil der Stadtverteidigung von Nijmegen. Er ist als Rijksmonument geschützt und das berühmteste Denkmal des Kronenburgerparks." },
-      { "q": "Warum wurde der Kruittoren rund gebaut?", "a": "Ein rundes Profil hat keine verwundbaren Ecken und lenkt Kanonenkugeln besser ab als flache Mauern. Runde Bauweisen wurden ab dem Aufkommen des Geschützes zum Standard." },
-      { "q": "Muss ich Eintritt zahlen, um den Kruittoren zu sehen?", "a": "Nein. Der Turm steht im Kronenburgerpark, einem öffentlichen Park, der kostenlos und rund um die Uhr zugänglich ist." }
+      {
+        "q": "Was ist der Kruittoren?",
+        "a": "Der Kruittoren ist ein runder mittelalterlicher Turm aus der Zeit um 1425, gebaut zur Lagerung von Schießpulver als Teil der Stadtverteidigung von Nijmegen. Er ist als Rijksmonument geschützt und das berühmteste Denkmal des Kronenburgerparks."
+      },
+      {
+        "q": "Warum wurde der Kruittoren rund gebaut?",
+        "a": "Ein rundes Profil hat keine verwundbaren Ecken und lenkt Kanonenkugeln besser ab als flache Mauern. Runde Bauweisen wurden ab dem Aufkommen des Geschützes zum Standard."
+      },
+      {
+        "q": "Muss ich Eintritt zahlen, um den Kruittoren zu sehen?",
+        "a": "Nein. Der Turm steht im Kronenburgerpark, einem öffentlichen Park, der kostenlos und rund um die Uhr zugänglich ist."
+      },
+      {
+        "q": "Von wo sehe ich den ganzen Turm?",
+        "a": "Beginne am Teichweg und tritt ein Stück zurück, bis Rundturm und ein Abschnitt der Stadtmauer zusammen zu sehen sind."
+      },
+      {
+        "q": "Wie komme ich vom Bahnhof Nijmegen zum Turm?",
+        "a": "Gehe zum Kronenburgersingel ins Parkgelände und folge dem Teichweg bis zum Rundturm."
+      },
+      {
+        "q": "Wohin kann ich nach dem Turm weiterlaufen?",
+        "a": "Verlasse den Park Richtung Joris Ivensplein und gehe die Lange Hezelstraat hinauf zum Grote Markt."
+      }
     ],
     "backTitle": "Den ganzen Park entdecken",
     "backText": "Der komplette Reiseführer zum Kronenburgerpark — Geschichte, Wege, Tiere, Parken und mehr.",
@@ -71,10 +92,30 @@
     "faqTitle": "Altstadt Nijmegen: Häufige Fragen",
     "faqLead": "Kurze Antworten zur Altstadt und ihrer Lage zum Kronenburgerpark.",
     "faqItems": [
-      { "q": "Wie weit ist die Altstadt vom Kronenburgerpark entfernt?", "a": "Etwa 10 Gehminuten (800–900 m). Folgen Sie der Kronenburgersingel nach Osten Richtung Zentrum; der Grote Markt ist gut beschildert." },
-      { "q": "Was sind die wichtigsten Sehenswürdigkeiten der Altstadt?", "a": "Grote Markt, Sint Stevenskerk, das Valkhof mit Museum Het Valkhof, die Waalkade an der Waal und natürlich der Kronenburgerpark mit dem Kruittoren." },
-      { "q": "Ist die Altstadt von Nijmegen kostenlos zugänglich?", "a": "Ja, die Straßen, Plätze und Parks sind öffentlich und kostenlos zugänglich. Nur für einzelne Museen, wie Museum Het Valkhof, wird ein Eintritt erhoben." },
-      { "q": "Lohnt sich die Altstadt auch für Parkbesucher?", "a": "Ja. Der Kronenburgerpark liegt am Rand der Altstadt, sodass ein kurzer Spaziergang den Besuch um Kirchen, Markt und Flussufer ergänzt." }
+      {
+        "q": "Wie weit ist die Altstadt vom Kronenburgerpark entfernt?",
+        "a": "Etwa 10 Gehminuten (800–900 m). Folgen Sie der Kronenburgersingel nach Osten Richtung Zentrum; der Grote Markt ist gut beschildert."
+      },
+      {
+        "q": "Was sind die wichtigsten Sehenswürdigkeiten der Altstadt?",
+        "a": "Grote Markt, Sint Stevenskerk, das Valkhof mit Museum Het Valkhof, die Waalkade an der Waal und natürlich der Kronenburgerpark mit dem Kruittoren."
+      },
+      {
+        "q": "Ist die Altstadt von Nijmegen kostenlos zugänglich?",
+        "a": "Ja, die Straßen, Plätze und Parks sind öffentlich und kostenlos zugänglich. Nur für einzelne Museen, wie Museum Het Valkhof, wird ein Eintritt erhoben."
+      },
+      {
+        "q": "Lohnt sich die Altstadt auch für Parkbesucher?",
+        "a": "Ja. Der Kronenburgerpark liegt am Rand der Altstadt, sodass ein kurzer Spaziergang den Besuch um Kirchen, Markt und Flussufer ergänzt."
+      },
+      {
+        "q": "Welche Richtung ist auf der Lange Hezelstraat bergauf?",
+        "a": "Vom Hezelpoort gehst du bergauf zum Grote Markt. In Gegenrichtung führt die Straße hinunter zum Kronenburgerpark."
+      },
+      {
+        "q": "Wie komme ich nach dem Grote Markt zu den Museen?",
+        "a": "Gehe über die Burchtstraat zum Kelfkensbos. Dort liegen das Valkhof Museum und der Zugang zum Valkhofpark."
+      }
     ],
     "relatedTitle": "Weitere Guides",
     "backTitle": "Zurück zum Kronenburgerpark",
@@ -112,9 +153,30 @@
     "faqTitle": "Sehenswürdigkeiten Nijmegen: Häufige Fragen",
     "faqLead": "Kurze Antworten zu den wichtigsten Sehenswürdigkeiten der Stadt.",
     "faqItems": [
-      { "q": "Was ist die bekannteste Sehenswürdigkeit in Nijmegen?", "a": "Der Kronenburgerpark mit dem runden Kruittoren (c. 1425) ist eines der Wahrzeichen. Daneben gelten Grote Markt, Sint Stevenskerk und das Valkhof als Highlights." },
-      { "q": "Sind die Sehenswürdigkeiten kostenlos?", "a": "Plätze, Kirchen von außen und Parks sind kostenlos zugänglich. Museen wie Het Valkhof erheben einen Eintritt." },
-      { "q": "Wie viel Zeit braucht man für Nijmegen?", "a": "Für die zentralen Sehenswürdigkeiten reichen ein halber bis ein voller Tag; für Park, Altstadt und Waalkade planen Sie etwa 3–4 Stunden." }
+      {
+        "q": "Was ist die bekannteste Sehenswürdigkeit in Nijmegen?",
+        "a": "Der Kronenburgerpark mit dem runden Kruittoren (c. 1425) ist eines der Wahrzeichen. Daneben gelten Grote Markt, Sint Stevenskerk und das Valkhof als Highlights."
+      },
+      {
+        "q": "Sind die Sehenswürdigkeiten kostenlos?",
+        "a": "Plätze, Kirchen von außen und Parks sind kostenlos zugänglich. Museen wie Het Valkhof erheben einen Eintritt."
+      },
+      {
+        "q": "Wie viel Zeit braucht man für Nijmegen?",
+        "a": "Für die zentralen Sehenswürdigkeiten reichen ein halber bis ein voller Tag; für Park, Altstadt und Waalkade planen Sie etwa 3–4 Stunden."
+      },
+      {
+        "q": "Welcher Rundgang eignet sich für den ersten Besuch?",
+        "a": "Starte am Bahnhof, gehe durch den Kronenburgerpark und über die Lange Hezelstraat zum Grote Markt. Wenn du noch Zeit hast, gehe weiter zum Valkhofpark."
+      },
+      {
+        "q": "Welches Ziel eignet sich bei Regen?",
+        "a": "Plane eine Ausstellung im Valkhof Museum am Kelfkensbos ein. Für die Galerien buchst du ein Zeitfenster."
+      },
+      {
+        "q": "Wie komme ich vom Valkhofpark hinunter zur Waalkade?",
+        "a": "Gehe zu den Veerpoorttrappen. Dort führen eine Treppe und ein Aufzug hinunter zur Waalkade und zum Eingang von De Bastei."
+      }
     ],
     "relatedTitle": "Weitere Guides",
     "backTitle": "Zurück zum Kronenburgerpark",

@@ -103,6 +103,26 @@ const notices = {
   venue: localized('Check the event listing for doors, bag policy and late return transport.', 'Bekijk per evenement de opening van de deuren, het tassenbeleid en vervoer na afloop.', 'Prüfe Einlasszeit, Taschenregeln und Rückfahrt in der Veranstaltungsankündigung.', '以当场公告确认开门时间、包袋规定和散场后的返程。'),
 } as const;
 
+const practicalQuestions: Partial<Record<string, { question: Localized; answer: Localized }>> = {
+  stevenskerk: {
+    question: localized('Is the church wheelchair accessible?', 'Is de kerk rolstoeltoegankelijk?', 'Ist die Kirche rollstuhlgerecht?', '坐轮椅可以进教堂吗？'),
+    answer: localized('Use the wheelchair entrance to the right of the main entrance. The church has an accessible toilet. Tower visits use stairs.', 'Neem de rolstoelingang rechts van de hoofdingang. In de kerk is een aangepast toilet. De toren bereik je via trappen.', 'Der Rollstuhleingang liegt rechts vom Haupteingang. In der Kirche gibt es eine barrierefreie Toilette. Der Turm ist über Treppen zugänglich.', '轮椅入口在正门右侧，教堂内设无障碍洗手间。登塔需要走楼梯。'),
+  },
+  'valkhof-museum': {
+    question: localized('Do I need a ticket for the café?', 'Heb ik voor het café een ticket nodig?', 'Brauche ich eine Eintrittskarte für das Café?', '只去咖啡馆也要买门票吗？'),
+    answer: localized('The café and shop are open without a museum ticket. For the galleries, reserve a timed ticket and arrive for the start of your slot.', 'Het café en de winkel zijn zonder museumticket toegankelijk. Boek voor de zalen een tijdslot en kom op de gekozen aanvangstijd.', 'Café und Shop sind ohne Museumsticket zugänglich. Buche für die Ausstellungen ein Zeitfenster und komme zur gewählten Einlasszeit.', '咖啡馆和商店可直接进入。参观展厅要预约入场时段，按所选时间到馆。'),
+  },
+  'de-bastei': {
+    question: localized('Can I reach the museum without taking the Veerpoort steps?', 'Kan ik het museum bereiken zonder de Veerpoorttrappen?', 'Erreiche ich das Museum ohne die Veerpoorttreppe?', '可以绕开 Veerpoort 台阶到博物馆吗？'),
+    answer: localized('Take the lift beside the Veerpoort steps down to Waalkade. The museum also has lifts serving its exhibition floors and an accessible toilet in the entrance building.', 'Neem de lift bij de Veerpoorttrappen naar de Waalkade. In het museum zijn liften voor de tentoonstellingsverdiepingen en bij de entree is een aangepast toilet.', 'Nimm den Aufzug neben der Veerpoorttreppe zur Waalkade hinunter. Im Museum gibt es Aufzüge zu den Ausstellungsetagen und eine barrierefreie Toilette im Eingangsgebäude.', '搭 Veerpoort 台阶旁的电梯下到 Waalkade。馆内有电梯通往展厅楼层，入口楼设无障碍洗手间。'),
+  },
+};
+
+export function practicalQuestion(slug: string, locale: Locale) {
+  const item = practicalQuestions[slug];
+  return item && { question: item.question[locale], answer: item.answer[locale] };
+}
+
 export function visitGuide(place: Place, locale: Locale, fallbackHours: string) {
   const entry = facts[place.slug];
   const t = Object.fromEntries(Object.entries(copy).map(([key, value]) => [key, value[locale]])) as Record<keyof typeof copy, string>;

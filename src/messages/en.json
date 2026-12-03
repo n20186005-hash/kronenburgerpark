@@ -45,9 +45,30 @@
     "faqTitle": "Kruittoren FAQ",
     "faqLead": "Quick answers about Nijmegen's medieval powder tower.",
     "faqItems": [
-      { "q": "What is the Kruittoren?", "a": "The Kruittoren is a round medieval tower from around 1425, built to store gunpowder as part of Nijmegen's city defences. It is protected as a rijksmonument and is the most famous monument in Kronenburgerpark." },
-      { "q": "Why was the Kruittoren built round?", "a": "A circular profile has no vulnerable corners and deflects cannonballs more effectively than flat walls. Round designs became standard once gunpowder artillery appeared." },
-      { "q": "Do I have to pay to see the Kruittoren?", "a": "No. The tower stands in Kronenburgerpark, a public park that is free and accessible around the clock." }
+      {
+        "q": "What is the Kruittoren?",
+        "a": "The Kruittoren is a round medieval tower from around 1425, built to store gunpowder as part of Nijmegen's city defences. It is protected as a rijksmonument and is the most famous monument in Kronenburgerpark."
+      },
+      {
+        "q": "Why was the Kruittoren built round?",
+        "a": "A circular profile has no vulnerable corners and deflects cannonballs more effectively than flat walls. Round designs became standard once gunpowder artillery appeared."
+      },
+      {
+        "q": "Do I have to pay to see the Kruittoren?",
+        "a": "No. The tower stands in Kronenburgerpark, a public park that is free and accessible around the clock."
+      },
+      {
+        "q": "Where is the best view of the whole tower?",
+        "a": "Start on the pond path. Step back until the round tower and a stretch of the old city wall fit in the same view."
+      },
+      {
+        "q": "How do I get to the tower from Nijmegen station?",
+        "a": "Walk to Kronenburgersingel, enter the park and follow the pond path to the round tower."
+      },
+      {
+        "q": "Where can I walk after the tower?",
+        "a": "Leave the park toward Joris Ivensplein and walk up Lange Hezelstraat to Grote Markt."
+      }
     ],
     "backTitle": "Discover the whole park",
     "backText": "The complete Kronenburgerpark visitor guide — history, walking routes, wildlife, parking and much more.",

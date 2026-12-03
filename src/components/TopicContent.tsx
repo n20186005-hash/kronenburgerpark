@@ -2,6 +2,13 @@
 
 import { useTranslations, useLocale, useMessages } from 'next-intl';
 
+const topicPhotos: Record<string, { src: string; alt: string; credit?: string }> = {
+  dierenweideKronenburgerpark: { src: '/gallery/kronenburgerpark (12).jpg', alt: 'Dierenweide Kronenburgerpark' },
+  parkerenKronenburgerpark: { src: '/gallery/kronenburgerpark (1).jpg', alt: 'Kronenburgerpark' },
+  altstadtNijmegen: { src: '/nearby/lange-hezelstraat.webp', credit: 'https://commons.wikimedia.org/wiki/File:Nijmegen_Centrum_Benedenstad_Lange_Hezelstraat.jpg', alt: 'Lange Hezelstraat, Nijmegen' },
+  sehenswuerdigkeitenNijmegen: { src: '/nearby/valkhofpark.webp', credit: 'https://commons.wikimedia.org/wiki/File:Valkhof_ingang%2C_brug%2C_Nijmegen.jpg', alt: 'Valkhofpark, Nijmegen' },
+};
+
 type RelatedLink = { href: string; label: string };
 
 export default function TopicContent({
@@ -20,6 +27,7 @@ export default function TopicContent({
   const story = (data.storyItems || []) as Array<{ id: string; title: string; content: string }>;
   const visit = (data.visitItems || []) as Array<{ title: string; text: string }>;
   const faq = (data.faqItems || []) as Array<{ q: string; a: string }>;
+  const photo = topicPhotos[namespace];
   const backCtaHref = `/${locale}`;
 
   return (
@@ -38,6 +46,17 @@ export default function TopicContent({
           </p>
           <div className="w-12 h-0.5 mt-8 mb-8" style={{ background: 'var(--accent)' }} />
 
+          {photo && (
+            <figure className="mb-8">
+              <img src={photo.src} alt={photo.alt} className="aspect-video w-full rounded-2xl object-cover" />
+              {photo.credit && (
+                <figcaption className="mt-2 text-sm" style={{ color: 'var(--text-secondary)' }}>
+                  <a href={photo.credit} className="underline">Roger Veringmeier</a>
+                  {' · '}<a href="https://creativecommons.org/licenses/by-sa/4.0" className="underline">CC BY-SA 4.0</a>
+                </figcaption>
+              )}
+            </figure>
+          )}
           {facts.length > 0 && (
             <>
               <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-6" style={{ color: 'var(--text-primary)' }}>
