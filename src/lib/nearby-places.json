@@ -2005,5 +2005,241 @@
       "de": "Nijmegens Fußballstadion im Goffertpark",
       "zh": "Goffertpark 公园里的奈梅亨足球场"
     }
+  },
+  {
+    "slug": "velorama",
+    "name": "Nationaal Fietsmuseum Velorama",
+    "address": "Waalkade 107, Nijmegen",
+    "kind": "museum",
+    "operator": "Stichting Nationaal Fietsmuseum Velorama",
+    "description": {
+      "en": "Start with the early cycles and compare wheel size, pedals and riding position as you go. The river promenade is right outside.",
+      "nl": "Begin bij de vroege fietsen en vergelijk onderweg het formaat van de wielen, de pedalen en de zithouding. Buiten sta je direct aan de Waalkade.",
+      "de": "Beginne bei den frühen Fahrrädern und vergleiche Radgröße, Pedale und Sitzposition. Direkt vor dem Museum liegt die Uferpromenade.",
+      "zh": "先看早期车型，边走边比较车轮大小、踏板位置和骑行姿势。出门就是瓦尔河步道。"
+    },
+    "source": "https://www.velorama.nl/",
+    "photo": {
+      "path": "/nearby/velorama.jpg",
+      "credit": "https://www.visitnijmegen.com/locaties/3943956059/nationaal-fietsmuseum-velorama-1",
+      "author": "Visit Nijmegen",
+      "licence": ""
+    },
+    "history": {
+      "en": "The museum’s collection traces early bicycle design. Its own workshop restores additions to the collection, which also includes cycling posters, clothing and documents.",
+      "nl": "De collectie volgt de vroege ontwikkeling van de fiets. In het eigen atelier worden aanwinsten gerestaureerd. Het museum verzamelt ook affiches, kleding en documenten.",
+      "de": "Die Sammlung zeichnet die frühe Fahrradentwicklung nach. Neuzugänge werden in der eigenen Werkstatt restauriert. Auch Plakate, Kleidung und Dokumente gehören zur Sammlung.",
+      "zh": "馆藏沿着早期自行车的演变展开。馆内修复工坊整理新入藏的车辆，收藏还包括自行车海报、骑行服和文献。"
+    },
+    "viewpoint": {
+      "en": "Photograph the museum sign and doorway from the quay, leaving space for people entering.",
+      "nl": "Fotografeer het uithangbord en de ingang vanaf de kade en houd de doorgang vrij.",
+      "de": "Fotografiere Schild und Eingang vom Kai aus und halte den Durchgang frei.",
+      "zh": "在河岸一侧把博物馆招牌和门洞一起拍进画面，给进出行人让出空间。"
+    },
+    "approach": "Waalkade 107, Nijmegen",
+    "faq": {
+      "en": {
+        "question": "Can I combine Velorama and De Bastei?",
+        "answer": "Yes. Follow Waalkade between the museums and check each museum’s opening calendar before setting out."
+      },
+      "nl": {
+        "question": "Kan ik Velorama en De Bastei combineren?",
+        "answer": "Ja. Loop over de Waalkade tussen de musea en bekijk vooraf de openingstijden van beide."
+      },
+      "de": {
+        "question": "Lassen sich Velorama und De Bastei verbinden?",
+        "answer": "Ja. Folge zwischen den Museen der Waalkade und prüfe vorab beide Öffnungskalender."
+      },
+      "zh": {
+        "question": "可以把自行车博物馆和 De Bastei 排在一起吗？",
+        "answer": "可以。从 Waalkade 沿河步行串联两馆，出发前分别查两馆的开放安排。"
+      }
+    },
+    "minutes": 75,
+    "area": "river",
+    "tagline": {
+      "en": "Bicycle history on the Waal quay",
+      "nl": "Fietsgeschiedenis aan de Waalkade",
+      "de": "Fahrradgeschichte am Waalufer",
+      "zh": "瓦尔河畔的自行车史"
+    }
+  },
+  {
+    "slug": "muzieum",
+    "name": "muZIEum",
+    "address": "Ziekerstraat 6B, Nijmegen",
+    "kind": "museum",
+    "operator": "muZIEum",
+    "description": {
+      "en": "Choose a guided expedition and give your other senses time to take over. The dark experience makes everyday tasks, such as finding your way, feel unfamiliar.",
+      "nl": "Kies een begeleide expeditie en geef je andere zintuigen de tijd. In het donker voelt iets alledaags als de weg vinden ineens anders.",
+      "de": "Wähle eine geführte Expedition und gib deinen anderen Sinnen Zeit. Im Dunkeln fühlt sich eine alltägliche Aufgabe wie die Orientierung ganz anders an.",
+      "zh": "先选一场导览，把时间留给耳朵和双手。在黑暗体验中，连平常走路找方向的动作都会变得不同。"
+    },
+    "source": "https://muzieum.nl/",
+    "photo": {
+      "path": "/nearby/muzieum.jpg",
+      "credit": "https://muzieum.nl/",
+      "author": "Maren van der Burght · muZIEum",
+      "licence": ""
+    },
+    "history": {
+      "en": "Blind or partially sighted guides lead the museum’s expeditions. The museum offers both a dark experience and a separate outdoor experience that uses simulation technology.",
+      "nl": "Blinde en slechtziende gidsen leiden de expedities. Naast de donkerbeleving biedt het museum een afzonderlijke buitenexpeditie met simulatietechniek.",
+      "de": "Blinde und sehbehinderte Guides leiten die Expeditionen. Neben dem Dunkelerlebnis bietet das Museum eine eigene Außenexpedition mit Simulationstechnik.",
+      "zh": "馆内体验由盲人或低视力向导带领。除了黑暗体验，还有借助模拟设备开展的独立户外项目。"
+    },
+    "viewpoint": {
+      "en": "Take a photo outside at the Ziekerstraat entrance and keep your phone put away during the dark experience.",
+      "nl": "Maak buiten bij de ingang aan de Ziekerstraat een foto en berg je telefoon op tijdens de donkerbeleving.",
+      "de": "Fotografiere draußen am Eingang an der Ziekerstraat und lass dein Handy während des Dunkelerlebnisses eingesteckt.",
+      "zh": "合影留在 Ziekerstraat 的入口处，进行黑暗体验时把手机收好。"
+    },
+    "approach": "Ziekerstraat 6B, Nijmegen",
+    "faq": {
+      "en": {
+        "question": "Do I choose an experience when booking?",
+        "answer": "Choose the expedition and start time, and ask the museum about available guide languages before booking."
+      },
+      "nl": {
+        "question": "Kies ik bij het boeken een expeditie?",
+        "answer": "Kies de expeditie en starttijd en vraag het museum voor het boeken naar de beschikbare rondleidingstalen."
+      },
+      "de": {
+        "question": "Wähle ich bei der Buchung eine Expedition?",
+        "answer": "Wähle Expedition und Startzeit und frage das Museum vor der Buchung nach den verfügbaren Führungssprachen."
+      },
+      "zh": {
+        "question": "订票时需要先选体验项目吗？",
+        "answer": "选定体验种类和开始时间。需要指定导览语言时，可在订票前向馆方询问。"
+      }
+    },
+    "minutes": 90,
+    "area": "center",
+    "tagline": {
+      "en": "A guided visit through sound and touch",
+      "nl": "Op pad met geluid en tast",
+      "de": "Geführt mit Gehör und Tastsinn",
+      "zh": "用声音和触觉辨方向"
+    }
+  },
+  {
+    "slug": "hortus-nijmegen",
+    "name": "Hortus Nijmegen",
+    "address": "Victor Westhofflaan 22, Nijmegen",
+    "kind": "park",
+    "operator": "Hortus Nijmegen",
+    "description": {
+      "en": "Take the botanical garden paths at a slow pace. The pond and rock planting give you two different habitats to compare in one visit.",
+      "nl": "Neem rustig de paden door de botanische tuin. Rond de vijver en bij de rotstuin zie je twee verschillende leefomgevingen.",
+      "de": "Gehe in Ruhe durch den botanischen Garten. Am Teich und im Steingarten kannst du zwei verschiedene Lebensräume vergleichen.",
+      "zh": "沿植物园小径慢慢走。同一次游览可以对照池塘和岩石园两种不同的植物生境。"
+    },
+    "source": "https://www.hortusnijmegen.nl/over-ons/contact/",
+    "photo": {
+      "path": "/nearby/hortus-nijmegen.jpg",
+      "credit": "https://studentensteden.nl/",
+      "author": "Studentensteden",
+      "licence": ""
+    },
+    "history": {
+      "en": "The landscape garden follows ideas associated with Jac. P. Thijsse and Victor Westhoff. It shows Dutch semi-natural plant communities alongside alpine planting.",
+      "nl": "De landschapstuin volgt ideeën van Jac. P. Thijsse en Victor Westhoff. Je ziet er Nederlandse halfnatuurlijke plantengemeenschappen naast alpine beplanting.",
+      "de": "Der Landschaftsgarten greift Ideen von Jac. P. Thijsse und Victor Westhoff auf. Er zeigt naturnahe niederländische Pflanzengesellschaften und alpine Pflanzen.",
+      "zh": "景观园沿用了荷兰自然保护先驱 Jac. P. Thijsse 和 Victor Westhoff 的理念，展示荷兰半自然植物群落及高山植物。"
+    },
+    "viewpoint": {
+      "en": "From an open point on the pond path, frame the water with its edge plants; stay on the path for close-ups.",
+      "nl": "Kader het water met de oeverplanten vanaf een open plek op het vijverpad. Blijf ook voor close-ups op het pad.",
+      "de": "Rahme das Wasser von einer freien Stelle am Teichweg mit Uferpflanzen ein. Bleibe auch für Nahaufnahmen auf dem Weg.",
+      "zh": "在池边小径的开阔处，用岸边植物给水面做前景，拍特写也留在步道上。"
+    },
+    "approach": "Victor Westhofflaan 22, Nijmegen",
+    "faq": {
+      "en": {
+        "question": "Do the two gardens share opening hours?",
+        "answer": "The botanical garden opens from sunrise to sunset. Check the separate hours for the Garden of the Future and café."
+      },
+      "nl": {
+        "question": "Hebben de twee tuinen dezelfde openingstijden?",
+        "answer": "De botanische tuin is open van zonsopgang tot zonsondergang. Bekijk de aparte tijden voor de Tuin van de Toekomst en de horeca."
+      },
+      "de": {
+        "question": "Haben beide Gärten dieselben Öffnungszeiten?",
+        "answer": "Der botanische Garten ist von Sonnenaufgang bis Sonnenuntergang geöffnet. Für den Garten der Zukunft und das Café gelten eigene Zeiten."
+      },
+      "zh": {
+        "question": "两座花园的开放时间一样吗？",
+        "answer": "植物园从日出开放到日落。未来花园和餐饮区有各自的开放安排。"
+      }
+    },
+    "minutes": 60,
+    "area": "east",
+    "tagline": {
+      "en": "A botanical garden beside Brakkenstein",
+      "nl": "Een botanische tuin bij Brakkenstein",
+      "de": "Ein botanischer Garten bei Brakkenstein",
+      "zh": "布拉肯斯泰因旁的植物园"
+    }
+  },
+  {
+    "slug": "fort-pannerden",
+    "name": "Fort Pannerden",
+    "address": "Waaldijk 1, Doornenburg",
+    "kind": "museum",
+    "operator": "Stichting tot Beheer en Instandhouding van Fort Pannerden",
+    "description": {
+      "en": "Approach along the signed footpath from the visitors’ car park. Look at how the earth covers the fort before going inside to explore the defensive rooms.",
+      "nl": "Volg de wandelwegwijzers vanaf de bezoekersparkeerplaats. Bekijk buiten hoe het fort onder de aarde ligt en verken daarna de verdedigingsruimtes.",
+      "de": "Folge vom Besucherparkplatz den Wegweisern. Schau dir zunächst die Erddeckung an und erkunde danach die Verteidigungsräume.",
+      "zh": "从游客停车场沿指路牌步行。进门前先看看覆土如何遮住堡垒轮廓，再入内看防御房间。"
+    },
+    "source": "https://www.fortpannerden.eu/bezoek/openingstijden/",
+    "photo": {
+      "path": "/nearby/fort-pannerden.jpg",
+      "credit": "https://nijmegen.nieuws.nl/nieuws/fort-pannerden-is-het-mooiste-fort-van-nederland",
+      "author": "Rijkswaterstaat",
+      "licence": ""
+    },
+    "history": {
+      "en": "Fort Pannerden guarded the split of the Waal and the Pannerdensch Kanaal. Its position makes sense once you see both waterways from the same site.",
+      "nl": "Fort Pannerden bewaakte de splitsing van de Waal en het Pannerdensch Kanaal. De ligging wordt duidelijk als je beide waterwegen vanaf het terrein ziet.",
+      "de": "Fort Pannerden sicherte die Gabelung von Waal und Pannerdensch Kanaal. Wenn du an der Anlage beide Wasserwege siehst, erkennst du den Grund für den Standort.",
+      "zh": "堡垒守卫瓦尔河与潘讷登运河的分岔口。在同一地点看到两条水道，就能明白它为何建在这里。"
+    },
+    "viewpoint": {
+      "en": "From the signed approach, frame the low grass-covered structure and its moat in one wide shot.",
+      "nl": "Maak vanaf de aangegeven toegangsroute een brede foto van het lage, begroeide fort met de gracht.",
+      "de": "Fotografiere von der ausgeschilderten Zufahrt aus den niedrigen, grasbewachsenen Bau mit dem Graben im Weitwinkel.",
+      "zh": "沿指示路线走，在可通行处用广角把低矮的覆草堡体和护城壕收进同一画面。"
+    },
+    "approach": "Pannerdenseweg 6, Doornenburg",
+    "faq": {
+      "en": {
+        "question": "Where should drivers park?",
+        "answer": "Use Pannerdenseweg 6 for the free visitor car park. Follow the walking signs or use the fort shuttle during opening hours. The final return shuttle is at 16:45."
+      },
+      "nl": {
+        "question": "Waar parkeer ik de auto?",
+        "answer": "Navigeer naar Pannerdenseweg 6 voor de gratis bezoekersparkeerplaats. Volg de wandelborden of neem tijdens openingstijden de pendeldienst. De laatste rit terug is om 16.45 uur."
+      },
+      "de": {
+        "question": "Wo parke ich das Auto?",
+        "answer": "Nutze den kostenlosen Besucherparkplatz an der Pannerdenseweg 6. Folge den Fußwegschildern oder nimm den Shuttle während der Öffnungszeit. Die letzte Rückfahrt ist um 16:45 Uhr."
+      },
+      "zh": {
+        "question": "自驾应该导航到哪里？",
+        "answer": "导航到 Pannerdenseweg 6 的免费游客停车场。沿步行标识前往，或在开放时段乘接驳车。末班返程接驳车是 16:45。"
+      }
+    },
+    "minutes": 120,
+    "area": "east",
+    "tagline": {
+      "en": "An earth-covered fort at the river split",
+      "nl": "Een fort onder de aarde bij de riviersplitsing",
+      "de": "Ein erdbedecktes Fort an der Flussgabelung",
+      "zh": "河流分岔口的覆土堡垒"
+    }
   }
 ]

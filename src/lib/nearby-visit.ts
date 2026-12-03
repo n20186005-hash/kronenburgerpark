@@ -14,6 +14,21 @@ type VisitFacts = {
 };
 
 const facts: Record<string, VisitFacts> = {
+  velorama: { hoursUrl: 'https://www.velorama.nl/', ticketUrl: 'https://www.velorama.nl/' },
+  muzieum: {
+    hoursUrl: 'https://muzieum.nl/',
+    ticketUrl: 'https://muzieum.nl/',
+    ticket: localized('Book the expedition and its start time together.', 'Boek de expeditie samen met de starttijd.', 'Buche die Expedition mit ihrer Startzeit.', '预约时同时选定体验项目和开始时间。'),
+  },
+  'hortus-nijmegen': {
+    hours: localized('Botanical garden: sunrise to sunset. Other areas have separate hours.', 'Botanische tuin: zonsopgang tot zonsondergang. Voor andere delen gelden eigen tijden.', 'Botanischer Garten: Sonnenaufgang bis Sonnenuntergang. Andere Bereiche haben eigene Öffnungszeiten.', '植物园从日出开放至日落，其他区域另有开放时段。'),
+    hoursUrl: 'https://www.hortusnijmegen.nl/de-tuinen/openingstijden/',
+  },
+  'fort-pannerden': {
+    hours: localized('11:00–17:00 on the dates listed in the fort calendar.', '11.00–17.00 uur op de dagen in de fortkalender.', '11:00–17:00 Uhr an den Tagen im Fortkalender.', '堡垒日历列出的开放日为 11:00–17:00。'),
+    hoursUrl: 'https://www.fortpannerden.eu/bezoek/openingstijden/',
+    ticketUrl: 'https://www.fortpannerden.eu/bezoek/',
+  },
   stevenskerk: {
     hoursUrl: 'https://www.stevenskerk.nl/plan-je-bezoek/openingstijden',
     ticketUrl: 'https://www.stevenskerk.nl/plan-je-bezoek',

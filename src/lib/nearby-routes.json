@@ -304,5 +304,41 @@
       "de": "Gehe durch den Goffertpark zum Stadionplein und suche den Zugang auf deiner Eintrittskarte. Wähle den Rückweg, bevor du dich anstellst.",
       "zh": "穿过霍弗特公园到 Stadionplein，按球票找对应闸口。排队进场前先选好散场后的返程方向。"
     }
+  },
+  "velorama": {
+    "zhName": "维洛拉马国家自行车博物馆",
+    "stop": {
+      "en": "Start with the earliest cycles, find a high-wheel bicycle and compare its proportions with a lower two-wheeled design before returning to the quay.",
+      "nl": "Begin bij de oudste fietsen, bekijk een hoge bi en vergelijk de verhoudingen met die van een lager model voordat je teruggaat naar de kade.",
+      "de": "Beginne bei den ältesten Rädern, suche ein Hochrad und vergleiche seine Proportionen mit einem niedrigeren Zweirad. Kehre dann zum Kai zurück.",
+      "zh": "从年代较早的车型开始，找一辆高轮车，再对照低轮车型的比例，最后回到河岸。"
+    }
+  },
+  "muzieum": {
+    "zhName": "奈梅亨感官体验馆",
+    "stop": {
+      "en": "Check in at Ziekerstraat 6B, meet your guide and follow the briefing before starting the booked expedition.",
+      "nl": "Meld je bij Ziekerstraat 6B, ontmoet je gids en volg de uitleg voordat je geboekte expeditie begint.",
+      "de": "Melde dich an der Ziekerstraat 6B an, triff deinen Guide und höre dir vor dem Start die Einführung an.",
+      "zh": "到 Ziekerstraat 6B 报到，与向导会合，听完入场说明再开始预订的体验。"
+    }
+  },
+  "hortus-nijmegen": {
+    "zhName": "奈梅亨植物园",
+    "stop": {
+      "en": "Enter at Victor Westhofflaan, follow the botanical garden path to the pond, then look for the rock planting before heading back.",
+      "nl": "Ga naar binnen aan de Victor Westhofflaan, volg het pad naar de vijver en zoek op de terugweg de rotstuin op.",
+      "de": "Gehe an der Victor Westhofflaan hinein, folge dem Weg zum Teich und suche vor dem Rückweg die Felsbepflanzung auf.",
+      "zh": "从 Victor Westhofflaan 入园，沿植物园步道走到池塘，折返前再看岩石园的植物。"
+    }
+  },
+  "fort-pannerden": {
+    "zhName": "潘讷登堡垒",
+    "stop": {
+      "en": "Follow the signs from Pannerdenseweg, circle the accessible edge of the moat, then enter the fort and look for the exhibits on the two waterways.",
+      "nl": "Volg de wegwijzers vanaf de Pannerdenseweg, loop langs de toegankelijke kant van de gracht en zoek in het fort de uitleg over beide waterwegen.",
+      "de": "Folge den Schildern ab der Pannerdenseweg, gehe am zugänglichen Rand des Grabens entlang und suche im Fort die Erläuterungen zu beiden Wasserwegen.",
+      "zh": "从 Pannerdenseweg 跟随指示牌，沿护城壕开放的一侧走，再入堡寻找介绍两条水道的展陈。"
+    }
   }
 }

@@ -51,11 +51,12 @@ export default async function PlacePage({ params }: Props) {
   const guide = visitGuide(place, locale, copy.hours[kind]);
   const { t } = guide;
   const directions = new URL('https://www.google.com/maps/dir/');
+  const walkFromStation = ['center', 'river', 'station'].includes(place.area) && place.address.endsWith(', Nijmegen');
   directions.search = new URLSearchParams({
     api: '1',
     origin: 'Station Nijmegen, Stationsplein, Nijmegen',
     destination: new URL(map).searchParams.get('query') ?? mapAddress,
-    travelmode: place.address.endsWith(', Nijmegen') ? 'walking' : 'transit',
+    travelmode: walkFromStation ? 'walking' : 'transit',
   }).toString();
   const connections = nearbyConnections(slug);
   const localWalk = new URL('https://www.google.com/maps/dir/');
@@ -135,7 +136,7 @@ export default async function PlacePage({ params }: Props) {
               </section>
               <section>
                 <h2 className="font-display mb-3 text-2xl font-semibold">{copy.transport}</h2>
-                <p>{place.address.endsWith(', Nijmegen') ? copy.walk : copy.regional}</p>
+                <p>{walkFromStation ? copy.walk : copy.regional}</p>
                 <a href={directions.href} className="mt-2 inline-block underline underline-offset-4">{copy.directions}</a>
               </section>
               <section>
@@ -173,10 +174,10 @@ export default async function PlacePage({ params }: Props) {
                     style={{ background: 'var(--bg-secondary)' }} />
                   <figcaption className="mt-2 text-sm" style={{ color: 'var(--text-secondary)' }}>
                     {name} · <a href={place.photo.credit} className="underline underline-offset-4">{copy.photo}</a>
-                    {' · '}{place.photo.author}{' · '}
-                    {place.photo.licence.startsWith('https://')
+                    {' · '}{place.photo.author}
+                    {place.photo.licence && <> · {place.photo.licence.startsWith('https://')
                       ? <a href={place.photo.licence} className="underline underline-offset-4">{place.photo.licence.replace(/^https:\/\/creativecommons.org\//, '').replace(/\/$/, '')}</a>
-                      : ({ zh: '公有领域', en: 'Public domain', nl: 'Publiek domein', de: 'Gemeinfrei' }[locale])}
+                      : ({ zh: '公有领域', en: 'Public domain', nl: 'Publiek domein', de: 'Gemeinfrei' }[locale])}</>}
                   </figcaption>
                 </figure>
                 <p className="mt-3 leading-relaxed">{place.viewpoint[locale]}</p>
