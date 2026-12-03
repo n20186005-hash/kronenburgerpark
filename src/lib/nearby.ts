@@ -63,8 +63,8 @@ export function nearbyText(locale: string) {
 }
 
 const walkingRoutes = [
-  ['lange-hezelstraat', 'grote-markt', 'de-waag', 'stevenskerk', 'commanderie', 'besiendershuis', 'waalkade'],
-  ['marienburgkapel', 'kelfkensbos', 'valkhof-museum', 'valkhofpark', 'sint-nicolaaskapel', 'barbarossa-ruine', 'hunnerpark', 'belvedere', 'de-bastei'],
+  ['lange-hezelstraat', 'grote-markt', 'de-waag', 'stevenskerk', 'commanderie', 'besiendershuis', 'waalkade', 'velorama'],
+  ['muzieum', 'marienburgkapel', 'kelfkensbos', 'valkhof-museum', 'valkhofpark', 'sint-nicolaaskapel', 'barbarossa-ruine', 'hunnerpark', 'belvedere', 'de-bastei'],
   ['waalbrug', 'veur-lent', 'spiegelwaal', 'snelbinder', 'de-oversteek'],
   ['keizer-karelplein', 'de-vereeniging', 'stadsschouwburg'],
   ['goffertpark', 'goffertstadion'],

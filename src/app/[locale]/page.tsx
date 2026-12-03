@@ -1,6 +1,6 @@
 import { nearbyEditorial } from '@/lib/nearby-editorial';
 import type { Locale } from '@/i18n/routing';
-import { nearbyPlaces, nearbyText } from '@/lib/nearby';
+import { nearbyDisplayName, nearbyPlaces, nearbyText } from '@/lib/nearby';
 import { getMessages, setRequestLocale } from 'next-intl/server';
 import { buildParkGraph, buildFaqPage } from '@/lib/json-ld';
 import Header from '@/components/Header';
@@ -38,7 +38,10 @@ export default async function HomePage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  const featuredPlaces = ['lange-hezelstraat', 'stevenskerk', 'valkhofpark', 'de-bastei', 'waalkade', 'spiegelwaal'];
+  const featuredPlaces = [
+    'velorama', 'muzieum', 'hortus-nijmegen', 'fort-pannerden',
+    'lange-hezelstraat', 'stevenskerk', 'valkhofpark', 'de-bastei', 'waalkade', 'spiegelwaal',
+  ];
   const messages = (await getMessages()) as any;
   const parkLd = buildParkGraph(locale, messages.meta?.title, messages.meta?.description);
   const faqLd = buildFaqPage(messages?.faq?.items);
@@ -91,7 +94,7 @@ export default async function HomePage({
                         <a href={`/${locale}/nearby/${slug}`}
                           className="block rounded-xl border p-4 font-semibold underline-offset-4 hover:underline"
                           style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }}>
-                          {place.name}
+                          {nearbyDisplayName(place, locale as Locale)}
                         </a>
                       </li>
                     );
