@@ -87,11 +87,22 @@ export function nearbyEditorial(locale: Locale) {
   return editorial[locale];
 }
 
+const publicOperators = {
+  'Gemeente Nijmegen': { zh: '奈梅亨市政府', en: 'Municipality of Nijmegen', nl: 'Gemeente Nijmegen', de: 'Stadt Nijmegen' },
+  Rijkswaterstaat: { zh: '荷兰公共工程与水利管理局', en: 'Dutch Directorate-General for Public Works and Water Management', nl: 'Rijkswaterstaat', de: 'Niederländische Behörde für Straßen- und Wasserbau' },
+  Staatsbosbeheer: { zh: '荷兰国家林业局', en: 'Dutch State Forestry Service', nl: 'Staatsbosbeheer', de: 'Niederländische Staatsforstverwaltung' },
+} as const;
+
+export function operatorName(locale: Locale, operator: string) {
+  return operator.split(' · ').map((name) =>
+    publicOperators[name as keyof typeof publicOperators]?.[locale] ?? name
+  ).join(' · ');
+}
+
 export function managementText(locale: Locale, slug: string, operator: string) {
   const copy = nearbyEditorial(locale);
   const strands: Partial<Record<string, string>> = copy.strands;
-  const name = operator === 'Gemeente Nijmegen'
-    ? { zh: '奈梅亨市政府', en: 'the Municipality of Nijmegen', nl: 'Gemeente Nijmegen', de: 'die Stadt Nijmegen' }[locale]
-    : operator;
-  return strands[slug] ?? copy.management(name);
+  const name = operatorName(locale, operator);
+  const prefix = locale === 'en' && name !== operator ? 'the ' : '';
+  return strands[slug] ?? copy.management(prefix + name);
 }

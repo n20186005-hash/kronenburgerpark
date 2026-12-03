@@ -1,8 +1,13 @@
 import places from './nearby-places.json';
+import routes from './nearby-routes.json';
 import type { Locale } from '@/i18n/routing';
 
 export const nearbyPlaces = places;
 export type Place = (typeof nearbyPlaces)[number];
+
+export function nearbyDisplayName(place: Pick<Place, 'slug' | 'name'>, locale: Locale) {
+  return locale === 'zh' ? routes[place.slug as keyof typeof routes].zhName : place.name;
+}
 
 export function placeMap(name: string, address: string) {
   return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(
@@ -49,7 +54,7 @@ export const nearbyCopy = {
     regional: '以奈梅亨火车站为出发点，按游览日期查询换乘公交或骑行线路。地图定位至景点或此页注明的入口。',
     source: '地理位置与背景资料', photo: '照片与授权信息', highlights: '游览看点',
     kinds: { church: '教堂', square: '街道或广场', exterior: '历史建筑', park: '公园或自然保护区', museum: '博物馆或参观场所', bridge: '桥梁', venue: '活动场馆' },
-    hours: { church: '请查看教堂日程中的开放时间、礼拜安排及门票信息。', square: '公共户外空间，活动期间通行可能调整。', exterior: '可从公共道路看外观，入内安排请向场所核实。', park: '注意现场的步道关闭标识及通行规则。', museum: '出发前向场所查询当天开放时间、票价及预约安排。', bridge: '请走划定的公共通道，留意临时封闭安排。', venue: '开放时间与票价随活动安排而变。' },
+    hours: { church: '请查看教堂日程中的开放时间、礼拜安排及门票信息。', square: '公共户外空间，活动期间通行可能调整。', exterior: '沿公共道路看建筑外观。入内参观按场馆公布的开放安排。', park: '注意现场的步道关闭标识及通行规则。', museum: '出发前向场所查询当天开放时间、票价及预约安排。', bridge: '请走划定的公共通道，留意临时封闭安排。', venue: '开放时间与票价随活动安排而变。' },
   },
 } as const;
 
