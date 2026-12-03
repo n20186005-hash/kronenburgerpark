@@ -6,7 +6,16 @@ import { buildAlternates } from '@/lib/i18n-seo';
 import { nearbyConnections, nearbyPlaces, nearbyText, placeMap } from '@/lib/nearby';
 import { managementText, nearbyEditorial } from '@/lib/nearby-editorial';
 import { practicalQuestion, visitGuide } from '@/lib/nearby-visit';
+import routes from '@/lib/nearby-routes.json';
 import type { Locale } from '@/i18n/routing';
+
+function detailsFor(slug: string) {
+  return routes[slug as keyof typeof routes];
+}
+
+function displayName(place: { slug: string; name: string }, locale: Locale) {
+  return locale === 'zh' ? detailsFor(place.slug).zhName : place.name;
+}
 
 type Props = { params: Promise<{ locale: Locale; slug: string }> };
 
@@ -18,13 +27,14 @@ export async function generateMetadata({ params }: Props) {
   const { locale, slug } = await params;
   const place = nearbyPlaces.find((entry) => entry.slug === slug);
   if (!place) notFound();
+  const name = displayName(place, locale);
   const description = place.description[locale];
   const alternates = buildAlternates(locale, `nearby/${slug}`);
   const images = place.photo ? [place.photo.path] : [];
   return {
-    title: place.name, description, alternates,
-    openGraph: { title: place.name, description, url: alternates.canonical, images },
-    twitter: { title: place.name, description, images },
+    title: name, description, alternates,
+    openGraph: { title: name, description, url: alternates.canonical, images },
+    twitter: { title: name, description, images },
   };
 }
 
@@ -34,6 +44,8 @@ export default async function PlacePage({ params }: Props) {
   if (!place) notFound();
 
   setRequestLocale(locale);
+  const name = displayName(place, locale);
+  const visitStop = detailsFor(slug).stop[locale];
   const copy = nearbyText(locale);
   const kind = place.kind as keyof typeof copy.kinds;
   const mapAddress = place.mapAddress ?? place.address;
@@ -79,7 +91,8 @@ export default async function PlacePage({ params }: Props) {
           <div className="mx-auto flex min-h-[65svh] max-w-6xl flex-col justify-end px-4 pb-14 pt-32 sm:px-6 sm:pb-20">
             <a className="self-start underline underline-offset-4" href={`/${locale}/nearby`}>{copy.title}</a>
             <p className="mt-6 text-sm">{copy.kinds[kind]}</p>
-            <h1 className="font-display mt-1 text-4xl font-bold leading-tight sm:text-5xl md:text-6xl lg:text-7xl">{place.name}</h1>
+            <h1 className="font-display mt-1 text-4xl font-bold leading-tight sm:text-5xl md:text-6xl lg:text-7xl">{name}</h1>
+            {locale === 'zh' && <p className="mt-1 text-sm text-white/90">{place.name}</p>}
             <p className="mt-3 max-w-2xl text-lg font-light text-white/90 sm:text-xl">{place.tagline[locale]}</p>
             <p className="mt-3">{place.address}</p>
             <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm text-white/90">
@@ -92,7 +105,7 @@ export default async function PlacePage({ params }: Props) {
         </section>
         <section className="px-5 py-10 sm:px-8 sm:py-14" style={{ background: 'var(--bg-secondary)' }}>
           <div className="mx-auto max-w-6xl">
-            <h2 className="font-display text-3xl font-semibold">{editorial.about} {place.name}</h2>
+            <h2 className="font-display text-3xl font-semibold">{editorial.about} {name}</h2>
             <div className="mt-4 h-0.5 w-12" style={{ background: 'var(--accent)' }} />
             <p className="mt-4 max-w-3xl leading-relaxed">{managementText(locale, slug, place.operator)}</p>
             <a href={place.source} className="mt-3 inline-block text-sm underline underline-offset-4">{copy.source}</a>
@@ -102,7 +115,7 @@ export default async function PlacePage({ params }: Props) {
           <div className="mx-auto grid max-w-6xl gap-8 md:grid-cols-[3fr_2fr]">
             <article className="space-y-8">
               <section>
-                <h2 className="font-display mb-3 text-3xl font-semibold">{t.intro} · {place.name}</h2>
+                <h2 className="font-display mb-3 text-3xl font-semibold">{t.intro} · {name}</h2>
                 <p className="leading-relaxed">{place.description[locale]}</p>
               </section>
               <section className="rounded-2xl border p-5 sm:p-6" style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }}>
@@ -139,12 +152,13 @@ export default async function PlacePage({ params }: Props) {
                   <li><strong>{editorial.arrival}</strong>
                     <div><a href={place.approach === mapAddress ? map : localWalk.href} className="underline underline-offset-4">{place.approach}</a></div>
                   </li>
-                  <li>{place.viewpoint[locale]}</li>
+                  <li>{visitStop}</li>
+                  <li><a href="#viewpoint" className="font-semibold underline underline-offset-4">{editorial.viewpoint}</a><p>{place.viewpoint[locale]}</p></li>
                   {connections.length > 0 && (
                     <li><strong>{copy.next}</strong>
                       <ul className="mt-1 space-y-1">
                         {connections.map((stop) => (
-                          <li key={stop.slug}><a className="underline underline-offset-4" href={`/${locale}/nearby/${stop.slug}`}>{stop.name}</a></li>
+                          <li key={stop.slug}><a className="underline underline-offset-4" href={`/${locale}/nearby/${stop.slug}`}>{displayName(stop, locale)}</a></li>
                         ))}
                       </ul>
                     </li>
@@ -158,11 +172,11 @@ export default async function PlacePage({ params }: Props) {
               <section id="viewpoint" className="scroll-mt-20">
                 <h2 className="font-display mb-3 text-2xl font-semibold">{editorial.viewpoint}</h2>
                 <figure>
-                  <img src={place.photo.path} alt={place.name} loading="lazy"
+                  <img src={place.photo.path} alt={name} loading="lazy"
                     className="max-h-[32rem] w-full rounded-2xl object-contain"
                     style={{ background: 'var(--bg-secondary)' }} />
                   <figcaption className="mt-2 text-sm" style={{ color: 'var(--text-secondary)' }}>
-                    {place.name} · <a href={place.photo.credit} className="underline underline-offset-4">{copy.photo}</a>
+                    {name} · <a href={place.photo.credit} className="underline underline-offset-4">{copy.photo}</a>
                     {' · '}{place.photo.author}{' · '}
                     {place.photo.licence.startsWith('https://')
                       ? <a href={place.photo.licence} className="underline underline-offset-4">{place.photo.licence.replace(/^https:\/\/creativecommons.org\//, '').replace(/\/$/, '')}</a>

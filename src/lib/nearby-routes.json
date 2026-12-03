@@ -1,0 +1,308 @@
+{
+  "stevenskerk": {
+    "zhName": "圣史蒂芬教堂",
+    "stop": {
+      "en": "Cross the churchyard from Kerkboog. Inside, look along the nave and turn back toward the König organ.",
+      "nl": "Steek vanaf de Kerkboog het kerkhof over. Kijk binnen langs het schip en draai je om naar het König-orgel.",
+      "de": "Überquere vom Kerkboog den Kirchhof. Schau im Mittelschiff nach vorn und drehe dich zum König-Orgelwerk um.",
+      "zh": "穿过 Kerkboog 拱门进入教堂庭院。进门先沿中殿看向前方，再回头看柯尼希管风琴。"
+    }
+  },
+  "grote-markt": {
+    "zhName": "奈梅亨大市场",
+    "stop": {
+      "en": "Cross the square toward De Waag, then find the Kerkboog passage on the church side.",
+      "nl": "Steek het plein over naar De Waag en zoek daarna de Kerkboog aan de kant van de kerk.",
+      "de": "Überquere den Platz bis zur Waag und suche danach auf der Kirchenseite den Kerkboog.",
+      "zh": "先穿过广场看旧称重所，再到教堂一侧找通往庭院的 Kerkboog 拱门。"
+    }
+  },
+  "de-waag": {
+    "zhName": "旧称重所",
+    "stop": {
+      "en": "Cross to the opposite side of Grote Markt to read the stepped gable, then come closer to see the entrance at street level.",
+      "nl": "Bekijk de trapgevel vanaf de overkant van de Grote Markt en loop daarna dichterbij voor de ingang op straatniveau.",
+      "de": "Betrachte den Treppengiebel von der gegenüberliegenden Platzseite und gehe dann zum Eingang auf Straßenniveau.",
+      "zh": "先从大市场对面看完整阶梯山墙，再走近看临街入口。"
+    }
+  },
+  "lange-hezelstraat": {
+    "zhName": "长赫泽尔街",
+    "stop": {
+      "en": "Walk uphill from Hezelpoort toward Grote Markt. Look above the shop signs at the upper storeys along the way.",
+      "nl": "Loop vanaf de Hezelpoort omhoog naar de Grote Markt en kijk onderweg boven de winkelborden naar de verdiepingen.",
+      "de": "Gehe vom Hezelpoort bergauf zum Grote Markt und schau unterwegs über die Ladenschilder zu den Obergeschossen.",
+      "zh": "从 Hezelpoort 朝大市场上坡走，沿路抬头看招牌上方保留的老立面。"
+    }
+  },
+  "marienburgkapel": {
+    "zhName": "马里恩堡礼拜堂",
+    "stop": {
+      "en": "Walk onto the open square for the chapel’s side wall and buttresses, then enter for the city history exhibition during opening hours.",
+      "nl": "Loop het plein op voor de zijgevel en steunberen. Ga tijdens openingstijden naar binnen voor de tentoonstelling over de stad.",
+      "de": "Gehe auf den offenen Platz zur Seitenwand und den Strebepfeilern. Besuche während der Öffnungszeiten die Ausstellung zur Stadtgeschichte.",
+      "zh": "先到广场开阔处看侧墙和扶壁，展馆开放时再进礼拜堂看城市历史展。"
+    }
+  },
+  "valkhofpark": {
+    "zhName": "瓦尔克霍夫公园",
+    "stop": {
+      "en": "Follow the ridge path past the two chapel sites and pause on the river side for the Waalbrug view.",
+      "nl": "Volg het pad over de hoogte langs de twee kapellocaties en stop aan de rivierkant voor het uitzicht op de Waalbrug.",
+      "de": "Folge dem Höhenweg an den beiden Kapellenstandorten vorbei und halte auf der Flussseite für den Blick zur Waalbrug.",
+      "zh": "沿山脊园路依次经过圣尼古拉礼拜堂和巴巴罗萨遗迹，再到临河一侧看瓦尔桥。"
+    }
+  },
+  "sint-nicolaaskapel": {
+    "zhName": "圣尼古拉礼拜堂",
+    "stop": {
+      "en": "Circle the chapel on the park path. On the next side, compare the shape of the window openings with the outline of the walls.",
+      "nl": "Loop over het parkpad om de kapel heen en vergelijk aan de volgende zijde de raamopeningen met de vorm van de muren.",
+      "de": "Gehe auf dem Parkweg um die Kapelle und vergleiche auf der nächsten Seite die Fensteröffnungen mit der Form der Mauern.",
+      "zh": "沿园路绕到礼拜堂另一面，对照窗洞的形状与多边形墙体的转折。"
+    }
+  },
+  "barbarossa-ruine": {
+    "zhName": "巴巴罗萨遗迹",
+    "stop": {
+      "en": "Walk from the ridge path to the opening in the ruin and follow the curve of the surviving wall from the public path.",
+      "nl": "Loop vanaf het pad over de hoogte naar de opening en volg vanaf het openbare pad de kromming van de overgebleven muur.",
+      "de": "Gehe vom Höhenweg zur Öffnung und folge vom öffentlichen Weg aus der Rundung der erhaltenen Mauer.",
+      "zh": "从山脊园路走到残墙开口对面，再沿公共步道看清现存墙体的弧线。"
+    }
+  },
+  "valkhof-museum": {
+    "zhName": "瓦尔克霍夫博物馆",
+    "stop": {
+      "en": "Enter at Kelfkensbos 59 at the time on your ticket. Start with the Roman collection and leave time for a walk on the Valkhof ridge afterward.",
+      "nl": "Ga op het tijdstip van je ticket naar Kelfkensbos 59. Begin bij de Romeinse collectie en houd tijd over voor een wandeling op het Valkhof.",
+      "de": "Gehe zur Einlasszeit auf deiner Karte zum Kelfkensbos 59. Beginne mit der römischen Sammlung und plane danach einen Spaziergang auf dem Valkhof ein.",
+      "zh": "按票面时段到 Kelfkensbos 59 入馆，先看罗马时期馆藏，出馆后留时间走一段瓦尔克霍夫山脊。"
+    }
+  },
+  "de-bastei": {
+    "zhName": "德巴斯泰博物馆",
+    "stop": {
+      "en": "Descend from Valkhof using the Veerpoort steps or the adjacent lift. Start with the river defences inside, then trace the riverbank along Waalkade.",
+      "nl": "Daal vanaf het Valkhof af via de Veerpoorttrappen of de lift ernaast. Bekijk binnen eerst de rivierverdediging en wandel daarna over de Waalkade.",
+      "de": "Gehe vom Valkhof über die Veerpoorttreppe oder mit dem Aufzug hinunter. Beginne im Museum bei der Flussbefestigung und gehe danach an der Waalkade entlang.",
+      "zh": "从瓦尔克霍夫山丘走 Veerpoort 台阶或搭旁边的电梯下到河岸。进馆先看河防遗构，出馆再沿 Waalkade 走一段。"
+    }
+  },
+  "waalkade": {
+    "zhName": "瓦尔河码头",
+    "stop": {
+      "en": "From Lage Markt, join the quay and walk upriver toward the Waalbrug, keeping the boarding areas clear.",
+      "nl": "Loop vanaf de Lage Markt naar de kade en ga stroomopwaarts richting de Waalbrug. Houd de opstapplaatsen vrij.",
+      "de": "Gehe vom Lage Markt zum Kai und flussaufwärts zur Waalbrug. Halte die Schiffsanleger frei.",
+      "zh": "从 Lage Markt 接上码头步道，逆流朝瓦尔桥走，经过停船处给上下船的游客留出空间。"
+    }
+  },
+  "besiendershuis": {
+    "zhName": "贝西恩德斯故居",
+    "stop": {
+      "en": "Turn off Waalkade into Steenstraat and stop on the public side of the street to look at the gable and projecting brickwork.",
+      "nl": "Sla vanaf de Waalkade de Steenstraat in en bekijk vanaf de openbare weg de topgevel en het uitspringende metselwerk.",
+      "de": "Biege von der Waalkade in die Steenstraat ein. Betrachte von der öffentlichen Straße den Giebel und das vorspringende Mauerwerk.",
+      "zh": "从 Waalkade 转入 Steenstraat，在公共路段停下来看山墙和凸出的砖饰。"
+    }
+  },
+  "commanderie": {
+    "zhName": "圣约翰骑士团旧址",
+    "stop": {
+      "en": "Enter Franseplaats from Lage Markt. From the open square, compare the building wings before heading back toward the quay.",
+      "nl": "Loop vanaf de Lage Markt de Franseplaats op. Vergelijk vanaf het plein de vleugels en ga daarna richting de kade.",
+      "de": "Gehe vom Lage Markt auf die Franseplaats. Vergleiche vom Platz die Gebäudeflügel und gehe dann Richtung Kai.",
+      "zh": "从 Lage Markt 走到 Franseplaats，在广场上看清各翼楼的布局，再朝码头方向走。"
+    }
+  },
+  "waalbrug": {
+    "zhName": "瓦尔桥",
+    "stop": {
+      "en": "From the Hunnerpark side, take the marked pedestrian approach. For a shorter stop, return to the ridge for a view of the arch and the quay.",
+      "nl": "Neem vanaf het Hunnerpark de aangegeven voetgangersroute. Keer voor een kort bezoek terug naar de hoogte voor zicht op de boog en de kade.",
+      "de": "Nutze vom Hunnerpark den ausgeschilderten Fußweg. Für einen kurzen Besuch kehre zur Höhe mit Blick auf Bogen und Kai zurück.",
+      "zh": "从 Hunnerpark 一侧走标示的人行引道。时间紧就回山丘观景，桥拱和码头都能看到。"
+    }
+  },
+  "de-oversteek": {
+    "zhName": "渡河纪念桥",
+    "stop": {
+      "en": "Look for the memorial information near the approach, then follow the pedestrian path and look for the paired lights.",
+      "nl": "Lees bij de aanloop de herdenkingsinformatie en volg het voetpad langs de lampen die in paren staan.",
+      "de": "Lies am Brückenzugang die Gedenkinformation und folge dem Fußweg an den paarweise angeordneten Leuchten vorbei.",
+      "zh": "先在引桥附近阅读纪念说明，再沿人行通道上桥，留意成对设置的灯具。"
+    }
+  },
+  "snelbinder": {
+    "zhName": "斯内尔宾德步行与自行车桥",
+    "stop": {
+      "en": "Join the signed path beside the railway and stay on the pedestrian side. On the crossing, look back south toward the lower town.",
+      "nl": "Neem het aangegeven pad langs het spoor en blijf aan de voetgangerskant. Kijk op de brug zuidwaarts terug naar de Benedenstad.",
+      "de": "Nimm den ausgeschilderten Weg entlang der Bahn und bleibe auf der Fußgängerseite. Blicke auf der Brücke nach Süden zur Unterstadt zurück.",
+      "zh": "从标示入口走上铁路旁的通道，沿人行一侧过桥。上桥后向南回望奈梅亨下城区。"
+    }
+  },
+  "spiegelwaal": {
+    "zhName": "斯皮赫尔瓦尔分洪水道",
+    "stop": {
+      "en": "Begin on De Lentloper and look along the channel. Continue on the upper path when access to the low banks is closed.",
+      "nl": "Begin op De Lentloper en kijk in de lengterichting van de nevengeul. Volg het hoge pad als de lage oevers zijn afgesloten.",
+      "de": "Beginne auf De Lentloper und blicke längs des Seitenarms. Nutze bei gesperrtem Tiefufer den höher gelegenen Weg.",
+      "zh": "从 De Lentloper 桥上沿水道望向远处。低岸封闭时沿上层步道继续。"
+    }
+  },
+  "veur-lent": {
+    "zhName": "弗尔伦特河岛",
+    "stop": {
+      "en": "Cross De Lentloper onto the island and take the city-facing path first. Return toward the bridge along the side facing the channel.",
+      "nl": "Steek via De Lentloper over. Volg eerst het pad aan de stadskant en keer via de kant van de nevengeul terug naar de brug.",
+      "de": "Überquere De Lentloper zur Insel und nimm zuerst den stadtnahen Weg. Gehe auf der Seite des Nebenarms zur Brücke zurück.",
+      "zh": "经 De Lentloper 桥上岛，先走面向老城的一侧，再从分洪水道一侧往桥头返回。"
+    }
+  },
+  "ooijpolder": {
+    "zhName": "奥伊圩田",
+    "stop": {
+      "en": "From Ooij, join the signed dike route and look across the meadows. Pick a turning point before leaving the dike for low ground.",
+      "nl": "Volg vanaf Ooij de aangegeven dijkroute en kijk over de weilanden. Kies vóór een afdaling een keerpunt.",
+      "de": "Folge von Ooij dem ausgeschilderten Deichweg und blicke über die Wiesen. Lege vor einem Abstieg ins Tiefland den Umkehrpunkt fest.",
+      "zh": "从 Ooij 村接上有标示的堤顶路，沿堤俯看草甸。走短线就留在堤上，选好折返点再往前走。"
+    }
+  },
+  "hunnerpark": {
+    "zhName": "洪讷公园",
+    "stop": {
+      "en": "From Kelfkensbos, take the lower path by the walls and work uphill toward the Belvédère lookout.",
+      "nl": "Neem vanaf het Kelfkensbos het lage pad langs de muren en loop omhoog richting de Belvédère.",
+      "de": "Nimm vom Kelfkensbos den unteren Weg an der Mauer und gehe bergauf zur Belvédère.",
+      "zh": "从 Kelfkensbos 进入公园，先走城墙下方的园路，再沿坡向 Belvédère 观景塔走。"
+    }
+  },
+  "belvedere": {
+    "zhName": "贝尔韦代雷观景塔",
+    "stop": {
+      "en": "Approach along the park path, then return by the lower path for a full view of the tower above the slope.",
+      "nl": "Nader de toren over het parkpad en neem het lagere pad terug voor het volledige zicht op de toren boven de helling.",
+      "de": "Gehe auf dem Parkweg zum Turm und nimm den unteren Weg zurück, um den ganzen Turm über dem Hang zu sehen.",
+      "zh": "沿园路接近塔楼，回程走较低的步道，从坡下看完整塔身。"
+    }
+  },
+  "kelfkensbos": {
+    "zhName": "凯尔夫肯斯博斯广场",
+    "stop": {
+      "en": "From Burchtstraat, cross toward the Noviomagus monument and look back at the museum frontage before entering Valkhofpark.",
+      "nl": "Steek vanaf de Burchtstraat over naar het Noviomagusmonument en kijk terug naar de museumgevel voordat je het Valkhofpark inloopt.",
+      "de": "Gehe von der Burchtstraat zum Noviomagus-Denkmal und blicke vor dem Valkhofpark zur Museumsfassade zurück.",
+      "zh": "从 Burchtstraat 走到 Noviomagus 纪念物，回望博物馆正面后再进瓦尔克霍夫公园。"
+    }
+  },
+  "keizer-karelplein": {
+    "zhName": "查理大帝广场",
+    "stop": {
+      "en": "Follow the marked crossings around the roundabout and pause on De Vereeniging’s forecourt to look back across the square.",
+      "nl": "Volg de aangegeven oversteekplaatsen rond het plein en kijk vanaf het voorplein van De Vereeniging terug.",
+      "de": "Nutze die markierten Übergänge am Kreisverkehr und blicke vom Vorplatz der Vereeniging über den Platz zurück.",
+      "zh": "沿环岛外围走标示过街通道，到音乐厅前场停一停，再回看广场。"
+    }
+  },
+  "de-vereeniging": {
+    "zhName": "德弗雷尼欣音乐厅",
+    "stop": {
+      "en": "Start at the forecourt to see the entrance arches. For a performance, follow the hall and doors shown in your booking.",
+      "nl": "Bekijk vanaf het voorplein de bogen bij de entree. Volg voor een voorstelling de zaal- en toegangsinformatie op je boeking.",
+      "de": "Betrachte vom Vorplatz die Eingangsbögen. Halte dich bei einer Vorstellung an Saal und Einlass auf deiner Buchung.",
+      "zh": "先在前场看入口拱券。来看演出时，按订票信息找对应的厅和入口。"
+    }
+  },
+  "stadsschouwburg": {
+    "zhName": "奈梅亨市剧院",
+    "stop": {
+      "en": "Stand diagonally across the forecourt to see the projecting part of the façade. Then use the entrance indicated for your performance.",
+      "nl": "Bekijk het uitstekende geveldeel schuin vanaf het voorplein en volg daarna de ingang die voor jouw voorstelling is aangegeven.",
+      "de": "Betrachte den vorspringenden Fassadenteil schräg vom Vorplatz und nutze danach den für deine Vorstellung angegebenen Eingang.",
+      "zh": "从前场斜看向外伸出的立面，再按演出通知走指定入口。"
+    }
+  },
+  "goffertpark": {
+    "zhName": "霍弗特公园",
+    "stop": {
+      "en": "From Steinweglaan, follow the paths along the edge of the open lawn, then take an open route back along the trees.",
+      "nl": "Volg vanaf de Steinweglaan de paden langs het open grasveld en kies een open terugweg langs de bomen.",
+      "de": "Folge von der Steinweglaan den Wegen am Rand der Wiese und nimm einen offenen Rückweg entlang der Bäume.",
+      "zh": "从 Steinweglaan 入园，沿开阔草坪边缘走一段，再顺着树列旁开放的园路返回。"
+    }
+  },
+  "museumpark-orientalis": {
+    "zhName": "东方宗教博物馆公园",
+    "stop": {
+      "en": "Start at the visitor entrance and follow the signed paths between the outdoor displays. Leave time for the walk between the entrance and the Beth Juda area.",
+      "nl": "Begin bij de bezoekersingang en volg de aangegeven paden tussen de buitenpresentaties. Reken looptijd tussen de ingang en Beth Juda.",
+      "de": "Beginne am Besuchereingang und folge den markierten Wegen zwischen den Außenbereichen. Plane Gehzeit bis Beth Juda ein.",
+      "zh": "从游客入口出发，沿标示步道串联户外展区，给入口与 Beth Juda 展区之间的步行留足时间。"
+    }
+  },
+  "vrijheidsmuseum": {
+    "zhName": "自由博物馆",
+    "stop": {
+      "en": "Walk up to the dome from Wylerbaan. Inside, follow the exhibition chronology and pause at the accounts from the Nijmegen border region.",
+      "nl": "Loop vanaf de Wylerbaan naar de koepel. Volg binnen de tijdlijn en sta stil bij de verhalen uit de Nijmeegse grensregio.",
+      "de": "Gehe von der Wylerbaan zur Kuppel. Folge drinnen der Zeitleiste und halte bei den Berichten aus der Grenzregion um Nijmegen.",
+      "zh": "从 Wylerbaan 走向穹顶馆舍，进馆顺着展览时间线参观，重点留意奈梅亨边境地区的亲历记录。"
+    }
+  },
+  "doornenburg": {
+    "zhName": "多尔嫩堡城堡",
+    "stop": {
+      "en": "Approach from Kerkstraat and look at the outer bailey first. Continue toward the main castle at the time shown on your ticket.",
+      "nl": "Kom vanaf de Kerkstraat en bekijk eerst de voorburcht. Ga op het tijdstip van je ticket verder naar de hoofdburcht.",
+      "de": "Komme von der Kerkstraat und sieh dir zuerst die Vorburg an. Gehe zur gebuchten Zeit weiter zur Hauptburg.",
+      "zh": "从 Kerkstraat 走到城堡，先看前堡；预约入内的游客再按票面时段前往主堡。"
+    }
+  },
+  "duivelsberg": {
+    "zhName": "魔鬼山",
+    "stop": {
+      "en": "Pick a signed loop at the trail entrance. Before descending the first steep section, decide whether to continue the loop or return along the same path.",
+      "nl": "Kies bij de ingang een gemarkeerde lus. Beslis vóór de eerste steile afdaling of je de lus vervolgt of over hetzelfde pad teruggaat.",
+      "de": "Wähle am Einstieg einen markierten Rundweg. Entscheide vor dem ersten steilen Abstieg, ob du die Runde fortsetzt oder auf demselben Weg zurückgehst.",
+      "zh": "从步道入口选一条有标记的环线。到第一段陡坡上方先看路面，再决定走完整环还是原路返回。"
+    }
+  },
+  "mookerheide": {
+    "zhName": "莫克石南荒原",
+    "stop": {
+      "en": "Follow the marked path through the trees until it opens onto the heath. Stop at a marked viewpoint toward the Maas valley.",
+      "nl": "Volg het gemarkeerde pad door het bos tot de open heide en stop bij een aangegeven uitzichtpunt richting het Maasdal.",
+      "de": "Folge dem markierten Waldweg bis zur offenen Heide und halte an einem ausgewiesenen Aussichtspunkt zum Maastal.",
+      "zh": "沿标记林径走到视野开阔的石南地，在面向默兹河谷的标示观景点停留。"
+    }
+  },
+  "kasteel-hernen": {
+    "zhName": "海尔嫩城堡",
+    "stop": {
+      "en": "Begin on Dorpsstraat and look at the brick walls from across the moat. During your booked visit, look for the covered wall walks inside.",
+      "nl": "Begin aan de Dorpsstraat en bekijk de bakstenen muren vanaf de overkant van de gracht. Bekijk tijdens je geboekte bezoek de overdekte weergangen.",
+      "de": "Beginne an der Dorpsstraat mit dem Blick über den Graben auf die Backsteinmauern. Achte beim gebuchten Besuch auf die überdachten Wehrgänge.",
+      "zh": "从 Dorpsstraat 走到护城河边，先隔水看砖墙；入内参观时再找有屋顶的城墙巡道。"
+    }
+  },
+  "kasteel-wijchen": {
+    "zhName": "怀亨城堡",
+    "stop": {
+      "en": "Follow the path toward the castle from Kasteellaan. See the façade across the moat, then continue to the museum entrance for local history.",
+      "nl": "Volg vanaf de Kasteellaan het pad naar het kasteel. Bekijk de gevel over de gracht en ga verder naar de ingang van het museum voor de lokale geschiedenis.",
+      "de": "Folge von der Kasteellaan dem Weg zur Burg. Betrachte die Fassade über den Graben und gehe zur Museumstür für die Ortsgeschichte.",
+      "zh": "从 Kasteellaan 沿小径走向城堡，先隔护城河看立面，再进博物馆看怀亨地方史。"
+    }
+  },
+  "goffertstadion": {
+    "zhName": "霍弗特球场",
+    "stop": {
+      "en": "Walk through Goffertpark to Stadionplein and find the gate printed on your ticket. Choose your return route before joining the entrance queue.",
+      "nl": "Loop door het Goffertpark naar het Stadionplein en zoek de poort op je ticket. Kies je terugroute voordat je aansluit bij de ingang.",
+      "de": "Gehe durch den Goffertpark zum Stadionplein und suche den Zugang auf deiner Eintrittskarte. Wähle den Rückweg, bevor du dich anstellst.",
+      "zh": "穿过霍弗特公园到 Stadionplein，按球票找对应闸口。排队进场前先选好散场后的返程方向。"
+    }
+  }
+}
