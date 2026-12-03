@@ -47,7 +47,7 @@ export default async function PlacePage({ params }: Props) {
   const kind = place.kind as keyof typeof copy.kinds;
   const mapAddress = place.mapAddress ?? place.address;
   const notes = featuredVisitNotes[slug];
-  const map = placeMap(place.name, notes ? `${mapAddress}, Netherlands` : mapAddress);
+  const map = placeMap(place.name, `${mapAddress}, Netherlands`);
   const editorial = nearbyEditorial(locale);
   const faq = place.faq[locale];
   const guide = visitGuide(place, locale, copy.hours[kind]);
@@ -69,6 +69,13 @@ export default async function PlacePage({ params }: Props) {
     travelmode: 'walking',
   }).toString();
 
+  const firstStopQuestion = {
+    en: 'What should I visit first after arriving?',
+    nl: 'Wat bekijk ik als eerste na aankomst?',
+    de: 'Was schaue ich mir nach der Ankunft zuerst an?',
+    zh: '到了以后从哪里开始逛？',
+  }[locale];
+  const transport = notes?.transport[locale] ?? (walkFromStation ? copy.walk : copy.regional);
   const extraQuestion = practicalQuestion(slug, locale);
   const questions: { question: string; answer: string; href?: string; label?: string }[] = [
     { question: editorial.hoursQuestion, answer: guide.hours, href: guide.hoursUrl, label: t.programme },
@@ -76,6 +83,7 @@ export default async function PlacePage({ params }: Props) {
     { question: editorial.startQuestion, answer: place.approach, href: mapAddress === place.approach ? map : localWalk.href, label: copy.maps },
     { question: editorial.ticketQuestion, answer: guide.ticket, href: guide.ticketUrl, label: t.prices },
     { question: editorial.timeQuestion, answer: guide.duration },
+    { question: firstStopQuestion, answer: visitStop },
     { question: editorial.photoQuestion, answer: place.viewpoint[locale] },
     ...(notes ? [{ question: notes.faq.question[locale], answer: notes.faq.answer[locale] }] : []),
     ...(extraQuestion ? [extraQuestion] : []),
@@ -103,131 +111,37 @@ export default async function PlacePage({ params }: Props) {
             <a className="mt-5 self-start rounded-full bg-white/15 px-5 py-2.5 font-semibold text-white backdrop-blur-sm hover:bg-white/25" href={map} aria-label={`${copy.maps} · ${name}`}>{copy.maps}</a>
           </div>
         </section>
-        <section className="px-5 py-10 sm:px-8 sm:py-14" style={{ background: 'var(--bg-secondary)' }}>
-          <div className="mx-auto max-w-6xl">
-            <h2 className="font-display text-3xl font-semibold">{editorial.about} {name}</h2>
-            <div className="mt-4 h-0.5 w-12" style={{ background: 'var(--accent)' }} />
-            <p className="mt-4 max-w-3xl leading-relaxed">{notes?.about[locale] ?? managementText(locale, slug, place.operator)}</p>
-            <a href={place.source} className="mt-3 inline-block text-sm underline underline-offset-4">{copy.source}</a>
-          </div>
-        </section>
         <div className="section-padding">
-          <div className="mx-auto grid max-w-6xl gap-8 md:grid-cols-[3fr_2fr]">
-            <article className="space-y-8">
-              <section>
-                <h2 className="font-display mb-3 text-3xl font-semibold">{t.intro} · {name}</h2>
-                <p className="leading-relaxed">{place.description[locale]}</p>
-              </section>
-              <section className="rounded-2xl border p-5 sm:p-6" style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }}>
-                <h2 className="font-display mb-3 text-2xl font-semibold">{editorial.advice}</h2>
-                <p><strong>{t.time}</strong> · {guide.duration}</p>
-                <p className="mt-2"><strong>{editorial.arrival}</strong> · {place.approach}</p>
-                {notes && <p className="mt-2">{notes.advice[locale]}</p>}
-              </section>
-              <section>
-                <h2 className="font-display mb-3 text-2xl font-semibold">{t.highlights}</h2>
-                <p>{notes?.highlights[locale] ?? place.tagline[locale]}</p>
-              </section>
-              <section id="hours" className="scroll-mt-20">
-                <h2 className="font-display mb-3 text-2xl font-semibold">{t.hours}</h2>
-                <p>{guide.hours}</p>
-                {guide.hoursUrl && <a href={guide.hoursUrl} className="mt-2 inline-block underline underline-offset-4">{t.programme}</a>}
-              </section>
-              <section>
-                <h2 className="font-display mb-3 text-2xl font-semibold">{t.tickets}</h2>
-                <p>{guide.ticket}</p>
-                {guide.ticketUrl && <a href={guide.ticketUrl} className="mt-2 inline-block underline underline-offset-4">{t.prices}</a>}
-              </section>
-              <section>
-                <h2 className="font-display mb-3 text-2xl font-semibold">{copy.transport}</h2>
-                <p>{notes?.transport[locale] ?? (walkFromStation ? copy.walk : copy.regional)}</p>
-                <a href={directions.href} className="mt-2 inline-block underline underline-offset-4">{copy.directions}</a>
-              </section>
-              <section>
-                <h2 className="font-display mb-3 text-2xl font-semibold">{t.experience}</h2>
-                <p className="leading-relaxed">{place.history[locale]}</p>
-              </section>
-              <section>
-                <h2 className="font-display mb-3 text-2xl font-semibold">{editorial.route}</h2>
-                <ol className="list-decimal space-y-3 pl-5">
-                  <li><strong>{editorial.arrival}</strong>
-                    <div><a href={place.approach === mapAddress ? map : localWalk.href} className="underline underline-offset-4">{place.approach}</a></div>
-                  </li>
-                  <li>{visitStop}</li>
-                  {notes && <li>{notes.nextStep[locale]}</li>}
-                  <li><a href="#viewpoint" className="font-semibold underline underline-offset-4">{editorial.viewpoint}</a><p>{place.viewpoint[locale]}</p></li>
-                  {connections.length > 0 && (
-                    <li><strong>{copy.next}</strong>
-                      <ul className="mt-1 space-y-1">
-                        {connections.map((stop) => (
-                          <li key={stop.slug}><a className="underline underline-offset-4" href={`/${locale}/nearby/${stop.slug}`}>{nearbyDisplayName(stop, locale)}</a></li>
-                        ))}
-                      </ul>
-                    </li>
-                  )}
-                </ol>
-              </section>
-              <section>
-                <h2 className="font-display mb-3 text-2xl font-semibold">{t.notice}</h2>
-                <p>{guide.notice}</p>
-              </section>
-              <section id="viewpoint" className="scroll-mt-20">
-                <h2 className="font-display mb-3 text-2xl font-semibold">{editorial.viewpoint}</h2>
-                <figure>
-                  <img src={place.photo.path} alt={name} loading="lazy"
-                    className="max-h-[32rem] w-full rounded-2xl object-contain"
-                    style={{ background: 'var(--bg-secondary)' }} />
-                  <figcaption className="mt-2 text-sm" style={{ color: 'var(--text-secondary)' }}>
-                    {name} · <a href={place.photo.credit} className="underline underline-offset-4">{copy.photo}</a>
-                    {' · '}{place.photo.author}
-                    {place.photo.licence && <> · {place.photo.licence.startsWith('https://')
-                      ? <a href={place.photo.licence} className="underline underline-offset-4">{place.photo.licence.replace(/^https:\/\/creativecommons.org\//, '').replace(/\/$/, '')}</a>
-                      : ({ zh: '公有领域', en: 'Public domain', nl: 'Publiek domein', de: 'Gemeinfrei' }[locale])}</>}
-                  </figcaption>
-                </figure>
-                <p className="mt-3 leading-relaxed">{place.viewpoint[locale]}</p>
-                {notes && <p className="mt-2 leading-relaxed">{notes.photoTip[locale]}</p>}
-              </section>
-              <section>
-                <h2 className="font-display mb-3 text-2xl font-semibold">{t.stay}</h2>
-                <p>{guide.lodging}</p>
-              </section>
-              <section id="reviews" className="scroll-mt-20">
-                <h2 className="font-display mb-3 text-2xl font-semibold">{copy.reviews}</h2>
-                <a href={map} className="underline underline-offset-4">{copy.current}</a>
-              </section>
-              <section>
-                <h2 className="font-display mb-3 text-2xl font-semibold">{t.guide}</h2>
-                <address className="not-italic">{place.address}</address>
-                {place.mapAddress && <p className="mt-1">{editorial.arrival} · {place.mapAddress}</p>}
-                <div className="mt-2 flex flex-wrap gap-x-4 gap-y-2">
-                  <a href={map} className="underline underline-offset-4">{copy.maps}</a>
-                  <a href={directions.href} className="underline underline-offset-4">{copy.directions}</a>
-                </div>
-              </section>
-              <section>
-                <h2 className="font-display mb-3 text-2xl font-semibold">{editorial.faq}</h2>
-                <dl className="space-y-4">
-                  {questions.map(({ question, answer, href, label }) => (
-                    <div key={question}>
-                      <dt className="font-semibold">{question}</dt>
-                      <dd>
-                        {answer}
-                        {href && <a href={href} className="ml-2 underline underline-offset-4">{label}</a>}
-                      </dd>
-                    </div>
-                  ))}
-                </dl>
-                <a href={`/${locale}/nearby`} className="mt-5 inline-block underline underline-offset-4">{editorial.all}</a>
-              </section>
-            </article>
-            <aside className="order-first self-start rounded-2xl border p-6 md:order-none" style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }}>
+          <article className="mx-auto max-w-4xl space-y-8">
+            <section>
+              <h2 className="font-display mb-3 text-3xl font-semibold">{t.intro} · {name}</h2>
+              <p className="leading-relaxed">{place.description[locale]}</p>
+            </section>
+            <section className="rounded-2xl border p-5 sm:p-6" style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }}>
+              <h2 className="font-display mb-3 text-2xl font-semibold">{editorial.advice}</h2>
+              <p><strong>{t.time}</strong> · {guide.duration}</p>
+              <p className="mt-2"><strong>{editorial.arrival}</strong> · {place.approach}</p>
+              <p className="mt-2">{notes?.advice[locale] ?? guide.planning}</p>
+            </section>
+            <section>
+              <h2 className="font-display mb-3 text-2xl font-semibold">{t.highlights}</h2>
+              <p>{notes?.highlights[locale] ?? place.tagline[locale]}</p>
+            </section>
+            <section className="rounded-2xl px-5 py-7 sm:px-8" style={{ background: 'var(--bg-secondary)' }}>
+              <h2 className="font-display text-3xl font-semibold">{editorial.about} {name}</h2>
+              <div className="mt-4 h-0.5 w-12" style={{ background: 'var(--accent)' }} />
+              <p className="mt-4 max-w-3xl leading-relaxed">{notes?.about[locale] ?? managementText(locale, slug, place.operator)}</p>
+              <a href={place.source} className="mt-3 inline-block text-sm underline underline-offset-4">{copy.source}</a>
+            </section>
+            <section className="rounded-2xl border p-6" style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }}>
               <h2 className="font-display mb-4 text-2xl font-semibold">{editorial.details}</h2>
               <table className="w-full text-left text-sm">
                 <tbody className="divide-y" style={{ borderColor: 'var(--border-color)' }}>
                   {[
+                    [t.name, name],
                     [t.type, copy.kinds[kind]],
                     [copy.location, place.address],
+                    ...(place.approach !== place.address ? [[editorial.arrival, place.approach]] : []),
                     [copy.operator, operatorName(locale, place.operator)],
                     [t.time, guide.duration],
                     [t.hours, guide.hours],
@@ -244,8 +158,102 @@ export default async function PlacePage({ params }: Props) {
                 <a href={place.source} className="underline underline-offset-4">{copy.source}</a>
                 <a href={map} className="underline underline-offset-4">{copy.maps}</a>
               </div>
-            </aside>
-          </div>
+            </section>
+            <section id="hours" className="scroll-mt-20">
+              <h2 className="font-display mb-3 text-2xl font-semibold">{t.hours}</h2>
+              <p>{guide.hours}</p>
+              {guide.hoursUrl && <a href={guide.hoursUrl} className="mt-2 inline-block underline underline-offset-4">{t.programme}</a>}
+            </section>
+            <section>
+              <h2 className="font-display mb-3 text-2xl font-semibold">{t.tickets}</h2>
+              <p>{guide.ticket}</p>
+              {guide.ticketUrl && <a href={guide.ticketUrl} className="mt-2 inline-block underline underline-offset-4">{t.prices}</a>}
+            </section>
+            <section>
+              <h2 className="font-display mb-3 text-2xl font-semibold">{copy.transport}</h2>
+              <p>{transport}</p>
+              {place.approach !== place.address && <p className="mt-2">{editorial.arrival} · {place.approach}</p>}
+              <a href={directions.href} className="mt-2 inline-block underline underline-offset-4">{copy.directions}</a>
+            </section>
+            <section>
+              <h2 className="font-display mb-3 text-2xl font-semibold">{t.experience}</h2>
+              <p className="leading-relaxed">{place.history[locale]}</p>
+            </section>
+            <section>
+              <h2 className="font-display mb-3 text-2xl font-semibold">{editorial.route}</h2>
+              <ol className="list-decimal space-y-3 pl-5">
+                <li><strong>{editorial.arrival}</strong>
+                  <div><a href={place.approach === mapAddress ? map : localWalk.href} className="underline underline-offset-4">{place.approach}</a></div>
+                </li>
+                <li>{visitStop}</li>
+                {notes && <li>{notes.nextStep[locale]}</li>}
+                <li><a href="#viewpoint" className="font-semibold underline underline-offset-4">{editorial.viewpoint}</a><p>{place.viewpoint[locale]}</p></li>
+                {connections.length > 0 && (
+                  <li><strong>{copy.next}</strong>
+                    <ul className="mt-1 space-y-1">
+                      {connections.map((stop) => (
+                        <li key={stop.slug}><a className="underline underline-offset-4" href={`/${locale}/nearby/${stop.slug}`}>{nearbyDisplayName(stop, locale)}</a></li>
+                      ))}
+                    </ul>
+                  </li>
+                )}
+              </ol>
+            </section>
+            <section>
+              <h2 className="font-display mb-3 text-2xl font-semibold">{t.notice}</h2>
+              <p>{guide.notice}</p>
+            </section>
+            <section id="viewpoint" className="scroll-mt-20">
+              <h2 className="font-display mb-3 text-2xl font-semibold">{editorial.viewpoint}</h2>
+              <figure>
+                <img src={place.photo.path} alt={name} loading="lazy"
+                  className="max-h-[32rem] w-full rounded-2xl object-contain"
+                  style={{ background: 'var(--bg-secondary)' }} />
+                <figcaption className="mt-2 text-sm" style={{ color: 'var(--text-secondary)' }}>
+                  {name} · <a href={place.photo.credit} className="underline underline-offset-4">{copy.photo}</a>
+                  {' · '}{place.photo.author}
+                  {place.photo.licence && <> · {place.photo.licence.startsWith('https://')
+                    ? <a href={place.photo.licence} className="underline underline-offset-4">{place.photo.licence.replace(/^https:\/\/creativecommons.org\//, '').replace(/\/$/, '')}</a>
+                    : ({ zh: '公有领域', en: 'Public domain', nl: 'Publiek domein', de: 'Gemeinfrei' }[locale])}</>}
+                </figcaption>
+              </figure>
+              <p className="mt-3 leading-relaxed">{place.viewpoint[locale]}</p>
+              {notes && <p className="mt-2 leading-relaxed">{notes.photoTip[locale]}</p>}
+            </section>
+            <section>
+              <h2 className="font-display mb-3 text-2xl font-semibold">{t.stay}</h2>
+              <p>{guide.lodging}</p>
+            </section>
+            <section id="reviews" className="scroll-mt-20">
+              <h2 className="font-display mb-3 text-2xl font-semibold">{copy.reviews}</h2>
+              <a href={map} className="underline underline-offset-4">{copy.current}</a>
+            </section>
+            <section>
+              <h2 className="font-display mb-3 text-2xl font-semibold">{t.guide}</h2>
+              <address className="not-italic">{place.address}</address>
+              {place.mapAddress && <p className="mt-1">{editorial.arrival} · {place.mapAddress}</p>}
+              <div className="mt-2 flex flex-wrap gap-x-4 gap-y-2">
+                <a href={map} className="underline underline-offset-4">{copy.maps}</a>
+                <a href={directions.href} className="underline underline-offset-4">{copy.directions}</a>
+              </div>
+            </section>
+            <section>
+              <h2 className="font-display mb-3 text-2xl font-semibold">{editorial.faq}</h2>
+              <dl className="space-y-4">
+                {questions.map(({ question, answer, href, label }) => (
+                  <div key={question}>
+                    <dt className="font-semibold">{question}</dt>
+                    <dd>
+                      {answer}
+                      {href && <a href={href} className="ml-2 underline underline-offset-4">{label}</a>}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+              <a href={`/${locale}/nearby`} className="mt-5 inline-block underline underline-offset-4">{editorial.all}</a>
+            </section>
+
+          </article>
         </div>
       </main>
       <Footer />

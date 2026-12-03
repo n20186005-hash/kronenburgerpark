@@ -14,10 +14,15 @@ type VisitFacts = {
 };
 
 const facts: Record<string, VisitFacts> = {
-  velorama: { hoursUrl: 'https://www.velorama.nl/', ticketUrl: 'https://www.velorama.nl/' },
+  velorama: {
+    hours: localized('Daily 12:00–17:00. Closed on 25 and 26 December, 1 January and during the Nijmegen Four Days Marches.', 'Dagelijks 12.00–17.00 uur. Gesloten op 25 en 26 december, 1 januari en tijdens de Nijmeegse 4Daagse.', 'Täglich 12:00–17:00 Uhr. Geschlossen am 25. und 26. Dezember, am 1. Januar und während der Nijmegener Vierdaagse.', '每日 12:00–17:00。12 月 25 日和 26 日、1 月 1 日及奈梅亨四日徒步活动期间闭馆。'),
+    hoursUrl: 'https://velorama.nl/voor-bezoekers/',
+    ticketUrl: 'https://velorama.nl/voor-bezoekers/',
+  },
   muzieum: {
-    hoursUrl: 'https://muzieum.nl/',
-    ticketUrl: 'https://muzieum.nl/',
+    hours: localized('Mon 12:00–17:00, Wed 09:30–13:00, other days 09:30–17:00. See the visitor calendar for holiday closures.', 'Ma 12.00–17.00, wo 09.30–13.00, overige dagen 09.30–17.00 uur. Feestdagsluitingen staan in de bezoekersagenda.', 'Mo 12:00–17:00, Mi 09:30–13:00, sonst 09:30–17:00 Uhr. Feiertagsschließungen stehen im Besuchskalender.', '周一 12:00–17:00，周三 09:30–13:00，其余日期 09:30–17:00。节假日闭馆安排见馆方日历。'),
+    hoursUrl: 'https://muzieum.nl/plan-je-bezoek/',
+    ticketUrl: 'https://tickets.muzieum.nl/',
     ticket: localized('Book the expedition and its start time together.', 'Boek de expeditie samen met de starttijd.', 'Buche die Expedition mit ihrer Startzeit.', '预约时同时选定体验项目和开始时间。'),
   },
   'hortus-nijmegen': {
@@ -27,7 +32,8 @@ const facts: Record<string, VisitFacts> = {
   'fort-pannerden': {
     hours: localized('11:00–17:00 on the dates listed in the fort calendar.', '11.00–17.00 uur op de dagen in de fortkalender.', '11:00–17:00 Uhr an den Tagen im Fortkalender.', '堡垒日历列出的开放日为 11:00–17:00。'),
     hoursUrl: 'https://www.fortpannerden.eu/bezoek/openingstijden/',
-    ticketUrl: 'https://www.fortpannerden.eu/bezoek/',
+    ticketUrl: 'https://www.fortpannerden.eu/bezoek/entreeprijzen/',
+    ticket: localized('Ages 12 and over €14.50, ages 4–11 €9.50, ages 0–3 free. The visitor centre and roof terrace are free. Some activities cost extra.', 'Vanaf 12 jaar € 14,50, 4–11 jaar € 9,50, 0–3 jaar gratis. Het bezoekerscentrum en dakterras zijn gratis. Voor enkele activiteiten geldt een toeslag.', 'Ab 12 Jahren 14,50 €, von 4 bis 11 Jahren 9,50 €, bis 3 Jahre frei. Besucherzentrum und Dachterrasse sind kostenlos. Für einige Aktivitäten gilt ein Aufpreis.', '12 岁及以上 14.50 欧元，4–11 岁 9.50 欧元，0–3 岁免费。游客中心和屋顶露台免费，部分体验另收费。'),
   },
   stevenskerk: {
     hoursUrl: 'https://www.stevenskerk.nl/plan-je-bezoek/openingstijden',
@@ -81,6 +87,7 @@ const facts: Record<string, VisitFacts> = {
 };
 
 const copy = {
+  name: localized('Attraction name', 'Naam van de bezienswaardigheid', 'Name der Sehenswürdigkeit', '景点名称'),
   intro: localized('Discover', 'Ontdek', 'Entdecken', '探索'),
   highlights: localized('Highlights', 'Hoogtepunten', 'Besonderheiten', '景区特色'),
   hours: localized('Opening hours', 'Openingstijden', 'Öffnungszeiten', '开放时间'),
@@ -118,7 +125,29 @@ const notices = {
   venue: localized('Check the event listing for doors, bag policy and late return transport.', 'Bekijk per evenement de opening van de deuren, het tassenbeleid en vervoer na afloop.', 'Prüfe Einlasszeit, Taschenregeln und Rückfahrt in der Veranstaltungsankündigung.', '以当场公告确认开门时间、包袋规定和散场后的返程。'),
 } as const;
 
+const planning = {
+  church: localized('Choose a visitor slot around services. Allow a separate slot for a tower climb or a concert if either is on your plan.', 'Kies een bezoektijd buiten de diensten. Plan een torenbeklimming of concert apart als je die ook wilt meepakken.', 'Wähle eine Besuchszeit außerhalb der Gottesdienste. Plane eine Turmbesteigung oder ein Konzert separat ein.', '按礼拜与访客开放时段安排入内。若还想登塔或听音乐会，另留相应的时间。'),
+  square: localized('Allow extra time on market and event days. For a quieter look at the façades, start at the edge and walk along the building fronts.', 'Reken op extra tijd bij markten en evenementen. Wil je rustig de gevels bekijken, begin dan aan de rand en loop langs de panden.', 'Plane an Markt- und Veranstaltungstagen mehr Zeit ein. Für einen ruhigen Blick auf die Fassaden beginne am Rand und gehe an den Häuserfronten entlang.', '遇市集或活动，给穿行多留一点时间。想慢慢看街景，可以从边缘进入，沿建筑立面走一段。'),
+  exterior: localized('Start with the public exterior approach. Stop across from the façade for the full outline, then look for the details mentioned below.', 'Begin op de openbare route langs de buitenkant. Bekijk eerst het silhouet vanaf de overkant en zoek daarna de details hieronder.', 'Beginne auf dem öffentlichen Weg vor dem Bauwerk. Schau dir zuerst den Umriss aus etwas Abstand an und suche dann die Details weiter unten.', '先走公共外部通道，退到能看清建筑全貌的位置，再走近观察下文提到的细部。'),
+  park: localized('Plan your walk in daylight and leave time for the return from your furthest stop. Follow the higher route if a low path is closed.', 'Plan je wandeling bij daglicht en houd tijd over voor de terugweg vanaf je verste punt. Neem de hogere route als het lage pad is afgesloten.', 'Plane die Wanderung bei Tageslicht und rechne Zeit für den Rückweg vom entferntesten Punkt ein. Nutze einen höher gelegenen Weg, wenn der untere gesperrt ist.', '把步行安排在白天，给最远一站留足折返时间。遇低处步道封闭，从开放的较高路线绕行。'),
+  museum: localized('Set the visit time around admission. Start with the collection or room you came to see, then use the remaining time for other galleries.', 'Stem je bezoektijd af op de entree. Begin met de collectie of zaal waarvoor je komt en gebruik de resterende tijd voor de overige zalen.', 'Richte deine Besuchszeit nach dem Einlass. Beginne mit der Sammlung oder dem Raum, der dich am meisten interessiert, und gehe danach in die übrigen Säle.', '先按入场时段安排行程。入馆后先去最想看的展厅，剩下的时间再看其他展区。'),
+  bridge: localized('Pick your starting bank before you leave, and decide whether you will return across the bridge or continue along the opposite bank.', 'Kies vooraf aan welke oever je begint en of je over dezelfde brug teruggaat of langs de overkant verder loopt.', 'Wähle vorab dein Startufer und entscheide, ob du über dieselbe Brücke zurückgehst oder am anderen Ufer weiterläufst.', '出发前选定从哪一岸上桥，再决定原桥折返，还是到另一岸继续走。'),
+  venue: localized('Save the event entrance and return route before departure, especially for a late finish. Use the details on your own booking.', 'Bewaar de ingang en terugreis vooraf, zeker bij een laat einde. Volg de gegevens op je reservering.', 'Speichere den Veranstaltungseingang und die Rückfahrt vorab, besonders bei spätem Ende. Halte dich an die Angaben deiner Buchung.', '提前保存活动入口和返程线路，特别是晚场。当天按自己的票面入口入场。'),
+} as const;
+
 const practicalQuestions: Partial<Record<string, { question: Localized; answer: Localized }>> = {
+  'grote-markt': {
+    question: localized('Which days have market stalls?', 'Op welke dagen staan er marktkramen?', 'An welchen Tagen stehen Marktstände auf dem Platz?', '哪几天能逛到摊位？'),
+    answer: localized('The weekly city-centre market takes place on Mondays and Saturdays. Stalls also extend into Burchtstraat.', 'De weekmarkt in het centrum is op maandag en zaterdag. De kramen staan ook in de Burchtstraat.', 'Der Wochenmarkt in der Innenstadt findet montags und samstags statt. Stände stehen auch in der Burchtstraat.', '市中心周市在周一和周六举办。除了大市场广场，Burchtstraat 也有摊位。'),
+  },
+  kelfkensbos: {
+    question: localized('When is the food market at Kelfkensbos?', 'Wanneer is er levensmiddelenmarkt op het Kelfkensbos?', 'Wann findet der Lebensmittelmarkt am Kelfkensbos statt?', 'Kelfkensbos 什么时候有食品市集？'),
+    answer: localized('The Saturday stalls run from 08:00 to 14:00, with produce, dairy and fish. Visit the nearby museum separately on its own opening schedule.', 'De zaterdagmarkt is van 08.00 tot 14.00 uur, met groente, zuivel en vis. Voor het museum gelden eigen openingstijden.', 'Der Samstagsmarkt läuft von 08:00 bis 14:00 Uhr mit Gemüse, Milchprodukten und Fisch. Das Museum hat eigene Öffnungszeiten.', '周六 08:00–14:00 有摊位卖蔬果、奶制品和鱼。若也想进附近博物馆，按馆方开放时间另作安排。'),
+  },
+  'fort-pannerden': {
+    question: localized('Which parts can I see without a ticket?', 'Welke delen kan ik zonder kaartje bekijken?', 'Welche Bereiche sind ohne Eintrittskarte zugänglich?', '哪些区域可以免费参观？'),
+    answer: localized('The visitor centre, film, shop, roof terrace and viewpoint are free during opening hours. Buy a ticket for the paid activities.', 'Het bezoekerscentrum, de film, de winkel, het dakterras en het uitzichtpunt zijn tijdens openingstijden gratis. Voor betaalde activiteiten koop je een ticket.', 'Besucherzentrum, Film, Laden, Dachterrasse und Aussichtspunkt sind während der Öffnungszeiten kostenlos. Für kostenpflichtige Angebote brauchst du ein Ticket.', '开放时段内，游客中心、影片、商店、屋顶露台和观景点均免费。参加收费体验时再购票。'),
+  },
   stevenskerk: {
     question: localized('Is the church wheelchair accessible?', 'Is de kerk rolstoeltoegankelijk?', 'Ist die Kirche rollstuhlgerecht?', '坐轮椅可以进教堂吗？'),
     answer: localized('Use the wheelchair entrance to the right of the main entrance. The church has an accessible toilet. Tower visits use stairs.', 'Neem de rolstoelingang rechts van de hoofdingang. In de kerk is een aangepast toilet. De toren bereik je via trappen.', 'Der Rollstuhleingang liegt rechts vom Haupteingang. In der Kirche gibt es eine barrierefreie Toilette. Der Turm ist über Treppen zugänglich.', '轮椅入口在正门右侧，教堂内设无障碍洗手间。登塔需要走楼梯。'),
@@ -160,5 +189,6 @@ export function visitGuide(place: Place, locale: Locale, fallbackHours: string) 
     ticketUrl: entry?.ticketUrl,
     lodging: lodging[place.area as keyof typeof lodging][locale],
     notice: notices[kind][locale],
+    planning: planning[kind][locale],
   };
 }
