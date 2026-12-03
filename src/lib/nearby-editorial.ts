@@ -2,6 +2,10 @@ import type { Locale } from '@/i18n/routing';
 
 const editorial = {
   en: {
+    startQuestion: 'Where should I start?',
+    ticketQuestion: 'Do I need a ticket?',
+    timeQuestion: 'How much time should I set aside?',
+    photoQuestion: 'Where can I take a good photo?',
     about: 'About', advice: 'Tips for your visit',
     route: 'Suggested visit route', viewpoint: 'Where to take photos', faq: 'Frequently asked questions',
     details: 'Basic information', all: 'Browse all nearby attractions',
@@ -18,6 +22,10 @@ const editorial = {
     },
   },
   nl: {
+    startQuestion: 'Waar kan ik het beste beginnen?',
+    ticketQuestion: 'Heb ik een ticket nodig?',
+    timeQuestion: 'Hoeveel tijd kan ik inplannen?',
+    photoQuestion: 'Waar kan ik een goede foto maken?',
     about: 'Over', advice: 'Tips voor je bezoek',
     route: 'Voorgestelde bezoekroute', viewpoint: 'Fotoplekken', faq: 'Veelgestelde vragen',
     details: 'Praktische informatie', all: 'Bekijk alle bezienswaardigheden in de buurt',
@@ -34,6 +42,10 @@ const editorial = {
     },
   },
   de: {
+    startQuestion: 'Wo beginne ich den Besuch?',
+    ticketQuestion: 'Brauche ich eine Eintrittskarte?',
+    timeQuestion: 'Wie viel Zeit sollte ich einplanen?',
+    photoQuestion: 'Wo kann ich gut fotografieren?',
     about: 'Über', advice: 'Besuchstipps',
     route: 'Vorgeschlagene Besuchsroute', viewpoint: 'Fotostandorte', faq: 'Häufig gestellte Fragen',
     details: 'Praktische Informationen', all: 'Alle Sehenswürdigkeiten in der Nähe ansehen',
@@ -50,6 +62,10 @@ const editorial = {
     },
   },
   zh: {
+    startQuestion: '从哪里开始逛最方便？',
+    ticketQuestion: '参观需要买票吗？',
+    timeQuestion: '建议留出多少时间？',
+    photoQuestion: '在哪里拍照比较好？',
     about: '关于', advice: '游览建议',
     route: '建议游览路线', viewpoint: '拍摄机位', faq: '常见问答',
     details: '基础信息', all: '查看全部周边景点',

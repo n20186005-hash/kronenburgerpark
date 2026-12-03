@@ -5,7 +5,7 @@ import Footer from '@/components/Footer';
 import { buildAlternates } from '@/lib/i18n-seo';
 import { nearbyConnections, nearbyPlaces, nearbyText, placeMap } from '@/lib/nearby';
 import { managementText, nearbyEditorial } from '@/lib/nearby-editorial';
-import { visitGuide } from '@/lib/nearby-visit';
+import { practicalQuestion, visitGuide } from '@/lib/nearby-visit';
 import type { Locale } from '@/i18n/routing';
 
 type Props = { params: Promise<{ locale: Locale; slug: string }> };
@@ -57,6 +57,17 @@ export default async function PlacePage({ params }: Props) {
     destination: new URL(map).searchParams.get('query') ?? mapAddress,
     travelmode: 'walking',
   }).toString();
+
+  const extraQuestion = practicalQuestion(slug, locale);
+  const questions: { question: string; answer: string; href?: string; label?: string }[] = [
+    { question: editorial.hoursQuestion, answer: guide.hours, href: guide.hoursUrl, label: t.programme },
+    faq,
+    { question: editorial.startQuestion, answer: place.approach, href: mapAddress === place.approach ? map : localWalk.href, label: copy.maps },
+    { question: editorial.ticketQuestion, answer: guide.ticket, href: guide.ticketUrl, label: t.prices },
+    { question: editorial.timeQuestion, answer: guide.duration },
+    { question: editorial.photoQuestion, answer: place.viewpoint[locale] },
+    ...(extraQuestion ? [extraQuestion] : []),
+  ];
 
   return (
     <>
@@ -128,7 +139,7 @@ export default async function PlacePage({ params }: Props) {
                   <li><strong>{editorial.arrival}</strong>
                     <div><a href={place.approach === mapAddress ? map : localWalk.href} className="underline underline-offset-4">{place.approach}</a></div>
                   </li>
-                  <li><a href="#viewpoint" className="underline underline-offset-4">{editorial.viewpoint}</a></li>
+                  <li>{place.viewpoint[locale]}</li>
                   {connections.length > 0 && (
                     <li><strong>{copy.next}</strong>
                       <ul className="mt-1 space-y-1">
@@ -180,9 +191,17 @@ export default async function PlacePage({ params }: Props) {
               <section>
                 <h2 className="font-display mb-3 text-2xl font-semibold">{editorial.faq}</h2>
                 <dl className="space-y-4">
-                  <div><dt className="font-semibold">{editorial.hoursQuestion}</dt><dd>{guide.hours}</dd></div>
-                  <div><dt className="font-semibold">{faq.question}</dt><dd>{faq.answer}</dd></div>
+                  {questions.map(({ question, answer, href, label }) => (
+                    <div key={question}>
+                      <dt className="font-semibold">{question}</dt>
+                      <dd>
+                        {answer}
+                        {href && <a href={href} className="ml-2 underline underline-offset-4">{label}</a>}
+                      </dd>
+                    </div>
+                  ))}
                 </dl>
+                <a href={`/${locale}/nearby`} className="mt-5 inline-block underline underline-offset-4">{editorial.all}</a>
               </section>
             </article>
             <aside className="order-first self-start rounded-2xl border p-6 md:order-none" style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }}>

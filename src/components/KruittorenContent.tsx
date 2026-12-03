@@ -32,6 +32,8 @@ export default function KruittorenContent() {
           </p>
           <div className="w-12 h-0.5 mt-8 mb-8" style={{ background: 'var(--accent)' }} />
 
+          <img src="/gallery/kronenburgerpark (10).jpg" alt="Kruittoren"
+            className="mb-8 aspect-video w-full rounded-2xl object-cover" />
           {facts.length > 0 && (
             <>
               <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-6" style={{ color: 'var(--text-primary)' }}>

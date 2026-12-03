@@ -33,9 +33,30 @@
     "faqTitle": "Kruittoren: veelgestelde vragen",
     "faqLead": "Korte antwoorden over de middeleeuwse kruittoren van Nijmegen.",
     "faqItems": [
-      { "q": "Wat is de Kruittoren?", "a": "De Kruittoren is een ronde middeleeuwse toren uit ongeveer 1425, gebouwd om buskruit op te slaan als onderdeel van de stadsverdediging van Nijmegen. Hij is beschermd als rijksmonument en is het beroemdste monument van Kronenburgerpark." },
-      { "q": "Waarom is de Kruittoren rond gebouwd?", "a": "Een rond profiel heeft geen kwetsbare hoeken en buigt kanonskogels beter af dan platte muren. Ronde ontwerpen werden de norm zodra er geschut bestond." },
-      { "q": "Moet ik betalen om de Kruittoren te zien?", "a": "Nee. De toren staat in Kronenburgerpark, een openbaar park dat gratis en 24 uur per dag toegankelijk is." }
+      {
+        "q": "Wat is de Kruittoren?",
+        "a": "De Kruittoren is een ronde middeleeuwse toren uit ongeveer 1425, gebouwd om buskruit op te slaan als onderdeel van de stadsverdediging van Nijmegen. Hij is beschermd als rijksmonument en is het beroemdste monument van Kronenburgerpark."
+      },
+      {
+        "q": "Waarom is de Kruittoren rond gebouwd?",
+        "a": "Een rond profiel heeft geen kwetsbare hoeken en buigt kanonskogels beter af dan platte muren. Ronde ontwerpen werden de norm zodra er geschut bestond."
+      },
+      {
+        "q": "Moet ik betalen om de Kruittoren te zien?",
+        "a": "Nee. De toren staat in Kronenburgerpark, een openbaar park dat gratis en 24 uur per dag toegankelijk is."
+      },
+      {
+        "q": "Waar zie ik de hele toren het best?",
+        "a": "Begin op het pad langs de vijver. Neem wat afstand om de ronde toren en een stuk stadsmuur tegelijk te zien."
+      },
+      {
+        "q": "Hoe kom ik vanaf station Nijmegen bij de toren?",
+        "a": "Loop naar de Kronenburgersingel, ga het park in en volg het vijverpad naar de ronde toren."
+      },
+      {
+        "q": "Waar loop ik na de toren naartoe?",
+        "a": "Verlaat het park richting Joris Ivensplein en loop via de Lange Hezelstraat omhoog naar de Grote Markt."
+      }
     ],
     "backTitle": "Ontdek het hele park",
     "backText": "De complete bezoekersgids voor Kronenburgerpark — geschiedenis, wandelroutes, dieren, parkeren en meer.",
@@ -70,10 +91,30 @@
     "faqTitle": "Parkeren Kronenburgerpark: veelgestelde vragen",
     "faqLead": "Korte antwoorden over parkeren en bereikbaarheid.",
     "faqItems": [
-      { "q": "Kan ik gratis parkeren bij het Kronenburgerpark?", "a": "Direct rond het park is vrijwel geen parkeerplaats en de omliggende straten zijn betaald. De dichtstbijzijnde parkeergarages liggen aan de rand van het centrum, op 10–15 minuten lopen." },
-      { "q": "Waar is de dichtstbijzijnde parkeergarage?", "a": "Parkeergarage Mariënburg en Parkeergarage Centrum (Koningsplein) liggen op loopafstand van het centrum; van daaruit is het naar het Kronenburgerpark circa 10–15 minuten lopen." },
-      { "q": "Hoe kom ik het makkelijkst naar het park?", "a": "Met de trein naar Nijmegen Centraal (10 min lopen), met de fiets, of met buslijnen die rond het park stoppen. Parkeren in het centrum is betaald." },
-      { "q": "Is het park toegankelijk met rolstoel of kinderwagen?", "a": "Ja, de hoofdpaden en de open grasvelden zijn drempelvrij; vanaf het station is het trottoir breed en vlak." }
+      {
+        "q": "Kan ik gratis parkeren bij het Kronenburgerpark?",
+        "a": "Direct rond het park is vrijwel geen parkeerplaats en de omliggende straten zijn betaald. De dichtstbijzijnde parkeergarages liggen aan de rand van het centrum, op 10–15 minuten lopen."
+      },
+      {
+        "q": "Waar is de dichtstbijzijnde parkeergarage?",
+        "a": "Parkeergarage Mariënburg en Parkeergarage Centrum (Koningsplein) liggen op loopafstand van het centrum; van daaruit is het naar het Kronenburgerpark circa 10–15 minuten lopen."
+      },
+      {
+        "q": "Hoe kom ik het makkelijkst naar het park?",
+        "a": "Met de trein naar Nijmegen Centraal (10 min lopen), met de fiets, of met buslijnen die rond het park stoppen. Parkeren in het centrum is betaald."
+      },
+      {
+        "q": "Is het park toegankelijk met rolstoel of kinderwagen?",
+        "a": "Ja, de hoofdpaden en de open grasvelden zijn drempelvrij; vanaf het station is het trottoir breed en vlak."
+      },
+      {
+        "q": "Waar ligt de ingang van de Keizer Karelparkeergarage?",
+        "a": "Navigeer naar Van Schaeck Mathonsingel 22. Volg na het parkeren de voetgangersuitgang richting Keizer Karelplein."
+      },
+      {
+        "q": "Waar zie ik hoeveel plaatsen nog vrij zijn?",
+        "a": "Volg de parkeerborden richting centrum. Die tonen per garage hoeveel plaatsen beschikbaar zijn."
+      }
     ],
     "relatedTitle": "Meer gidsen",
     "backTitle": "Terug naar het Kronenburgerpark",
@@ -110,10 +151,30 @@
     "faqTitle": "Dierenweide Kronenburgerpark: veelgestelde vragen",
     "faqLead": "Korte antwoorden over de dieren in het park.",
     "faqItems": [
-      { "q": "Welke dieren zijn er in het Kronenburgerpark?", "a": "Het park herbergt een kleine kudde damherten, vrijlopende pauwen en geiten die de grasvelden begrazen. Ook de vijver biedt onderdak aan zwanen en watervogels." },
-      { "q": "Moet ik betalen om de dierenweide te bezoeken?", "a": "Nee, het Kronenburgerpark is een openbaar park en gratis toegankelijk. De dieren zijn in het park te zien zonder entreeprijs." },
-      { "q": "Mag ik de dieren voeren?", "a": "Nee, het voeren van de dieren wordt afgeraden om hun gezondheid en het natuurlijke evenwicht te beschermen. Honden moeten aan de lijn." },
-      { "q": "Zijn de dieren er het hele jaar?", "a": "Ja, de dieren maken deel uit van het vaste parkbeheer en zijn doorgaans het hele jaar aanwezig in het park." }
+      {
+        "q": "Welke dieren zijn er in het Kronenburgerpark?",
+        "a": "Het park herbergt een kleine kudde damherten, vrijlopende pauwen en geiten die de grasvelden begrazen. Ook de vijver biedt onderdak aan zwanen en watervogels."
+      },
+      {
+        "q": "Moet ik betalen om de dierenweide te bezoeken?",
+        "a": "Nee, het Kronenburgerpark is een openbaar park en gratis toegankelijk. De dieren zijn in het park te zien zonder entreeprijs."
+      },
+      {
+        "q": "Mag ik de dieren voeren?",
+        "a": "Nee, het voeren van de dieren wordt afgeraden om hun gezondheid en het natuurlijke evenwicht te beschermen. Honden moeten aan de lijn."
+      },
+      {
+        "q": "Zijn de dieren er het hele jaar?",
+        "a": "Ja, de dieren maken deel uit van het vaste parkbeheer en zijn doorgaans het hele jaar aanwezig in het park."
+      },
+      {
+        "q": "Welke wandeling kan ik combineren met de dierenweide?",
+        "a": "Bekijk eerst de dieren vanaf de omheining. Volg daarna het parkpad naar de vijver en bekijk de Kruittoren vanaf de waterkant."
+      },
+      {
+        "q": "Waar kan ik na de dierenweide iets eten?",
+        "a": "Loop via Joris Ivensplein naar de Lange Hezelstraat voor cafés en restaurants."
+      }
     ],
     "relatedTitle": "Meer gidsen",
     "backTitle": "Terug naar het Kronenburgerpark",
