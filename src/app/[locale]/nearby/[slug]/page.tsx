@@ -3,18 +3,14 @@ import { setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { buildAlternates } from '@/lib/i18n-seo';
-import { nearbyConnections, nearbyPlaces, nearbyText, placeMap } from '@/lib/nearby';
-import { managementText, nearbyEditorial } from '@/lib/nearby-editorial';
+import { nearbyConnections, nearbyDisplayName, nearbyPlaces, nearbyText, placeMap } from '@/lib/nearby';
+import { managementText, nearbyEditorial, operatorName } from '@/lib/nearby-editorial';
 import { practicalQuestion, visitGuide } from '@/lib/nearby-visit';
 import routes from '@/lib/nearby-routes.json';
 import type { Locale } from '@/i18n/routing';
 
 function detailsFor(slug: string) {
   return routes[slug as keyof typeof routes];
-}
-
-function displayName(place: { slug: string; name: string }, locale: Locale) {
-  return locale === 'zh' ? detailsFor(place.slug).zhName : place.name;
 }
 
 type Props = { params: Promise<{ locale: Locale; slug: string }> };
@@ -27,7 +23,7 @@ export async function generateMetadata({ params }: Props) {
   const { locale, slug } = await params;
   const place = nearbyPlaces.find((entry) => entry.slug === slug);
   if (!place) notFound();
-  const name = displayName(place, locale);
+  const name = nearbyDisplayName(place, locale);
   const description = place.description[locale];
   const alternates = buildAlternates(locale, `nearby/${slug}`);
   const images = place.photo ? [place.photo.path] : [];
@@ -44,7 +40,7 @@ export default async function PlacePage({ params }: Props) {
   if (!place) notFound();
 
   setRequestLocale(locale);
-  const name = displayName(place, locale);
+  const name = nearbyDisplayName(place, locale);
   const visitStop = detailsFor(slug).stop[locale];
   const copy = nearbyText(locale);
   const kind = place.kind as keyof typeof copy.kinds;
@@ -158,7 +154,7 @@ export default async function PlacePage({ params }: Props) {
                     <li><strong>{copy.next}</strong>
                       <ul className="mt-1 space-y-1">
                         {connections.map((stop) => (
-                          <li key={stop.slug}><a className="underline underline-offset-4" href={`/${locale}/nearby/${stop.slug}`}>{displayName(stop, locale)}</a></li>
+                          <li key={stop.slug}><a className="underline underline-offset-4" href={`/${locale}/nearby/${stop.slug}`}>{nearbyDisplayName(stop, locale)}</a></li>
                         ))}
                       </ul>
                     </li>
@@ -225,7 +221,7 @@ export default async function PlacePage({ params }: Props) {
                   {[
                     [t.type, copy.kinds[kind]],
                     [copy.location, place.address],
-                    [copy.operator, place.operator],
+                    [copy.operator, operatorName(locale, place.operator)],
                     [t.time, guide.duration],
                     [t.hours, guide.hours],
                     [t.tickets, guide.ticket],

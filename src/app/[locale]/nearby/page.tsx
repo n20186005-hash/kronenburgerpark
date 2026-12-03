@@ -2,9 +2,11 @@ import { setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { buildAlternates } from '@/lib/i18n-seo';
-import { nearbyPlaces, nearbyText } from '@/lib/nearby';
+import { nearbyDisplayName, nearbyPlaces, nearbyText } from '@/lib/nearby';
 
-type Props = { params: Promise<{ locale: string }> };
+import type { Locale } from '@/i18n/routing';
+
+type Props = { params: Promise<{ locale: Locale }> };
 
 export async function generateMetadata({ params }: Props) {
   const { locale } = await params;
@@ -34,9 +36,10 @@ export default async function NearbyPage({ params }: Props) {
                 <a className="block h-full overflow-hidden rounded-2xl border"
                   style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }}
                   href={`/${locale}/nearby/${place.slug}`}>
-                  {place.photo && <img src={place.photo.path} alt={place.name} loading="lazy" className="aspect-[16/9] w-full object-cover" />}
+                  {place.photo && <img src={place.photo.path} alt={nearbyDisplayName(place, locale)} loading="lazy" className="aspect-[16/9] w-full object-cover" />}
                   <div className="p-5">
-                    <h2 className="font-display text-xl font-semibold">{place.name}</h2>
+                    <h2 className="font-display text-xl font-semibold">{nearbyDisplayName(place, locale)}</h2>
+                    {locale === 'zh' && <p className="mt-1 text-sm" lang="nl">{place.name}</p>}
                     <p className="mt-1 text-sm" style={{ color: 'var(--text-secondary)' }}>{place.address}</p>
                   </div>
                 </a>
