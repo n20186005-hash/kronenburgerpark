@@ -4,7 +4,6 @@
   "main": "worker.mjs",
   "compatibility_date": "2026-12-10",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
-  "build": { "command": "npm run build:worker" },
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS",

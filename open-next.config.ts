@@ -1,3 +1,7 @@
 import { defineCloudflareConfig } from '@opennextjs/cloudflare';
 
-export default defineCloudflareConfig();
+// Workers Builds invokes npm run build before delegating deployment to OpenNext.
+export default {
+  ...defineCloudflareConfig(),
+  buildCommand: 'next build',
+};
