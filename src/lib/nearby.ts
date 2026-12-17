@@ -1,3 +1,4 @@
+import groups from './nearby-groups.json';
 import places from './nearby-places.json';
 import routes from './nearby-routes.json';
 import type { Locale } from '@/i18n/routing';
@@ -19,7 +20,7 @@ export const nearbyCopy = {
   en: {
     title: 'Nearby attractions', intro: 'Explore Nijmegen’s old town and the Waal on foot, then head out to the villages, castles and wooded hills around the city.',
     location: 'Address or approach', operator: 'Visitor information and management', access: 'Opening hours and admission',
-    next: 'Combine this visit with', directions: 'Directions from Nijmegen station', transport: 'Getting there', maps: 'Open in Google Maps', reviews: 'Visitor reviews', current: 'See current visitor ratings and reviews on Google Maps.',
+    next: 'Other places to consider', directions: 'Directions from Nijmegen station', transport: 'Getting there', maps: 'Open in Google Maps', reviews: 'Visitor reviews', current: 'See current visitor ratings and reviews on Google Maps.',
     walk: 'Start at Nijmegen station and follow the walking directions to this stop. For a shorter walk, check city buses on your travel date.',
     regional: 'Start at Nijmegen station and check the onward bus or cycle route for your travel date. The map points to the destination or the approach listed here.',
     source: 'Location and background', photo: 'Photo and licence', highlights: 'What to see',
@@ -29,7 +30,7 @@ export const nearbyCopy = {
   nl: {
     title: 'Bezienswaardigheden in de buurt', intro: 'Ontdek te voet de Nijmeegse binnenstad en de Waal. Ga daarna naar de dorpen, kastelen en beboste heuvels rondom de stad.',
     location: 'Adres of toegang', operator: 'Bezoekersinformatie en beheer', access: 'Openingstijden en entree',
-    next: 'Combineer dit bezoek met', directions: 'Route vanaf station Nijmegen', transport: 'Bereikbaarheid', maps: 'Openen in Google Maps', reviews: 'Bezoekersbeoordelingen', current: 'Bekijk actuele bezoekersbeoordelingen en recensies op Google Maps.',
+    next: 'Andere mogelijkheden', directions: 'Route vanaf station Nijmegen', transport: 'Bereikbaarheid', maps: 'Openen in Google Maps', reviews: 'Bezoekersbeoordelingen', current: 'Bekijk actuele bezoekersbeoordelingen en recensies op Google Maps.',
     walk: 'Begin bij station Nijmegen en volg de wandelroute. Bekijk voor een kortere wandeling de stadsbussen op je reisdag.',
     regional: 'Begin bij station Nijmegen en controleer de aansluitende bus- of fietsroute voor je reisdag. De kaart wijst naar de bestemming of de aangegeven toegang.',
     source: 'Locatie en achtergrond', photo: 'Foto en licentie', highlights: 'Wat is er te zien?',
@@ -49,7 +50,7 @@ export const nearbyCopy = {
   zh: {
     title: '周边景点', intro: '从克罗嫩堡公园步行探索奈梅亨老城和瓦尔河，也可以去城外的村庄、古堡和林地。',
     location: '地址或入口', operator: '访客资讯与管理主体', access: '开放时间与门票',
-    next: '可串联游览', directions: '从奈梅亨火车站出发的路线', transport: '交通方式', maps: '在 Google 地图中打开', reviews: '游客评价', current: '可在 Google 地图查看该地点的实时评分与游客评价。',
+    next: '其他游览选择', directions: '从奈梅亨火车站出发的路线', transport: '交通方式', maps: '在 Google 地图中打开', reviews: '游客评价', current: '可在 Google 地图查看该地点的实时评分与游客评价。',
     walk: '可从奈梅亨火车站按地图步行前往。想少走一段，可查询游览当天的市区公交。',
     regional: '以奈梅亨火车站为出发点，按游览日期查询换乘公交或骑行线路。地图定位至景点或此页注明的入口。',
     source: '地理位置与背景资料', photo: '照片与授权信息', highlights: '游览看点',
@@ -62,21 +63,16 @@ export function nearbyText(locale: string) {
   return nearbyCopy[locale as Locale] ?? nearbyCopy.nl;
 }
 
-const walkingRoutes = [
-  ['lange-hezelstraat', 'grote-markt', 'de-waag', 'stevenskerk', 'commanderie', 'besiendershuis', 'waalkade', 'velorama'],
-  ['muzieum', 'marienburgkapel', 'kelfkensbos', 'valkhof-museum', 'valkhofpark', 'sint-nicolaaskapel', 'barbarossa-ruine', 'hunnerpark', 'belvedere', 'de-bastei'],
-  ['waalbrug', 'veur-lent', 'spiegelwaal', 'snelbinder', 'de-oversteek'],
-  ['keizer-karelplein', 'de-vereeniging', 'stadsschouwburg'],
-  ['goffertpark', 'goffertstadion'],
-  ['museumpark-orientalis', 'duivelsberg', 'vrijheidsmuseum'],
-  ['kasteel-wijchen', 'kasteel-hernen'],
-];
+export const nearbyGroups = groups.map(group => ({
+  ...group,
+  places: group.slugs.map(slug => {
+    const place = nearbyPlaces.find(item => item.slug === slug);
+    if (!place) throw new Error(`Unknown nearby place: ${slug}`);
+    return place;
+  }),
+}));
 
 export function nearbyConnections(slug: string) {
-  const route = walkingRoutes.find((stops) => stops.includes(slug));
-  if (!route) return [];
-  const index = route.indexOf(slug);
-  return route.slice(Math.max(0, index - 1), index + 2)
-    .filter((stop) => stop !== slug)
-    .flatMap((stop) => nearbyPlaces.filter((place) => place.slug === stop));
+  const group = nearbyGroups.find(item => item.slugs.includes(slug));
+  return group?.places.filter(place => place.slug !== slug) ?? [];
 }

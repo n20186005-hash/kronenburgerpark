@@ -25,13 +25,14 @@ export async function generateMetadata({ params }: Props) {
   const place = nearbyPlaces.find((entry) => entry.slug === slug);
   if (!place) notFound();
   const name = nearbyDisplayName(place, locale);
+  const title = `${name} – ${place.tagline[locale]}`;
   const description = place.description[locale];
   const alternates = buildAlternates(locale, `nearby/${slug}`);
   const images = place.photo ? [place.photo.path] : [];
   return {
-    title: name, description, alternates,
-    openGraph: { title: name, description, url: alternates.canonical, images },
-    twitter: { title: name, description, images },
+    title, description, alternates,
+    openGraph: { title, description, url: alternates.canonical, images },
+    twitter: { title, description, images },
   };
 }
 
@@ -61,6 +62,7 @@ export default async function PlacePage({ params }: Props) {
     travelmode: walkFromStation ? 'walking' : 'transit',
   }).toString();
   const connections = nearbyConnections(slug);
+  const minutes = new Intl.NumberFormat(locale, { style: 'unit', unit: 'minute', unitDisplay: 'long' });
   const localWalk = new URL('https://www.google.com/maps/dir/');
   localWalk.search = new URLSearchParams({
     api: '1',
@@ -92,7 +94,7 @@ export default async function PlacePage({ params }: Props) {
   return (
     <>
       <Header />
-      <main>
+      <main className="[overflow-wrap:anywhere]">
         <section className="relative isolate overflow-hidden text-white" style={{ background: '#234830' }}>
           {place.photo && <img src={place.photo.path} alt="" className="absolute inset-0 -z-20 h-full w-full object-cover" />}
           <div className="absolute inset-0 -z-10" style={{ background: 'var(--hero-overlay)' }} />
@@ -107,7 +109,6 @@ export default async function PlacePage({ params }: Props) {
               <a href="#hours" className="underline underline-offset-4">{t.hours}</a>
               <a href="#reviews" className="underline underline-offset-4">{t.rating}</a>
             </div>
-            <p className="mt-2 max-w-2xl text-sm text-white/90">{guide.hours}</p>
             <a className="mt-5 self-start rounded-full bg-white/15 px-5 py-2.5 font-semibold text-white backdrop-blur-sm hover:bg-white/25" href={map} aria-label={`${copy.maps} · ${name}`}>{copy.maps}</a>
           </div>
         </section>
@@ -120,13 +121,14 @@ export default async function PlacePage({ params }: Props) {
             <section className="rounded-2xl border p-5 sm:p-6" style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }}>
               <h2 className="font-display mb-3 text-2xl font-semibold">{editorial.advice}</h2>
               <p><strong>{t.time}</strong> · {guide.duration}</p>
-              <p className="mt-2"><strong>{editorial.arrival}</strong> · {place.approach}</p>
               <p className="mt-2">{notes?.advice[locale] ?? guide.planning}</p>
             </section>
-            <section>
-              <h2 className="font-display mb-3 text-2xl font-semibold">{t.highlights}</h2>
-              <p>{notes?.highlights[locale] ?? place.tagline[locale]}</p>
-            </section>
+            {notes && (
+              <section>
+                <h2 className="font-display mb-3 text-2xl font-semibold">{t.highlights}</h2>
+                <p>{notes.highlights[locale]}</p>
+              </section>
+            )}
             <section className="rounded-2xl px-5 py-7 sm:px-8" style={{ background: 'var(--bg-secondary)' }}>
               <h2 className="font-display text-3xl font-semibold">{editorial.about} {name}</h2>
               <div className="mt-4 h-0.5 w-12" style={{ background: 'var(--accent)' }} />
@@ -143,9 +145,6 @@ export default async function PlacePage({ params }: Props) {
                     [copy.location, place.address],
                     ...(place.approach !== place.address ? [[editorial.arrival, place.approach]] : []),
                     [copy.operator, operatorName(locale, place.operator)],
-                    [t.time, guide.duration],
-                    [t.hours, guide.hours],
-                    [t.tickets, guide.ticket],
                   ].map(([label, value]) => (
                     <tr key={label}>
                       <th scope="row" className="py-3 pr-3 align-top font-semibold">{label}</th>
@@ -187,13 +186,18 @@ export default async function PlacePage({ params }: Props) {
                 </li>
                 <li>{visitStop}</li>
                 {notes && <li>{notes.nextStep[locale]}</li>}
-                <li><a href="#viewpoint" className="font-semibold underline underline-offset-4">{editorial.viewpoint}</a><p>{place.viewpoint[locale]}</p></li>
+                <li><a href="#viewpoint" className="font-semibold underline underline-offset-4">{editorial.viewpoint}</a></li>
                 {connections.length > 0 && (
                   <li><strong>{copy.next}</strong>
                     <ul className="mt-1 space-y-1">
                       {connections.map((stop) => (
-                        <li key={stop.slug}><a className="underline underline-offset-4" href={`/${locale}/nearby/${stop.slug}`}>{nearbyDisplayName(stop, locale)}</a></li>
+                        <li key={stop.slug}><a className="underline underline-offset-4" href={`/${locale}/nearby/${stop.slug}`}>{nearbyDisplayName(stop, locale)}</a>
+                          <span> · {stop.tagline[locale]} ({t.time} · {minutes.format(stop.minutes)})</span>
+                        </li>
                       ))}
+                      {['hunnerpark', 'belvedere', 'de-bastei'].includes(slug) && (
+                        <li><a className="underline underline-offset-4" href={`/${locale}/kruittoren`}>Kruittoren · Kronenburgerpark</a></li>
+                      )}
                     </ul>
                   </li>
                 )}
@@ -219,10 +223,6 @@ export default async function PlacePage({ params }: Props) {
               </figure>
               <p className="mt-3 leading-relaxed">{place.viewpoint[locale]}</p>
               {notes && <p className="mt-2 leading-relaxed">{notes.photoTip[locale]}</p>}
-            </section>
-            <section>
-              <h2 className="font-display mb-3 text-2xl font-semibold">{t.stay}</h2>
-              <p>{guide.lodging}</p>
             </section>
             <section id="reviews" className="scroll-mt-20">
               <h2 className="font-display mb-3 text-2xl font-semibold">{copy.reviews}</h2>

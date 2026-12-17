@@ -20,7 +20,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       const { canonical, languages } = buildAlternates(locale, page.suffix);
       return {
         url: canonical,
-        lastModified: new Date(),
         changeFrequency: page.changeFrequency,
         priority: page.priority,
         alternates: { languages },
@@ -32,7 +31,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const { canonical, languages } = buildSingleLocaleAlternates(page.locale, page.suffix);
     return {
       url: canonical,
-      lastModified: new Date(),
       changeFrequency: 'monthly' as const,
       priority: page.priority,
       alternates: { languages },

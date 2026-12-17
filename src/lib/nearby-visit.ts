@@ -125,6 +125,93 @@ const notices = {
   venue: localized('Check the event listing for doors, bag policy and late return transport.', 'Bekijk per evenement de opening van de deuren, het tassenbeleid en vervoer na afloop.', 'Prüfe Einlasszeit, Taschenregeln und Rückfahrt in der Veranstaltungsankündigung.', '以当场公告确认开门时间、包袋规定和散场后的返程。'),
 } as const;
 
+const visitAdvice: Partial<Record<string, Localized>> = {
+  'sint-nicolaaskapel': localized(
+    "Look up at the centre of the roof before walking round the lower walls. That change in height makes the chapel easy to pick out even if the door is closed.",
+    "Kijk eerst naar het hoge middendeel en loop dan langs de lagere buitenmuren. Aan dat hoogteverschil herken je de kapel ook bij een gesloten deur.",
+    "Schau zuerst zum hohen Mittelteil und geh dann an den niedrigeren Außenwänden entlang. Am Höhenunterschied erkennst du die Kapelle auch bei geschlossener Tür.",
+    "先抬头找屋顶中央高起的部分，再沿较低的外墙绕行。即使门关着，也可以从高低错落的轮廓辨认这座礼拜堂。",
+  ),
+  'barbarossa-ruine': localized(
+    "Stand where you can see the sky through the openings. Trace the curve towards both ends to picture where the lost part of St Martin’s Chapel once continued.",
+    "Ga zo staan dat je door de openingen de lucht ziet. Volg de boog tot beide uiteinden en stel je voor waar de verdwenen muren van de Sint-Maartenskapel doorliepen.",
+    "Suche einen Blickwinkel mit Himmel in den Öffnungen. Folge der Rundung bis zu beiden Enden und stell dir vor, wo die Mauern der Martinskapelle weiterliefen.",
+    "找一个能透过残墙开口看见天空的位置。顺着弧线看到两端，试着想象圣马丁礼拜堂消失的墙体原本如何延伸。",
+  ),
+  'de-vereeniging': localized(
+    "For a concert, save the hall name as well as Keizer Karelplein 2D. The short visit estimate covers the façade. Use the programme for the length of the performance.",
+    "Bewaar voor een concert de zaalnaam én Keizer Karelplein 2D. De korte bezoektijd geldt voor de gevel. Kijk voor de concertduur in het programma.",
+    "Speichere für ein Konzert neben Keizer Karelplein 2D auch den Saalnamen. Die kurze Zeitangabe gilt für die Fassade. Die Konzertdauer steht im Programm.",
+    "听音乐会要记下厅名和门牌 Keizer Karelplein 2D。这里建议的停留时间只够欣赏建筑外观，演出时长需看节目单。",
+  ),
+  'stadsschouwburg': localized(
+    "Use Keizer Karelplein 32H for the theatre. A listing may also mention the concert hall. Confirm the venue and performance language before choosing seats.",
+    "Gebruik Keizer Karelplein 32H voor de schouwburg. Op de programmasite staat ook de concertzaal. Controleer de locatie en de taal van de voorstelling voordat je plaatsen kiest.",
+    "Für das Theater gilt Keizer Karelplein 32H. Im Programm kann auch das Konzerthaus stehen. Prüfe vor der Platzwahl Spielort und Sprache der Vorstellung.",
+    "去剧院请用门牌 Keizer Karelplein 32H。节目表里也可能出现音乐厅，选座前核对场馆和演出语言，别只看广场名。",
+  ),
+  'valkhofpark': localized(
+    "If you only have time for the hilltop, start on the Kelfkensbos side. See both chapel sites before deciding whether to descend to the quay.",
+    "Begin bij weinig tijd aan de kant van het Kelfkensbos. Bekijk eerst beide kapelplekken boven op de heuvel en beslis dan of je naar de kade afdaalt.",
+    "Beginne bei knapper Zeit an der Seite zum Kelfkensbos. Schau dir beide Kapellenstandorte auf der Höhe an, bevor du über den Abstieg zum Kai entscheidest.",
+    "时间有限就从 Kelfkensbos 广场一侧开始，先在山顶看完两处礼拜堂遗存，再决定是否下坡去码头。",
+  ),
+  'hunnerpark': localized(
+    "The wall makes a useful turning point on a short walk. Before following it downhill, check whether you need to climb back to the same entrance.",
+    "Gebruik de stadsmuur als keerpunt voor een korte wandeling. Bekijk voor je afdaalt of je naar dezelfde ingang terug omhoog moet.",
+    "Die Mauer eignet sich als Wendepunkt für einen kurzen Spaziergang. Prüfe vor dem Abstieg, ob du zum selben Eingang wieder hinaufmusst.",
+    "短途散步可把城墙当作折返点。沿墙下坡前先确认是否要回到同一入口，给返程上坡留出体力。",
+  ),
+  'goffertpark': localized(
+    "For a walk, mark where you join the edge of the lawn. If an event cuts across the grass, return along the perimeter instead of relying on a shortcut.",
+    "Onthoud waar je bij de weide komt. Is het gras door een evenement afgezet, volg dan de rand terug in plaats van dwars over te steken.",
+    "Merke dir, wo du die Wiese erreichst. Ist sie bei einer Veranstaltung gesperrt, geh am Rand zurück und plane keine Abkürzung über das Gras ein.",
+    "记住从哪里走到大草坪边。遇到活动围挡就沿外围原路返回，别把横穿草坪当作必经的近路。",
+  ),
+  'grote-markt': localized(
+    "Set a precise meeting point on the square. Choose the Kerkboog for a church visit or the Waag for a closer look at the market buildings.",
+    "Spreek op het plein een herkenbaar punt af. Kies de Kerkboog voor een kerkbezoek of de Waag voor de marktgebouwen.",
+    "Verabredet euch an einem klaren Punkt auf dem Platz. Für den Kirchenbesuch eignet sich der Kerkboog, für die Marktgebäude die Waage.",
+    "约人碰面时，把集合点定得比广场名更具体。去教堂可约在 Kerkboog 拱门，看集市建筑可约在旧称重馆前。",
+  ),
+  'de-waag': localized(
+    "From the opposite side of the square, follow the pale stone lines across the brickwork. Then move closer to see how they frame the windows.",
+    "Volg vanaf de overkant van het plein de lichte natuurstenen lijnen in het metselwerk. Kijk van dichtbij hoe ze de vensters omlijsten.",
+    "Verfolge von der anderen Platzseite die hellen Steinbänder im Backstein. Schau dann aus der Nähe, wie sie die Fenster einfassen.",
+    "从广场对面看浅色石材怎样横穿砖墙，再走近观察这些线条如何勾勒窗框。",
+  ),
+  'lange-hezelstraat': localized(
+    "Walk towards the market if you want the climb first. In the opposite direction, keep Hezelpoort as your reference for the lower end of the street.",
+    "Loop naar de markt als je de klim eerst wilt doen. In de andere richting is de Hezelpoort je herkenningspunt onder aan de straat.",
+    "Gehe zum Markt, wenn du den Anstieg zuerst machen möchtest. In Gegenrichtung markiert die Hezelpoort das untere Ende der Straße.",
+    "想先走上坡，就朝市场广场方向走。反过来下坡时，可把 Hezelpoort 当作街道低处的定位点。",
+  ),
+  'waalkade': localized(
+    "Choose your way back up to the centre before walking along the water. If you have a train to catch, include the climb from the quay in your return time.",
+    "Kies voor je langs het water loopt waar je weer omhoog gaat. Reken voor je trein ook de klim vanaf de kade mee.",
+    "Lege vor dem Uferspaziergang fest, wo du wieder in die Oberstadt gehst. Plane für den Weg zum Zug auch den Anstieg vom Kai ein.",
+    "沿河出发前先选好从哪条路回到高处的市中心。若要赶火车，返程时间还得算上从码头爬坡的一段。",
+  ),
+  'belvedere': localized(
+    "Start far enough down the park path to see the tower above the slope. Move uphill for the brickwork detail without depending on access to the tower.",
+    "Begin wat lager op het parkpad om de toren boven de helling te zien. Loop voor het metselwerk omhoog. Daarvoor hoef je de toren niet in.",
+    "Beginne weiter unten auf dem Parkweg, um den Turm über dem Hang zu sehen. Oben kannst du das Mauerwerk auch von außen betrachten.",
+    "先在公园小径较低处看砖塔如何立在坡顶，再往上走近看砌砖细节。这个观察顺序无需进入塔内。",
+  ),
+  'kelfkensbos': localized(
+    "For a museum visit, meet on the museum side of the square. If the hill is your destination, use the park entrance as the meeting point instead.",
+    "Spreek voor museumbezoek af aan de museumkant van het plein. Ga je de heuvel op, kies dan de parkingang als ontmoetingspunt.",
+    "Verabredet euch für den Museumsbesuch auf der Museumsseite des Platzes. Für den Weg auf den Hügel eignet sich der Parkeingang als Treffpunkt.",
+    "看展时把集合点约在广场靠博物馆的一侧。准备上山散步，就约在公园入口，省得分头在广场两端等候。",
+  ),
+  'keizer-karelplein': localized(
+    "Identify the street you need by its destination before leaving the pavement. Follow marked crossings around the circle and avoid cutting across the central island.",
+    "Kies aan de hand van je bestemming de juiste uitvalsweg. Volg de oversteekplaatsen rond het plein en steek niet via het middeneiland over.",
+    "Bestimme zuerst die Straße zu deinem Ziel. Nutze die markierten Übergänge am Rand des Kreisverkehrs und kürze nicht über die Mittelinsel ab.",
+    "先按目的地确认要走哪条放射状街道。沿环岛边缘使用标示的过街点，不要穿越中心绿岛抄近路。",
+  ),
+};
+
 const planning = {
   church: localized('Choose a visitor slot around services. Allow a separate slot for a tower climb or a concert if either is on your plan.', 'Kies een bezoektijd buiten de diensten. Plan een torenbeklimming of concert apart als je die ook wilt meepakken.', 'Wähle eine Besuchszeit außerhalb der Gottesdienste. Plane eine Turmbesteigung oder ein Konzert separat ein.', '按礼拜与访客开放时段安排入内。若还想登塔或听音乐会，另留相应的时间。'),
   square: localized('Allow extra time on market and event days. For a quieter look at the façades, start at the edge and walk along the building fronts.', 'Reken op extra tijd bij markten en evenementen. Wil je rustig de gevels bekijken, begin dan aan de rand en loop langs de panden.', 'Plane an Markt- und Veranstaltungstagen mehr Zeit ein. Für einen ruhigen Blick auf die Fassaden beginne am Rand und gehe an den Häuserfronten entlang.', '遇市集或活动，给穿行多留一点时间。想慢慢看街景，可以从边缘进入，沿建筑立面走一段。'),
@@ -189,6 +276,6 @@ export function visitGuide(place: Place, locale: Locale, fallbackHours: string) 
     ticketUrl: entry?.ticketUrl,
     lodging: lodging[place.area as keyof typeof lodging][locale],
     notice: notices[kind][locale],
-    planning: planning[kind][locale],
+    planning: visitAdvice[place.slug]?.[locale] ?? planning[kind][locale],
   };
 }

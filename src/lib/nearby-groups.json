@@ -1,0 +1,200 @@
+[
+  {
+    "slugs": [
+      "lange-hezelstraat",
+      "grote-markt",
+      "de-waag",
+      "stevenskerk",
+      "commanderie"
+    ],
+    "title": {
+      "en": "Around the market",
+      "nl": "Rond de markt",
+      "de": "Rund um den Markt",
+      "zh": "老城集市周边"
+    },
+    "advice": {
+      "en": "Follow the shopfronts uphill to Grote Markt. At the square, look for the weigh house before passing through the Kerkboog to see the church from the churchyard.",
+      "nl": "Volg de winkelpuien omhoog naar de Grote Markt. Zoek op het plein eerst de Waag en loop dan door de Kerkboog naar het Stevenskerkhof.",
+      "de": "Folge den Schaufenstern bergauf zum Grote Markt. Suche zuerst die Waage und geh dann durch den Kerkboog auf den Kirchplatz.",
+      "zh": "沿商铺上坡到大市场广场，先找旧称重馆，再穿过 Kerkboog 拱门，从教堂前的空地看圣史蒂芬教堂。"
+    }
+  },
+  {
+    "slugs": [
+      "waalkade",
+      "besiendershuis",
+      "velorama",
+      "de-bastei"
+    ],
+    "title": {
+      "en": "Along the quay",
+      "nl": "Langs de kade",
+      "de": "Am Kai",
+      "zh": "瓦尔河码头"
+    },
+    "advice": {
+      "en": "Walk the quay for views back up the lanes. For an indoor stop, choose Velorama for bicycle design or De Bastei to see the city’s defences from inside.",
+      "nl": "Kijk vanaf de kade de stegen in. Ga voor fietsontwerp naar Velorama of bekijk de verdediging van de stad van binnenuit in De Bastei.",
+      "de": "Vom Kai blickst du die Gassen hinauf. Im Velorama geht es um Fahrradbau, in De Bastei siehst du die Stadtbefestigung von innen.",
+      "zh": "站在码头回望通往老城的小巷。想进室内，看自行车设计可选 Velorama，想从内部看城防工事可选 De Bastei。"
+    }
+  },
+  {
+    "slugs": [
+      "valkhofpark",
+      "sint-nicolaaskapel",
+      "barbarossa-ruine",
+      "hunnerpark",
+      "belvedere"
+    ],
+    "title": {
+      "en": "Chapels and ramparts",
+      "nl": "Kapellen en stadswallen",
+      "de": "Kapellen und Stadtmauern",
+      "zh": "山丘上的礼拜堂和城墙"
+    },
+    "advice": {
+      "en": "On the Valkhof, compare the polygonal chapel with the curved wall of the ruined apse. For a walk tracing the old city wall, choose Hunnerpark instead.",
+      "nl": "Vergelijk op het Valkhof de veelhoekige kapel met de ronde apsis van de ruïne. Wil je de oude stadsmuur volgen, kies dan het Hunnerpark.",
+      "de": "Vergleiche auf dem Valkhof die vieleckige Kapelle mit der Rundung der erhaltenen Apsis. Der alten Stadtmauer folgst du im Hunnerpark.",
+      "zh": "在瓦尔克霍夫山上，留意多边形礼拜堂与弧形后殿遗迹的轮廓差异。想沿旧城墙散步，可以选亨纳公园。"
+    }
+  },
+  {
+    "slugs": [
+      "kelfkensbos",
+      "valkhof-museum",
+      "marienburgkapel",
+      "muzieum"
+    ],
+    "title": {
+      "en": "Museums in the centre",
+      "nl": "Musea in het centrum",
+      "de": "Museen im Zentrum",
+      "zh": "市中心的展馆"
+    },
+    "advice": {
+      "en": "Use Kelfkensbos as a meeting point for the Roman collection. If you prefer a guided sensory experience, check the start time at muZIEum before planning the rest of your day.",
+      "nl": "Spreek voor de Romeinse collectie af op het Kelfkensbos. Liever een zintuiglijke rondleiding? Kijk dan eerst hoe laat je bij muZIEum kunt starten.",
+      "de": "Für die römische Sammlung bietet sich der Kelfkensbos als Treffpunkt an. Für eine Sinnesführung im muZIEum klärst du am besten zuerst die Startzeit.",
+      "zh": "看古罗马藏品可约在 Kelfkensbos 广场集合。想参加 muZIEum 的感官导览，先确认导览场次，再安排其他停留。"
+    }
+  },
+  {
+    "slugs": [
+      "waalbrug",
+      "veur-lent",
+      "spiegelwaal",
+      "snelbinder",
+      "de-oversteek"
+    ],
+    "title": {
+      "en": "Crossing the Waal",
+      "nl": "De Waal over",
+      "de": "Über die Waal",
+      "zh": "过河与看桥"
+    },
+    "advice": {
+      "en": "Choose the Snelbinder for a crossing beside the railway. On Veur-Lent, turn from the old town skyline towards the side channel to see how the island sits between two waterways.",
+      "nl": "Kies de Snelbinder om langs het spoor over te steken. Kijk op Veur-Lent eerst naar de binnenstad en draai dan naar de nevengeul om te zien hoe het eiland tussen twee waterlopen ligt.",
+      "de": "Der Snelbinder führt neben der Bahn über den Fluss. Wende dich auf Veur-Lent von der Altstadt zum Nebenarm, um die Lage der Insel zwischen beiden Wasserläufen zu erkennen.",
+      "zh": "想沿铁路线过河，可走 Snelbinder。在 Veur-Lent 岛上先望向老城，再转身看分洪河道，就能看清小岛与两侧水道的位置关系。"
+    }
+  },
+  {
+    "slugs": [
+      "keizer-karelplein",
+      "de-vereeniging",
+      "stadsschouwburg"
+    ],
+    "title": {
+      "en": "Concert or theatre",
+      "nl": "Concert of theater",
+      "de": "Konzert oder Theater",
+      "zh": "音乐厅与剧院"
+    },
+    "advice": {
+      "en": "Check the venue on your ticket before approaching the square. Look for the formal entrance of De Vereeniging or the projecting upper floor of the theatre. Stay on the perimeter pavements.",
+      "nl": "Controleer de zaal op je kaartje. Herken De Vereeniging aan de statige ingang en de schouwburg aan de uitstekende verdieping. Blijf op de stoep langs het plein.",
+      "de": "Prüfe den Spielort auf der Karte. Die Konzerthalle erkennst du am repräsentativen Eingang, das Theater am vorkragenden Obergeschoss. Bleib auf dem Gehweg am Rand des Platzes.",
+      "zh": "先看票上的场馆名。音乐厅有庄重的正门，剧院上层则向外悬挑。沿环岛外围人行道辨认入口。"
+    }
+  },
+  {
+    "slugs": [
+      "goffertpark",
+      "goffertstadion",
+      "hortus-nijmegen"
+    ],
+    "title": {
+      "en": "Green spaces south of the centre",
+      "nl": "Groen ten zuiden van het centrum",
+      "de": "Grünanlagen im Süden",
+      "zh": "城南绿地"
+    },
+    "advice": {
+      "en": "Use the stadium entrance as a destination for a match and the edge of the lawn for a park walk. For a closer look at planting, plan a separate visit to the Hortus.",
+      "nl": "Kies voor een wedstrijd de stadioningang en volg voor een wandeling de rand van de ligweide. Trek voor de beplanting van de Hortus een apart bezoek uit.",
+      "de": "Für das Spiel ist der Stadioneingang das Ziel, für einen Spaziergang der Rand der großen Wiese. Plane für die Pflanzungen im Hortus einen eigenen Besuch ein.",
+      "zh": "看比赛时按球场入口导航，散步时可沿公园大草坪边缘走。想细看植物群落，另留时间去植物园。"
+    }
+  },
+  {
+    "slugs": [
+      "ooijpolder",
+      "duivelsberg",
+      "mookerheide"
+    ],
+    "title": {
+      "en": "Dikes, hills or heath",
+      "nl": "Dijk, heuvels of heide",
+      "de": "Deich, Hügel oder Heide",
+      "zh": "河堤、山林和荒原"
+    },
+    "advice": {
+      "en": "Choose the Ooijpolder for wide views from the dike, Duivelsberg for wooded climbs or Mookerheide for the transition from forest to open heath. Plan your return from each trailhead separately.",
+      "nl": "Kies de Ooijpolder voor weidse dijkzichten, de Duivelsberg voor klimmen in het bos of de Mookerheide voor de overgang van bos naar heide. Plan per startpunt je terugreis.",
+      "de": "Im Ooijpolder blickst du vom Deich weit ins Land, am Duivelsberg steigt der Waldweg an und auf der Mookerheide öffnet sich der Wald zur Heide. Plane die Rückfahrt je nach Ausgangspunkt.",
+      "zh": "想远眺可去 Ooijpolder 的堤顶，想在树林里爬坡可选 Duivelsberg，想看森林过渡到开阔荒原可选 Mookerheide。三地起点不同，分别查好返程。"
+    }
+  },
+  {
+    "slugs": [
+      "museumpark-orientalis",
+      "vrijheidsmuseum"
+    ],
+    "title": {
+      "en": "Two museums outside town",
+      "nl": "Twee musea buiten de stad",
+      "de": "Zwei Museen im Umland",
+      "zh": "城外两座博物馆"
+    },
+    "advice": {
+      "en": "Allow outdoor walking time between the buildings at Orientalis. For wartime accounts from both sides of the border, head to Groesbeek and the Vrijheidsmuseum.",
+      "nl": "Reken bij Orientalis op wandeltijd tussen de gebouwen. Voor oorlogsverhalen van beide kanten van de grens ga je naar het Vrijheidsmuseum in Groesbeek.",
+      "de": "Plane im Orientalis Zeit für die Wege im Freien ein. Im Vrijheidsmuseum in Groesbeek hörst du Kriegsgeschichten von beiden Seiten der Grenze.",
+      "zh": "逛 Orientalis 时要留出在户外往返各建筑的时间。想了解边境两侧的战争经历，可去格罗斯贝克的自由博物馆。"
+    }
+  },
+  {
+    "slugs": [
+      "kasteel-wijchen",
+      "kasteel-hernen",
+      "doornenburg",
+      "fort-pannerden"
+    ],
+    "title": {
+      "en": "Castles and river defences",
+      "nl": "Kastelen en rivierverdediging",
+      "de": "Burgen und Flussverteidigung",
+      "zh": "城堡与河防"
+    },
+    "advice": {
+      "en": "For covered wall walks choose Hernen, for a local museum choose Wijchen. At Doornenburg look for the separate courtyards. Fort Pannerden tells a different story about guarding a river junction.",
+      "nl": "Kies Hernen voor de overdekte weergangen en Wijchen voor het streekmuseum. Let bij Doornenburg op de twee hoven. Fort Pannerden laat zien hoe een riviersplitsing werd bewaakt.",
+      "de": "Wähle Hernen für die überdachten Wehrgänge und Wijchen für das Heimatmuseum. Achte in Doornenburg auf die beiden Höfe. Fort Pannerden zeigt, wie eine Flussgabelung geschützt wurde.",
+      "zh": "想看有顶城墙通道可选海尔嫩，想看地方史展览可选韦亨。在多尔嫩堡留意内外两座院落。帕讷登堡则适合了解河道分岔处的防御布局。"
+    }
+  }
+]

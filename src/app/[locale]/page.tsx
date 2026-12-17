@@ -40,6 +40,7 @@ export default async function HomePage({
   setRequestLocale(locale);
   const featuredPlaces = [
     'velorama', 'muzieum', 'hortus-nijmegen', 'fort-pannerden',
+    'ooijpolder', 'mookerheide', 'doornenburg', 'kasteel-hernen',
     'lange-hezelstraat', 'stevenskerk', 'valkhofpark', 'de-bastei', 'waalkade', 'spiegelwaal',
   ];
   const messages = (await getMessages()) as any;
@@ -95,6 +96,7 @@ export default async function HomePage({
                           className="block rounded-xl border p-4 font-semibold underline-offset-4 hover:underline"
                           style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }}>
                           {nearbyDisplayName(place, locale as Locale)}
+                          <span className="mt-1 block text-sm font-normal">{place.tagline[locale as Locale]}</span>
                         </a>
                       </li>
                     );
