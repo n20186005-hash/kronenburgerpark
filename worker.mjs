@@ -1,3 +1,4 @@
+import singleLocalePages from './src/lib/single-locale-pages.json';
 import app from './.open-next/worker.js';
 export * from './.open-next/worker.js';
 
@@ -6,20 +7,30 @@ const origin = `https://${apex}`;
 const localized = /^\/(nl|en|de|zh)(?:\/|$)/;
 // Only fold language selection for known page routes. Leave arbitrary paths,
 // static assets and missing URLs alone when switching the origin.
-const page = /^\/(?:nearby(?:\/[^/.]+)?|kruittoren|privacy-policy|terms-of-service|cookie-settings|altstadt-nijmegen|sehenswuerdigkeiten-nijmegen|parkeren-kronenburgerpark|dierenweide-kronenburgerpark)?$/;
+const page = /^\/(?:nearby(?:\/[^/.]+)?|kruittoren|privacy-policy|terms-of-service|cookie-settings)?$/;
 
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const needsRedirect = url.hostname === `www.${apex}` ||
       (url.hostname === apex && url.protocol === 'http:');
+    const path = url.pathname.replace(/\/$/, '') || '/';
+    // Legacy Link headers advertised translations that never existed. Only
+    // redirect these exact topic slugs, leaving unrelated 404s untouched.
+    const slug = path.replace(localized, '/').slice(1);
+    const topic = singleLocalePages.find((entry) => entry.suffix === slug);
+    if (topic) {
+      const canonicalPath = `/${topic.locale}/${topic.suffix}`;
+      if (needsRedirect || url.pathname !== canonicalPath) {
+        return Response.redirect(origin + canonicalPath + url.search, 308);
+      }
+    }
     if (!needsRedirect) {
       return app.fetch(request, env, ctx);
     }
 
     // Combine the existing Next.js slash and locale redirects with the host
     // change. Keep the original query, including duplicate keys and encoding.
-    const path = url.pathname.replace(/\/$/, '') || '/';
     if (page.test(path)) {
       const headers = new Headers();
       for (const key of ['Accept-Language', 'Cookie']) {

@@ -12,7 +12,14 @@ export default async function WeatherSection({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: 'weather' });
   const weather = await fetchWeather();
 
-  if (!weather) return null;
+  if (!weather) {
+    return (
+      <section id="weather" className="section-padding">
+        <h2 className="font-display text-3xl font-semibold mb-2">{t('title')}</h2>
+        <p>{t('unavailable')}</p>
+      </section>
+    );
+  }
 
   const weekDayFmt = new Intl.DateTimeFormat(locale, { weekday: 'short' });
   const dayFmt = new Intl.DateTimeFormat(locale, { day: 'numeric' });

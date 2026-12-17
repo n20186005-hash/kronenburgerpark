@@ -1,7 +1,7 @@
-import { setRequestLocale } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { useTranslations, useLocale, useMessages } from 'next-intl';
 import type { Metadata } from 'next';
-import { buildAlternates } from '@/lib/i18n-seo';
+import { buildSectionMetadata } from '@/lib/i18n-seo';
 
 export async function generateMetadata({
   params,
@@ -10,9 +10,8 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
 
-  return {
-    alternates: buildAlternates(locale, 'terms-of-service'),
-  };
+  const t = await getTranslations({ locale, namespace: 'terms' });
+  return buildSectionMetadata(locale, 'terms-of-service', t('title') + ' | Kronenburgerpark', t('sections.0.content'));
 }
 
 function TermsContent() {

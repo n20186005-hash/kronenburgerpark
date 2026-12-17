@@ -43,7 +43,7 @@ export default function Header() {
           {sections.map((section) => (
             <a
               key={section}
-              href={section === 'nearby' ? `/${locale}/nearby` : `/${locale}/#${section}`}
+              href={section === 'nearby' ? `/${locale}/nearby` : `/${locale}#${section}`}
               aria-current={section === 'nearby' && nearby ? 'location' : undefined}
               className="flex items-center whitespace-nowrap rounded-md px-2 text-xs font-medium hover:underline aria-[current=location]:underline sm:text-sm md:px-2.5 underline-offset-4"
             >

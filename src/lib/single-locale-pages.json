@@ -1,0 +1,6 @@
+[
+  { "locale": "de", "suffix": "altstadt-nijmegen", "priority": 0.7 },
+  { "locale": "de", "suffix": "sehenswuerdigkeiten-nijmegen", "priority": 0.7 },
+  { "locale": "nl", "suffix": "parkeren-kronenburgerpark", "priority": 0.7 },
+  { "locale": "nl", "suffix": "dierenweide-kronenburgerpark", "priority": 0.6 }
+]

@@ -63,7 +63,7 @@ export default function Footer() {
               {EXPLORE_ANCHORS.map((id) => (
                 <a
                   key={id}
-                  href={`/${locale}/#${id}`}
+                  href={`/${locale}#${id}`}
                   className="hover:underline text-sm"
                   style={{ color: 'var(--text-secondary)' }}
                 >

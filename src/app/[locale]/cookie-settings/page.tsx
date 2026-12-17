@@ -1,6 +1,6 @@
-import { setRequestLocale } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
-import { buildAlternates } from '@/lib/i18n-seo';
+import { buildSectionMetadata } from '@/lib/i18n-seo';
 import CookieSettingsClient from './CookieSettingsClient';
 
 export async function generateMetadata({
@@ -10,9 +10,8 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
 
-  return {
-    alternates: buildAlternates(locale, 'cookie-settings'),
-  };
+  const t = await getTranslations({ locale, namespace: 'cookieSettings' });
+  return buildSectionMetadata(locale, 'cookie-settings', t('title') + ' | Kronenburgerpark', t('description'));
 }
 
 export default async function CookiePage({

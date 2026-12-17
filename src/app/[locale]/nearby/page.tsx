@@ -1,7 +1,7 @@
 import { setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { buildAlternates } from '@/lib/i18n-seo';
+import { buildSectionMetadata } from '@/lib/i18n-seo';
 import { nearbyDisplayName, nearbyPlaces, nearbyText } from '@/lib/nearby';
 
 import type { Locale } from '@/i18n/routing';
@@ -11,7 +11,7 @@ type Props = { params: Promise<{ locale: Locale }> };
 export async function generateMetadata({ params }: Props) {
   const { locale } = await params;
   const copy = nearbyText(locale);
-  return { title: copy.title, description: copy.intro, alternates: buildAlternates(locale, 'nearby') };
+  return buildSectionMetadata(locale, 'nearby', copy.title, copy.intro);
 }
 
 export default async function NearbyPage({ params }: Props) {

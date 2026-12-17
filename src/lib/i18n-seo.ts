@@ -1,5 +1,5 @@
 import { routing } from '@/i18n/routing';
-import { BASE_URL } from '@/lib/site-data';
+import { ATTRACTION_FULL_NAME, BASE_URL, HERO_IMAGE_URL } from '@/lib/site-data';
 
 // Single source of truth for language-code / locale metadata mapping.
 export const HREFLANG: Record<string, string> = {
@@ -55,5 +55,21 @@ export function buildSingleLocaleAlternates(locale: string, suffix: string) {
       [HREFLANG[locale] ?? locale]: url,
       'x-default': url,
     },
+  };
+}
+
+/** Keep landing page metadata off the directory and visitor policy pages. */
+export function buildSectionMetadata(locale: string, suffix: string, title: string, description: string) {
+  const alternates = buildAlternates(locale, suffix);
+  const images = [{ url: HERO_IMAGE_URL, width: 1200, height: 800, alt: ATTRACTION_FULL_NAME }];
+  return {
+    title,
+    description,
+    alternates,
+    openGraph: {
+      title, description, url: alternates.canonical, images,
+      siteName: ATTRACTION_FULL_NAME, locale: OG_LOCALE[locale], type: 'website' as const,
+    },
+    twitter: { card: 'summary_large_image' as const, title, description, images },
   };
 }
