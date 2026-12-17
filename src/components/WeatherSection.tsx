@@ -63,7 +63,7 @@ export default async function WeatherSection({ locale }: { locale: string }) {
         </p>
         <div className="w-12 h-0.5 mb-8" style={{ background: 'var(--accent)' }} />
 
-        <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,380px)_1fr] gap-6">
+        <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,380px)_minmax(0,1fr)] gap-6">
           {/* Current conditions */}
           <div
             className="rounded-2xl p-6"
