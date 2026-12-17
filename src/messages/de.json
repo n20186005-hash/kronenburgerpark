@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Kronenburgerpark Nijmegen | Sehenswürdigkeiten & Besuchstipps",
-    "description": "Entdecken Sie den Kronenburgerpark in Nijmegen mit historischem Pulverturm, Teich und Grünanlagen. Tipps zu Anreise, Parken und Sehenswürdigkeiten in der Altstadt."
+    "title": "Kronenburgerpark Nijmegen | Eingänge und Fußweg vom Bahnhof",
+    "description": "Sie suchen den Kronenburg Park in Nijmegen? Vom Bahnhof geht es zum Kronenburgersingel, aus der Altstadt über den Joris Ivensplein zum Teich und zum Kruittoren."
   },
   "kruittorenPage": {
     "metaTitle": "Kruittoren Nijmegen | Pulverturm aus dem 15. Jh. im Kronenburgerpark",
@@ -209,7 +209,7 @@
     "visitGuide": {
       "title": "Besuchshinweise",
       "items": [
-        "Der Eintritt ist frei; der Park ist öffentlich und kostenlos zugänglich.",
+        "Ein normaler Parkbesuch ist kostenlos. Für Winterburg gibt es eigene Eintrittskarten.",
         "Früher Morgen und später Nachmittag bieten das ruhigste Licht und die wenigsten Besucher.",
         "Bringen Sie eine Decke und Wasser für die Rast auf dem Rasen mit; Picknick ist erlaubt.",
         "Wochenenden und Feiertage sind am stärksten besucht; unter der Woche ist es ruhiger."
@@ -414,7 +414,7 @@
   "hours": {
     "title": "Öffnungszeiten",
     "park": "Zugang",
-    "parkTime": "Täglich 24 Stunden geöffnet (öffentlicher Park)",
+    "parkTime": "Beachten Sie die Hinweise zu Sperrungen und Veranstaltungszeiten am Eingang.",
     "bestTime": "Saison- & Ökologische Hinweise",
     "bestTimeSpring": "Frühling (Mär–Mai): Vogelaktivität und brütende Wasservögel; das Blätterdach schlägt aus.",
     "bestTimeSummer": "Sommer (Jun–Aug): Dichte Vegetation und lange Tage, gut für Abendspaziergänge.",
@@ -425,7 +425,7 @@
   "tickets": {
     "title": "Eintritt & Ausstattung",
     "park": "Parkeintritt",
-    "parkPrice": "Kostenlos, kein Eintrittsgeld",
+    "parkPrice": "Ein normaler Parkbesuch ist kostenlos. Für Winterburg gibt es eigene Eintrittskarten.",
     "parking": "Parken",
     "parkingPrice": "Kostenpflichtiges Parken in den umliegenden Straßen; Parkhäuser in der Nähe.",
     "guided": "Bildung & Erkundung",
@@ -445,11 +445,11 @@
     "lastMileTitle": "Das letzte Stück: Bahnhof zum Park",
     "accessibilityTitle": "Barrierefreiheit",
     "fromAirport": "Vom Flughafen",
-    "fromAirportDesc": "Direkte Züge fahren vom Flughafen Schiphol oder Eindhoven zum Nijmegen Centraal.",
+    "fromAirportDesc": "Ab Schiphol fahren Sie mit dem Zug. Vom Flughafen Eindhoven nehmen Sie zunächst den Bus nach Eindhoven Centraal.",
     "fromCenter": "Aus dem Stadtzentrum",
-    "fromCenterDesc": "Etwa 10 Minuten Fußweg vom Grote Markt. Der Park liegt am Kronenburgersingel, nahe dem Bahnhof.",
+    "fromCenterDesc": "Gehen Sie vom Grote Markt die Stikke Hezelstraat hinunter und über die Lange Hezelstraat zum Joris Ivensplein. Überqueren Sie dort die Straße zum Park.",
     "fromStation": "Vom Hauptbahnhof",
-    "fromStationDesc": "Etwa 10 Minuten Fußweg vom Nijmegen Centraal, beschildert zum Kronenburgerpark.",
+    "fromStationDesc": "Planen Sie vom Bahnhof Nijmegen bis zum Parkrand etwa zehn Minuten ein. Für einen gemeinsamen Spaziergang bietet sich ein Treffpunkt am Kronenburgersingel an.",
     "publicTransport": "Öffentliche Verkehrsmittel",
     "publicTransportDesc": "Nijmegen hat häufige Bus- und Zugverbindungen. Der Park ist vom Bahnhof zu Fuß erreichbar.",
     "walking": "Zu Fuß oder mit dem Rad",
@@ -477,29 +477,27 @@
       }
     ],
     "lastMile": [
-      "Verlassen Sie Nijmegen Centraal durch den Haupteingang und gehen Sie nach Osten.",
-      "Folgen Sie dem Bahnhofsplatz, queren Sie ihn durch die Unterführung oder den markierten Übergang, dann biegen Sie rechts (Süden) in die Kronenburgersingel ein.",
-      "Der Park erscheint nach einem ebenen Fußweg von etwa 5–10 Minuten auf Ihrer linken Seite."
+      "Nehmen Sie am Bahnhof Nijmegen den Ausgang Richtung Zentrum zum Stationsplein.",
+      "Geben Sie den Kronenburgersingel an der Westseite des Parks als Zwischenziel für den Fußweg ein.",
+      "Folgen Sie bei Veranstaltungen den Schildern zum Eingang. Die Kartenmarkierung für den Park zeigt keinen bestimmten Eingang an."
     ],
     "accessibility": [
-      "Die Bürgersteige vom Bahnhof zum Parkeingang sind breit und eben, geeignet für Rollstühle und Kinderwagen.",
-      "Der äußere Ringweg und die Hauptrasenflächen sind stufenfrei und fest befestigt.",
-      "Der Erdwall und die erhöhten Aussichtspunkte weisen Stufen und Gefälle auf; für die oberen Ebenen kann Hilfe erforderlich sein.",
-      "Besucher mit großem Gepäck wird empfohlen, zunächst die Gepäckaufbewahrung des Bahnhofs zu nutzen."
+      "Der Weg am Parkweg steigt an. Am Ausgang zur Pijkestraat gibt es Stufen.",
+      "Mit Rollstuhl oder Kinderwagen können Sie vor dem Anstieg am Teich umkehren. Achten Sie bei Veranstaltungen auf Absperrungen."
     ]
   },
   "route": {
     "title": "Vorgeschlagene Besuchsroute",
-    "overview": "Der Kronenburgerpark eignet sich gut für einen Besuch von 1–2 Stunden. Wir empfehlen, am Morgen zu kommen, um den Kruittoren zu studieren, auf dem Rasen zu rasten und das Teichleben zu beobachten. Rechnen Sie mit 1,5–2 Stunden für den vollen Rundgang.",
+    "overview": "Vom Joris Ivensplein führt ein kurzer Spaziergang zum Teich und auf demselben Weg zurück. Für den Blick von oben gehen Sie am Spielplatz weiter Richtung Parkweg. Die längere Strecke endet an einer Treppe.",
     "steps": [
-      "Kommen Sie an und betrachten Sie den runden Kruittoren und die erhaltenen Wälle.",
-      "Gehen Sie den Wall entlang und lesen Sie die Geschichte der Befestigung.",
-      "Machen Sie am Teich halt, um Wasservögel und - in der Saison - brütende Vögel zu sehen.",
-      "Achten Sie auf die freilaufenden Pfauen und die weidenden Ziegen.",
-      "Folgen Sie den Fußwegen durch die Rasenflächen und das alte Blätterdach.",
-      "Gehen Sie weiter zum nahegelegenen Grote Markt (ca. 10 Minuten).",
-      "Besuchen Sie den Park am Abend, um den Turm bei tiefem Licht zu sehen.",
-      "Rasten Sie auf einer Bank und beachten Sie das Zusammenspiel von Erbe und Ökologie."
+      "Überqueren Sie am Joris Ivensplein die Straße zum Park.",
+      "Gehen Sie am Teich entlang zum Wasserfall.",
+      "Halten Sie sich am Wasser rechts und achten Sie auf den runden Kruittoren.",
+      "Biegen Sie am Turm rechts ab oder kehren Sie hier für die kurze Runde um.",
+      "Gehen Sie vor dem Spielplatz nach links.",
+      "Folgen Sie dem Weg bergauf parallel zum Parkweg.",
+      "Blicken Sie am Turm De Roomse Voet über den Park zurück.",
+      "Die Treppe rechts führt aus dem Park. Schräg links gegenüber liegt die Pijkestraat."
     ]
   },
   "photoSpots": {
@@ -770,8 +768,12 @@
   },
   "entity": {
     "breadcrumbLabel": "Standort",
-    "welcome": "Willkommen im Kronenburgerpark, dem historischen Stadtpark aus dem 19. Jahrhundert im Herzen von Nijmegen, Gelderland, Niederlande. Unter seinem offiziellen Namen bekannt und als zentraler Kronenburgerpark der Stadt anerkannt, umgibt diese Grünanlage mit Teich die mittelalterliche Verteidigungsanlage an der Kronenburgersingel und dient als wichtiger grüner Ausgangspunkt für Besucher, die Nijmegen erkunden.",
-    "landmarks": "Bei einem Besuch des Kronenburgerparks lassen sich bequem die historischen Sehenswürdigkeiten der Umgebung erkunden, darunter die Sint Stevenskerk und der Grote Markt in der Altstadt von Nijmegen, der mittelalterliche Kruittoren (um 1425) im Park selbst sowie das Museum Het Valkhof mit dem angrenzenden Valkhofpark.",
+    "welcome": "Unter dem Namen „Kronenburg Park“ ist in Nijmegen der Kronenburgerpark gemeint. Vom Bahnhof aus bietet sich die Westseite am Kronenburgersingel an. Aus der Altstadt kommen Sie über den Joris Ivensplein zum Park.",
+    "schedule": "Markttage und Uhrzeiten",
+    "plan": "Eingänge von Winterburg",
+    "walk": "Spaziergang von Into Nijmegen",
+    "street": "Über die Lange Hezelstraat zurück zum Grote Markt",
+    "landmarks": "Weihnachtsmarkt im Kronenburgerpark im Dezember 2026. Winterburg nennt zwei Marktzeiträume, den 10. bis 13. und den 17. bis 23. Dezember. Das Fest dauert bis zum 27. Dezember, die Marktstände schließen bereits am 23. Dezember.",
     "hierarchy": "Kronenburgerpark → Nijmegen → Gelderland → Niederlande"
   },
   "faq": {
@@ -779,28 +781,32 @@
     "intro": "Schnelle Antworten auf die häufigsten Fragen zum Besuch des Kronenburgerparks in Nijmegen.",
     "items": [
       {
-        "q": "Wo genau liegt der Kronenburgerpark?",
-        "a": "Der Kronenburgerpark liegt an der Kronenburgersingel, 6511 AL, im Zentrum von Nijmegen, Gelderland, Niederlande, etwa 10 Gehminuten vom Hauptbahnhof Nijmegen und nahe dem Grote Markt."
+        "q": "Welcher Eingang liegt auf dem Weg aus der Altstadt?",
+        "a": "Gehen Sie bis zum Joris Ivensplein am Ende der Lange Hezelstraat. Auf der anderen Straßenseite führt der Weg am Teich entlang."
       },
       {
-        "q": "Ist der Eintritt in den Kronenburgerpark kostenlos?",
-        "a": "Ja. Der Kronenburgerpark ist ein öffentlicher Park und das ganze Jahr über kostenlos zugänglich. Der Park hat keine Tore und keine Eintrittsgebühr und ist 24 Stunden am Tag geöffnet."
+        "q": "Wie finde ich den Kronenburg Park auf der Karte?",
+        "a": "Suchen Sie nach „Kronenburgerpark Nijmegen“. Für einen Treffpunkt auf der Westseite wählen Sie den Kronenburgersingel."
+      },
+      {
+        "q": "Kann ich die Treppe zur Pijkestraat umgehen?",
+        "a": "Kehren Sie am Kruittoren um und gehen Sie am Teich zurück. So sparen Sie sich den Anstieg am Parkweg und die Treppe am Ausgang."
       },
       {
         "q": "Was ist der Kruittoren im Kronenburgerpark?",
         "a": "Der Kruittoren (Pulverturm) ist ein runder mittelalterlicher Turm aus der Zeit um 1425, der als Teil der Stadtbefestigung von Nijmegen errichtet wurde. Er ist das bekannteste Denkmal des Parks und steht als niederländisches Nationaldenkmal (Rijksmonument) unter Schutz."
       },
       {
-        "q": "Was können Besucher im Kronenburgerpark sehen?",
-        "a": "Besucher können den Kruittoren und die erhaltenen Stadtmauerreste sehen, einen Teich mit Schwänen und Wasservögeln, offene Rasenflächen und alte Bäume sowie frei laufende Pfauen, Damhirsche und Ziegen, die zur Grünflächenpflege eingesetzt werden."
+        "q": "Wann findet der Weihnachtsmarkt 2026 im Park statt?",
+        "a": "Vom 10. bis 13. und vom 17. bis 23. Dezember. Vom 14. bis 16. und vom 24. bis 27. Dezember bleiben die Stände geschlossen. Die Uhrzeiten stehen im Tagesplan von Winterburg."
       },
       {
-        "q": "Wie sind die Öffnungszeiten des Kronenburgerparks?",
-        "a": "Der Kronenburgerpark ist eine öffentliche Grünanlage und jederzeit zugänglich. Er kann 24 Stunden am Tag, an allen Tagen des Jahres und kostenlos besucht werden."
+        "q": "Wo ist der Eingang zu Winterburg?",
+        "a": "Der Haupteingang liegt im Westen. Der Eingang am Kruittoren ist nur an Tagen mit Abendbetrieb von 17 bis 23 Uhr geöffnet."
       },
       {
-        "q": "Sind Hunde im Kronenburgerpark erlaubt?",
-        "a": "Ja, Hunde sind im Kronenburgerpark erlaubt, sollten jedoch an der Leine geführt werden, um die frei laufenden Pfauen und andere Tiere zu schützen."
+        "q": "Brauche ich eine Eintrittskarte für den Weihnachtsmarkt?",
+        "a": "Ja. 2026 kostet der einmalige Eintritt zu Winterburg 2 €. Eine gültige Karte für die Eisbahn oder eine Veranstaltung schließt den Geländeeintritt bereits ein."
       }
     ]
   },

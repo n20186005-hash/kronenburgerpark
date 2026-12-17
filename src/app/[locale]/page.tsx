@@ -83,7 +83,7 @@ export default async function HomePage({
               <WeatherSection locale={locale} />
               <AmenitiesSection />
               <section id="nearby" className="section-padding">
-                <h2 className="mb-3 font-display text-3xl font-semibold">{nearbyText(locale).title}</h2>
+                <h2 className="mb-3 font-display text-3xl font-semibold hyphens-auto [overflow-wrap:anywhere]">{nearbyText(locale).title}</h2>
                 <p>{nearbyText(locale).intro}</p>
                 <ul className="mt-5 grid gap-3 sm:grid-cols-2">
                   {featuredPlaces.map((slug) => {

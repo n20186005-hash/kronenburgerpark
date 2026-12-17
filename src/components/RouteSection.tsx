@@ -1,8 +1,10 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
+import { useTranslations, useLocale } from 'next-intl';
 
 export default function RouteSection() {
+  const locale = useLocale();
+  const tEnt = useTranslations('entity');
   const t = useTranslations('route');
 
   return (
@@ -18,6 +20,8 @@ export default function RouteSection() {
 
         <p className="text-lg leading-relaxed mb-10" style={{ color: 'var(--text-secondary)' }}>
           {t('overview')}
+          {' '}<a className="underline" href="https://www.intonijmegen.com/zien-en-doen/activiteiten/routes/1930107448/natuur-water-in-de-stad">{tEnt('walk')}</a>
+          {' · '}<a className="underline" href={`/${locale}/nearby/lange-hezelstraat`}>{tEnt('street')}</a>
         </p>
 
         <div className="relative">

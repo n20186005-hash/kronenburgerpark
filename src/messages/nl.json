@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Kronenburgerpark Nijmegen | Kruittoren, Dierenweide & Parkeren",
-    "description": "Ontdek het Kronenburgerpark in Nijmegen. Bekijk de historische Kruittoren, de dierenweide met damherten en pauwen, de wandelpaden en praktische tips voor parkeren en bereikbaarheid."
+    "title": "Kronenburgerpark Nijmegen | Ingangen en wandeling vanaf het station",
+    "description": "Zoek je Kronenburg Park in Nijmegen? Loop vanaf het station naar de Kronenburgersingel of steek bij het Joris Ivensplein over voor de vijver en de Kruittoren."
   },
   "kruittorenPage": {
     "metaTitle": "Kruittoren Nijmegen | 15e-eeuwse kruittoren in Kronenburgerpark",
@@ -207,7 +207,7 @@
     "visitGuide": {
       "title": "Bezoektips",
       "items": [
-        "Toegang is gratis; het park is vrij toegankelijk voor het publiek.",
+        "Een gewone parkwandeling is gratis. Voor Winterburg gelden aparte tickets.",
         "Vroege ochtend en late middag bieden het rustigste licht en de minste bezoekers.",
         "Neem een deken en water mee voor rust op het gazon; picknicken is toegestaan.",
         "Weekenden en feestdagen zijn het drukst; doordeweeks is het rustiger."
@@ -412,7 +412,7 @@
   "hours": {
     "title": "Openingsuren",
     "park": "Toegang",
-    "parkTime": "Dagelijks 24 uur geopend (openbaar park)",
+    "parkTime": "Volg de borden bij de ingang voor tijdelijke afsluitingen en evenemententijden.",
     "bestTime": "Seizoen- & Ecologische Notities",
     "bestTimeSpring": "Lente (mrt–mei): Vogelactiviteit en broedende watervogels; het bladerdak loopt uit.",
     "bestTimeSummer": "Zomer (jun–aug): Dichte begroeiing en lange dagen, geschikt voor avondwandelingen.",
@@ -423,7 +423,7 @@
   "tickets": {
     "title": "Toegang & Voorzieningen",
     "park": "Parktoegang",
-    "parkPrice": "Gratis, geen entreegeld",
+    "parkPrice": "Een gewone parkwandeling is gratis. Voor Winterburg gelden aparte tickets.",
     "parking": "Parkeren",
     "parkingPrice": "Betaald parkeren in de omliggende straten; parkeergarages in de buurt.",
     "guided": "Educatieve Verkenning",
@@ -443,11 +443,11 @@
     "lastMileTitle": "Het Laatste Stuk: Station naar Park",
     "accessibilityTitle": "Toegankelijkheid",
     "fromAirport": "Vanaf de Luchthaven",
-    "fromAirportDesc": "Er rijden directe treinen vanaf Schiphol of Eindhoven Airport naar Nijmegen Centraal.",
+    "fromAirportDesc": "Reis vanaf Schiphol per trein. Neem vanaf Eindhoven Airport eerst de bus naar Eindhoven Centraal.",
     "fromCenter": "Vanaf het Centrum",
-    "fromCenterDesc": "Loop ongeveer 10 minuten vanaf de Grote Markt. Het park ligt aan de Kronenburgersingel, vlakbij het station.",
+    "fromCenterDesc": "Loop vanaf de Grote Markt via de Stikke Hezelstraat en de Lange Hezelstraat naar het Joris Ivensplein. Steek daar over naar het park.",
     "fromStation": "Vanaf Centraal Station",
-    "fromStationDesc": "Loop ongeveer 10 minuten vanaf Nijmegen Centraal, volg de borden naar Kronenburgerpark.",
+    "fromStationDesc": "Reken vanaf station Nijmegen op ongeveer tien minuten tot de parkrand. Spreek aan de Kronenburgersingel af als je samen verder wilt lopen.",
     "publicTransport": "Openbaar Vervoer",
     "publicTransportDesc": "Nijmegen heeft frequente bus- en treinverbindingen. Het park ligt op loopafstand van het station.",
     "walking": "Wandelen of Fietsen",
@@ -475,29 +475,27 @@
       }
     ],
     "lastMile": [
-      "Verlaat Nijmegen Centraal via de hoofdingang en ga oostwaarts.",
-      "Volg het stationsplein, steek via de tunnel of zebrapad over, en sla rechts (zuid) de Kronenburgersingel in.",
-      "Het park verschijnt na een vlakke wandeling van ongeveer 5–10 minuten aan uw linkerzijde."
+      "Kies op station Nijmegen de uitgang naar het centrum en ga naar het Stationsplein.",
+      "Zet de Kronenburgersingel aan de westkant van het park als tussenstop in je wandelroute.",
+      "Volg bij een evenement de borden naar de ingang. De kaartspeld van het park wijst geen toegangspoort aan."
     ],
     "accessibility": [
-      "De trottoirs van het station naar de parkingang zijn breed en vlak, geschikt voor rolstoelen en kinderwagens.",
-      "De buitenring en de hoofdgazons zijn drempelvrij en vast berijdbaar.",
-      "De aarden wal en de verhoogde uitkijkpunten kennen trappen en hellingen; voor de bovenste niveaus is mogelijk hulp nodig.",
-      "Bezoekers met grote bagage wordt aangeraden eerst de bagagevoorziening van het station te gebruiken."
+      "Blijf voor een korte wandeling bij de vijver. Het pad langs de Parkweg loopt omhoog en de uitgang richting Pijkestraat heeft trappen.",
+      "Met een rolstoel of kinderwagen kun je bij de helling omkeren. Controleer bij een evenement vooraf welke paden vrij zijn."
     ]
   },
   "route": {
     "title": "Voorgesteld Bezoektraject",
-    "overview": "Kronenburgerpark leent zich goed voor een bezoek van 1–2 uur. Wij adviseren 's ochtends te komen om de Kruittoren te bestuderen, uit te rusten op het gazon en het vijverleven te observeren. Reken op 1,5–2 uur voor de volledige ronde.",
+    "overview": "Vanaf het Joris Ivensplein kun je langs de vijver wandelen en langs dezelfde weg teruggaan. Wil je de stad ook van boven zien, volg dan de langere route langs de Parkweg met trappen aan het einde.",
     "steps": [
-      "Kom aan en bekijk de ronde Kruittoren en de overgebleven wal.",
-      "Loop de wal en lees de geschiedenis van de verdediging.",
-      "Pauzeer bij de vijver om watervogels en, in het seizoen, broedvogels te zien.",
-      "Let op de vrijlopende pauwen en de grazende geiten.",
-      "Volg de voetpaden door de gazons en het volwassen bladerdak.",
-      "Loop door naar de nabijgelegen Grote Markt (ca. 10 minuten).",
-      "Bezoek je 's avonds, bekijk de toren bij laag licht.",
-      "Rust op een bankje en let op de combinatie van erfgoed en ecologie."
+      "Steek vanaf het Joris Ivensplein over naar het park.",
+      "Loop langs de vijver naar de waterval.",
+      "Houd rechts aan langs het water en kijk uit naar de ronde Kruittoren.",
+      "Ga bij de toren rechtsaf. Keer hier om voor de korte wandeling.",
+      "Sla voor de speeltuin linksaf.",
+      "Volg het stijgende pad evenwijdig aan de Parkweg.",
+      "Kijk bij De Roomse Voet terug over het park.",
+      "Neem rechts de trap naar de straat. Aan de overkant ligt schuin links de Pijkestraat."
     ]
   },
   "photoSpots": {
@@ -580,7 +578,7 @@
     "showLess": "Minder Foto's"
   },
   "reviews": {
-    "title": "Bezoekersbeoordelingen",
+    "title": "Reviews van bezoekers",
     "declaration": "Beoordelingen zijn te raadplegen via Google Maps (externe link).",
     "moreReviews": "Meer beoordelingen op Google Maps",
     "items": [
@@ -768,8 +766,12 @@
   },
   "entity": {
     "breadcrumbLabel": "Locatie",
-    "welcome": "Welkom bij Kronenburgerpark, het historische stadspark uit de 19e eeuw in het hart van Nijmegen, Gelderland, Nederland. Bekend onder de officiële naam en erkend als het centrale Kronenburgerpark van de stad, ligt deze groene ruimte met vijver rond de middeleeuwse verdedigingstoren aan de Kronenburgersingel en vormt het een belangrijk groen vertrekpunt voor bezoekers die Nijmegen verkennen.",
-    "landmarks": "Bij een bezoek aan Kronenburgerpark kunnen bezoekers gemakkelijk omliggende historische bezienswaardigheden verkennen, waaronder de Sint Stevenskerk en de Grote Markt in de oude binnenstad van Nijmegen, de middeleeuwse Kruittoren (ca. 1425) in het park zelf, en het Museum Het Valkhof met het aangrenzende Valkhofpark.",
+    "welcome": "Wie in Nijmegen naar ‘Kronenburg Park’ zoekt, vindt het stadspark op de kaart als Kronenburgerpark. Kom je met de trein, kies dan de kant van de Kronenburgersingel. Vanuit de oude stad is het Joris Ivensplein een handig startpunt.",
+    "schedule": "Marktdagen en tijden",
+    "plan": "Ingangen van Winterburg",
+    "walk": "Wandelroute van Into Nijmegen",
+    "street": "Terug naar de Grote Markt via de Lange Hezelstraat",
+    "landmarks": "Kerstmarkt in het Kronenburgerpark · december 2026. Winterburg vermeldt twee marktperiodes, 10 t/m 13 en 17 t/m 23 december. Het evenement loopt door tot en met 27 december, maar vanaf de 24e zijn de kerstkramen dicht.",
     "hierarchy": "Kronenburgerpark → Nijmegen → Gelderland → Nederland"
   },
   "faq": {
@@ -777,28 +779,32 @@
     "intro": "Snelle antwoorden op de meest gestelde vragen over een bezoek aan Kronenburgerpark in Nijmegen.",
     "items": [
       {
-        "q": "Waar ligt Kronenburgerpark precies?",
-        "a": "Kronenburgerpark ligt aan de Kronenburgersingel, 6511 AL, in het centrum van Nijmegen, Gelderland, Nederland. Het is ongeveer 10 minuten lopen van station Nijmegen Centraal en vlak bij de Grote Markt."
+        "q": "Waar ligt de ingang vanuit de oude stad?",
+        "a": "Ga naar het Joris Ivensplein aan het einde van de Lange Hezelstraat. Steek over naar het park en volg het pad langs de vijver."
       },
       {
-        "q": "Is Kronenburgerpark gratis te bezoeken?",
-        "a": "Ja. Kronenburgerpark is een openbaar park en is het hele jaar door gratis toegankelijk. Het park heeft geen hekken en geen entreeprijs en is 24 uur per dag geopend."
+        "q": "Hoe vind ik Kronenburg Park op de kaart?",
+        "a": "Zoek op ‘Kronenburgerpark Nijmegen’. Kies de Kronenburgersingel als je met iemand aan de westkant wilt afspreken."
+      },
+      {
+        "q": "Kan ik de trap naar de Pijkestraat vermijden?",
+        "a": "Ja, keer bij de Kruittoren terug langs het water. Zo sla je het stijgende pad langs de Parkweg en de trap aan het einde over."
       },
       {
         "q": "Wat is de Kruittoren in Kronenburgerpark?",
         "a": "De Kruittoren is een ronde middeleeuwse toren die rond 1425 werd gebouwd als onderdeel van de stadsverdediging van Nijmegen. Het is het beroemdste monument van het park en is beschermd als rijksmonument."
       },
       {
-        "q": "Wat kunnen bezoekers zien in Kronenburgerpark?",
-        "a": "Bezoekers kunnen de Kruittoren en de overgebleven stadswal zien, een vijver met zwanen en watervogels, open gazons en volwassen bomen, en vrij rondlopende pauwen, damherten en geiten die worden ingezet voor het groenbeheer."
+        "q": "Wanneer is de kerstmarkt in het Kronenburgerpark in 2026?",
+        "a": "Op 10 t/m 13 en 17 t/m 23 december. Op 14, 15 en 16 december en van 24 t/m 27 december is er geen kerstmarkt. Kijk voor de begintijd per dag bij Winterburg."
       },
       {
-        "q": "Wat zijn de openingstijden van Kronenburgerpark?",
-        "a": "Kronenburgerpark is een openbare ruimte die altijd toegankelijk is. Het kan 24 uur per dag, het hele jaar door en gratis worden bezocht."
+        "q": "Welke ingang gebruik ik voor Winterburg?",
+        "a": "De hoofdingang ligt aan de westkant. De ingang bij de Kruittoren is alleen op avonden met avondopenstelling in gebruik van 17.00 tot 23.00 uur."
       },
       {
-        "q": "Zijn honden toegestaan in Kronenburgerpark?",
-        "a": "Ja, honden zijn toegestaan in Kronenburgerpark, maar moeten aan de lijn worden gehouden om de vrij rondlopende pauwen en andere dieren te beschermen."
+        "q": "Heb ik een kaartje nodig voor de kerstmarkt?",
+        "a": "Ja. In 2026 kost eenmalige toegang tot Winterburg € 2. Met een geldig ticket voor de schaatsbaan of een evenement is de terreintoegang al inbegrepen."
       }
     ]
   },

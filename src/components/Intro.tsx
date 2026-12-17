@@ -51,6 +51,8 @@ export default function Intro() {
         >
           <p className="text-base leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
             {tEnt('landmarks')}
+            {' '}<a className="underline" href="https://www.winterburg.nl/praktische-info/">{tEnt('schedule')}</a>
+            {' · '}<a className="underline" href="https://www.winterburg.nl/plattegrond/">{tEnt('plan')}</a>
           </p>
         </div>
 

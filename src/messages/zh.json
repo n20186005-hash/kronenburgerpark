@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Kronenburgerpark 克罗南堡公园｜奈梅亨免费历史公园与火药塔",
-    "description": "奈梅亨市中心的克罗南堡公园（Kronenburgerpark）：15 世纪火药塔 Kruittoren、池塘与保存至今的中世纪城墙。免费入园、24 小时全天开放，附停车、步行路线与游览贴士。"
+    "title": "奈梅亨克罗南堡公园 Kronenburgerpark｜入口、车站步行路线与火药塔",
+    "description": "在奈梅亨找 Kronenburg Park？从火车站步行约十分钟可到公园西侧，从老城则可在 Joris Ivensplein 过街入园。沿池塘走到火药塔，可原路折返或上坡看全景。"
   },
   "kruittorenPage": {
     "metaTitle": "Kruittoren 火药塔｜奈梅亨 15 世纪火药塔（克罗南堡公园内）",
@@ -88,7 +88,7 @@
     "visitGuide": {
       "title": "游览须知",
       "items": [
-        "公园免费向公众开放，无需购票。",
+        "日常入园散步免费，Winterburg 活动另有入场票。",
         "清晨与傍晚游客最少、光线最为柔和，适合静观。",
         "可在草坪上铺野餐垫休憩；园内允许野餐。",
         "周末与公共假日人流较密，工作日游览更为清静。"
@@ -293,7 +293,7 @@
   "hours": {
     "title": "开放时间",
     "park": "公园开放",
-    "parkTime": "每日 24 小时开放（公立公园）",
+    "parkTime": "临时封路和活动开放时间请查看入口告示。",
     "bestTime": "季节与生态观察",
     "bestTimeSpring": "春季（3–5 月）：鸟类活动活跃、水鸟进入繁殖期；林冠展叶。",
     "bestTimeSummer": "夏季（6–8 月）：绿意浓郁、白昼漫长，适宜傍晚散步。",
@@ -304,7 +304,7 @@
   "tickets": {
     "title": "入园与设施",
     "park": "公园入园",
-    "parkPrice": "完全免费，无需门票",
+    "parkPrice": "日常入园散步免费，Winterburg 活动另有入场票。",
     "parking": "停车",
     "parkingPrice": "周边街道为收费停车；附近设有停车场。",
     "guided": "科普探索",
@@ -324,11 +324,11 @@
     "lastMileTitle": "最后一英里：车站到公园",
     "accessibilityTitle": "无障碍设施",
     "fromAirport": "从机场出发",
-    "fromAirportDesc": "从史基浦机场（Schiphol）或埃因霍温机场（Eindhoven）可乘火车直达奈梅亨中央车站。",
+    "fromAirportDesc": "从史基浦机场可搭火车，从埃因霍温机场则需先乘公交车到埃因霍温中央车站。",
     "fromCenter": "从市中心出发",
-    "fromCenterDesc": "从 Grote Markt（大市场）步行约 10 分钟。公园位于 Kronenburgersingel，靠近中央车站。",
+    "fromCenterDesc": "从大广场（Grote Markt）沿 Stikke Hezelstraat 下坡，接着走 Lange Hezelstraat 到 Joris Ivensplein，再过街进公园。",
     "fromStation": "从中央车站出发",
-    "fromStationDesc": "从奈梅亨中央车站步行约 10 分钟，按指示牌前往 Kronenburgerpark。",
+    "fromStationDesc": "从奈梅亨站步行到公园边约需十分钟。与同伴会合时，建议提前约好在西侧 Kronenburgersingel 的具体碰面位置。",
     "publicTransport": "公共交通",
     "publicTransportDesc": "奈梅亨公交与火车班次频繁。公园距中央车站仅步行之遥。",
     "walking": "步行或骑行",
@@ -356,29 +356,27 @@
       }
     ],
     "lastMile": [
-      "从奈梅亨中央车站正门出站，向东步行。",
-      "沿站前广场直行，通过隧道或过街人行道，随后向右（南）转入 Kronenburgersingel 大道。",
-      "步行约 5–10 分钟的平路后，公园即在您的左侧呈现。"
+      "从奈梅亨站往市中心方向出站，来到站前广场 Stationsplein。",
+      "步行导航时，把公园西侧的 Kronenburgersingel 设为途经点。",
+      "遇到活动时，按指示牌前往活动入口。地图上的公园定位点只标出园区位置。"
     ],
     "accessibility": [
-      "从车站到公园入口的人行道宽阔平整，适合轮椅与婴儿车通行。",
-      "外部环岛步道与主要草坪均为无障碍、坚实路面。",
-      "土筑城墙及高处观景平台涉及阶梯与坡道，前往上层可能需要协助。",
-      "携带大件行李的游客，建议先使用车站行李寄存设施，再步行前往公园。"
+      "沿 Parkweg 的小径要上坡，通往 Pijkestraat 的出口有台阶。",
+      "推婴儿车或使用轮椅的游客可考虑在上坡前沿池塘折返。活动期间请先查看现场围栏和绕行提示。"
     ]
   },
   "route": {
     "title": "建议游览路线",
-    "overview": "Kronenburgerpark 很适合 1–2 小时的游览。建议清晨抵达以研究火药塔、在草坪休憩并观察池塘生物。完整环线约需 1.5–2 小时。",
+    "overview": "从 Joris Ivensplein 出发，想少走路就沿池塘走到火药塔再折返。想从高处看公园，可以继续往游乐场和 Parkweg 方向走，最后从台阶出园。",
     "steps": [
-      "抵达后观察圆形火药塔与残存城墙。",
-      "沿堤岸行走，阅读关于防御工事的历史解说。",
-      "在池塘边停留，观察水鸟及季节性的营巢鸟类。",
-      "留意自由放养的孔雀与用于管理的山羊。",
-      "沿步行小径穿过草坪与成年林冠。",
-      "继续前往附近的 Grote Markt（步行约 10 分钟）。",
-      "若傍晚造访，可在低角度光线下观察塔楼。",
-      "于长椅休息，体会遗产与生态的交叠。"
+      "从 Joris Ivensplein 过街进入公园。",
+      "沿池塘朝瀑布走。",
+      "靠右沿水边走，留意圆形的火药塔 Kruittoren。",
+      "到塔旁右转。只走短线可在这里折返。",
+      "在儿童游乐场前左转。",
+      "沿着与 Parkweg 平行的小径上坡。",
+      "到 De Roomse Voet 塔旁，回望公园全景。",
+      "走右侧台阶出园，街对面斜左方是 Pijkestraat。"
     ]
   },
   "photoSpots": {
@@ -644,8 +642,12 @@
   },
   "entity": {
     "breadcrumbLabel": "地理位置",
-    "welcome": "欢迎来到 Kronenburgerpark（克罗南堡公园）——这座 19 世纪建成的历史城市公园位于荷兰海尔德兰省奈梅亨市中心。它既是官方的正式名称，也被公认为奈梅亨核心的克罗南堡公园：环抱中世纪防御塔而建的景观绿地与池塘坐落在 Kronenburgersingel 旁，是游客游览奈梅亨老城的重要绿色枢纽。",
-    "landmarks": "到访 Kronenburgerpark（克罗南堡公园）时，游客可以轻松游览周边的历史地标与景点，包括奈梅亨老城内的圣斯德望教堂（Sint Stevenskerk）与 Grote Markt 集市广场、公园内的中世纪火药塔（Kruittoren，约 1425 年），以及步行约 10–15 分钟可达的 Valkhof 博物馆（Museum Het Valkhof）与瓦尔克霍夫公园（Valkhofpark）。",
+    "welcome": "在奈梅亨，常说的 Kronenburg Park 在地图上标作 Kronenburgerpark。坐火车来，可把公园西侧的 Kronenburgersingel 作为目的地。从老城出发，则可以从 Joris Ivensplein 广场过街入园。",
+    "schedule": "市集日期和每日时段",
+    "plan": "Winterburg 入口地图",
+    "walk": "奈梅亨旅游局步行路线",
+    "street": "沿 Lange Hezelstraat 走回大广场",
+    "landmarks": "2026 年 12 月公园圣诞市集分两段举行。主办方 Winterburg 公布的市集日期为 12 月 10 至 13 日、17 至 23 日。冬季活动持续到 27 日，24 日起已没有圣诞摊位。",
     "hierarchy": "Kronenburgerpark（克罗南堡公园）→ 奈梅亨 → 海尔德兰省 → 荷兰"
   },
   "faq": {
@@ -653,28 +655,32 @@
     "intro": "关于游览奈梅亨 Kronenburgerpark（克罗南堡公园）最常见问题的快速解答。",
     "items": [
       {
-        "q": "Kronenburgerpark 具体位于哪里？",
-        "a": "Kronenburgerpark 位于荷兰海尔德兰省奈梅亨市中心，地址为 Kronenburgersingel, 6511 AL Nijmegen，距奈梅亨中央车站步行约 10 分钟，且紧邻 Grote Markt 集市广场。"
+        "q": "从老城走来选哪个入口？",
+        "a": "沿 Lange Hezelstraat 走到 Joris Ivensplein 广场，再过街进入公园，就能接上池畔小径。"
       },
       {
-        "q": "Kronenburgerpark 免费参观吗？",
-        "a": "是的。Kronenburgerpark 是一座公立公园，全年免费向公众开放。公园没有大门，也无需门票，全天 24 小时均可进入。"
+        "q": "在地图上怎么找 Kronenburg Park？",
+        "a": "搜索“Kronenburgerpark Nijmegen”。想在公园西侧会合，可以再定位到 Kronenburgersingel。"
+      },
+      {
+        "q": "可以避开通往 Pijkestraat 的台阶吗？",
+        "a": "可以。到火药塔后沿池塘原路返回，就能避开沿 Parkweg 的上坡路和出口台阶。"
       },
       {
         "q": "Kronenburgerpark 内的 Kruittoren（火药塔）是什么？",
         "a": "Kruittoren（火药塔）是一座约 1425 年作为奈梅亨城防体系一部分而建的圆形中世纪塔楼，是公园最具代表性的建筑，已被列为荷兰国家纪念建筑（rijksmonument）。"
       },
       {
-        "q": "在 Kronenburgerpark 可以看到什么？",
-        "a": "游客可以看到 15 世纪的火药塔与幸存城墙、栖息着天鹅与水鸟的池塘、开阔草坪与高大树木，以及园内自由漫步的孔雀、黇鹿与用于植被管理的山羊。"
+        "q": "2026 年公园圣诞市集在哪几天举办？",
+        "a": "12 月 10 至 13 日和 17 至 23 日有市集。14 至 16 日及 24 至 27 日没有市集。各天开市时间请查 Winterburg 日程。"
       },
       {
-        "q": "Kronenburgerpark 的开放时间是什么？",
-        "a": "Kronenburgerpark 是全天开放的公共空间，一年四季、每天 24 小时均可免费游览。"
+        "q": "参加 Winterburg 从哪里进去？",
+        "a": "主入口在公园西侧。火药塔旁的入口只在有晚场的日子开放，时段为 17:00 至 23:00。"
       },
       {
-        "q": "Kronenburgerpark 可以带狗进入吗？",
-        "a": "可以。Kronenburgerpark 允许携带犬只，但请务必使用牵引绳，以保护园内自由活动的孔雀等野生动物。"
+        "q": "去圣诞市集需要买票吗？",
+        "a": "需要。2026 年 Winterburg 活动区单次入场费为 2 欧元。持有效的滑冰票或场内活动票已包含入场资格。"
       }
     ]
   },

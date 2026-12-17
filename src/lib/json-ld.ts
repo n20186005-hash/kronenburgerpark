@@ -1,7 +1,6 @@
 import {
   BASE_URL,
   ATTRACTION_FULL_NAME,
-  ATTRACTION_SHORT_NAME,
   CITY_NAME,
   STATE_PROVINCE,
   COUNTRY_NAME,
@@ -36,7 +35,7 @@ export function buildParkGraph(locale: string, title: string, description: strin
         '@id': `${BASE_URL}/#attraction`,
         name: ATTRACTION_FULL_NAME,
         alternateName: [
-          ATTRACTION_SHORT_NAME,
+          'Kronenburg Park',
           `${CITY_NAME} ${ATTRACTION_FULL_NAME}`,
           'Kronenburgerpark Nijmegen',
         ],
@@ -45,7 +44,6 @@ export function buildParkGraph(locale: string, title: string, description: strin
         image: [HERO_IMAGE_URL, SECOND_IMAGE_URL],
         telephone: PHONE,
         isAccessibleForFree: true,
-        openingHours: 'Mo-Su 00:00-23:59',
         priceRange: '€0',
         publicAccess: true,
         smokingAllowed: false,
@@ -77,22 +75,6 @@ export function buildParkGraph(locale: string, title: string, description: strin
           bestRating: '5',
           worstRating: '1',
         },
-        openingHoursSpecification: [
-          {
-            '@type': 'OpeningHoursSpecification',
-            dayOfWeek: [
-              'Monday',
-              'Tuesday',
-              'Wednesday',
-              'Thursday',
-              'Friday',
-              'Saturday',
-              'Sunday',
-            ],
-            opens: '00:00',
-            closes: '23:59',
-          },
-        ],
         containedInPlace: {
           '@type': 'City',
           name: CITY_NAME,

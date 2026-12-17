@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Kronenburgerpark Nijmegen | Historic Park & Kruittoren (Free Entry)",
-    "description": "Kronenburgerpark in Nijmegen: the 15th-century Kruittoren powder tower, ornamental pond and surviving medieval ramparts. Free entry, open 24 hours. Parking, walking routes and visitor tips."
+    "title": "Kronenburgerpark Nijmegen | Entrances and a walk from the station",
+    "description": "Looking for Kronenburg Park in Nijmegen? Walk from the station to Kronenburgersingel or cross from Joris Ivensplein for the pond and the Kruittoren tower."
   },
   "kruittorenPage": {
     "metaTitle": "Kruittoren Nijmegen | 15th-Century Powder Tower in Kronenburgerpark",
@@ -100,7 +100,7 @@
     "visitGuide": {
       "title": "Visitor Guidance",
       "items": [
-        "Admission is free; the park is open to the public without charge.",
+        "An ordinary park walk is free. Winterburg has separate admission tickets.",
         "Early morning and late afternoon offer the calmest light and lowest visitor density.",
         "Bring a blanket and water for a rest on the lawns; picnicking is permitted.",
         "Weekends and public holidays are busiest; weekday visits provide a quieter experience."
@@ -324,7 +324,7 @@
   "hours": {
     "title": "Opening Hours",
     "park": "Park Access",
-    "parkTime": "Open 24 hours daily (public park)",
+    "parkTime": "Check entrance signs for temporary closures and event hours.",
     "bestTime": "Seasonal & Ecological Notes",
     "bestTimeSpring": "Spring (Mar–May): Bird activity and nesting waterfowl; the canopy comes into leaf.",
     "bestTimeSummer": "Summer (Jun–Aug): Dense greenery and long daylight suitable for evening walks.",
@@ -335,7 +335,7 @@
   "tickets": {
     "title": "Admission & Facilities",
     "park": "Park Entry",
-    "parkPrice": "Free of charge, no admission fee",
+    "parkPrice": "An ordinary park walk is free. Winterburg has separate admission tickets.",
     "parking": "Parking",
     "parkingPrice": "Paid parking in the surrounding streets; parking garages nearby.",
     "guided": "Educational Exploration",
@@ -355,11 +355,11 @@
     "lastMileTitle": "The Last Mile: Station to Park",
     "accessibilityTitle": "Accessibility",
     "fromAirport": "From the Airport",
-    "fromAirportDesc": "Direct trains run from Schiphol Airport or Eindhoven Airport to Nijmegen Central Station.",
+    "fromAirportDesc": "Take the train from Schiphol. From Eindhoven Airport, take a bus to Eindhoven Centraal first.",
     "fromCenter": "From the City Centre",
-    "fromCenterDesc": "Walk about 10 minutes from the Grote Markt. The park lies on Kronenburgersingel, close to the central station.",
+    "fromCenterDesc": "From Grote Markt, walk down Stikke Hezelstraat and continue along Lange Hezelstraat to Joris Ivensplein. Cross the road into the park.",
     "fromStation": "From the Central Station",
-    "fromStationDesc": "Walk about 10 minutes from Nijmegen Central Station, following signs for Kronenburgerpark.",
+    "fromStationDesc": "Allow about ten minutes from Nijmegen station to the edge of the park. Choose a meeting point on Kronenburgersingel before setting off.",
     "publicTransport": "Public Transport",
     "publicTransportDesc": "Nijmegen has frequent bus and train connections. The park is within walking distance of the central station.",
     "walking": "Walking or Cycling",
@@ -387,29 +387,27 @@
       }
     ],
     "lastMile": [
-      "Exit Nijmegen Centraal via the main entrance and head east.",
-      "Follow the station square, cross via the underpass or the marked crossing, then turn right (south) onto Kronenburgersingel.",
-      "The park appears on your left after a flat walk of about 5–10 minutes."
+      "Take the city centre exit at Nijmegen station onto Stationsplein.",
+      "Set Kronenburgersingel on the west side of the park as a waypoint in your walking directions.",
+      "For an event, follow signs to the entrance. The park pin marks the site as a whole."
     ],
     "accessibility": [
-      "Pavements from the station to the park entrance are wide and level, suitable for wheelchairs and strollers.",
-      "The outer ring path and main lawns are step-free and firm-surfaced.",
-      "The earthen rampart and the elevated viewing areas involve steps and gradients; assistance may be required to access the upper levels.",
-      "Visitors with large luggage are advised to use the station's luggage facilities before walking to the park."
+      "The path alongside Parkweg climbs and the exit towards Pijkestraat has steps.",
+      "With a wheelchair or pushchair, consider returning along the pond before the climb. Check for temporary barriers during events."
     ]
   },
   "route": {
     "title": "Suggested Visiting Route",
-    "overview": "Kronenburgerpark is well suited to a visit of 1–2 hours. We suggest arriving in the morning to study the Kruittoren, resting on the lawns, and observing the pond life. Allow roughly 1.5–2 hours for the full circuit.",
+    "overview": "Start at Joris Ivensplein for a short walk to the pond and back. For a higher view over the park, continue past the playground towards Parkweg. This longer route ends with steps.",
     "steps": [
-      "Arrive and examine the circular Kruittoren and the surviving rampart.",
-      "Walk the embankment and read the interpretive history of the fortifications.",
-      "Pause by the pond to observe waterfowl and, in season, nesting birds.",
-      "Note the free-roaming peacocks and the grazing goats used for management.",
-      "Follow the footpaths through the lawns and mature tree canopy.",
-      "Continue to the nearby Grote Markt (about 10 minutes on foot).",
-      "If visiting in the evening, observe the tower under low light.",
-      "Rest on a bench and note the layering of heritage and ecology."
+      "Cross the road from Joris Ivensplein into the park.",
+      "Follow the pond towards the waterfall.",
+      "Keep right along the water and look for the round Kruittoren.",
+      "Turn right at the tower or retrace your steps here for the short walk.",
+      "Turn left just before the playground.",
+      "Follow the path uphill parallel to Parkweg.",
+      "Look back across the park at De Roomse Voet tower.",
+      "Take the steps on the right out of the park. Pijkestraat is diagonally opposite on the left."
     ]
   },
   "photoSpots": {
@@ -656,8 +654,12 @@
   },
   "entity": {
     "breadcrumbLabel": "Location",
-    "welcome": "Welcome to Kronenburgerpark, the historic 19th-century park at the heart of Nijmegen, Gelderland, the Netherlands. Known by its official name and recognised as the central Kronenburgerpark of the city, this scenic green space with its pond was established around the medieval defence structure on Kronenburgersingel and serves as a primary green hub for travellers exploring Nijmegen.",
-    "landmarks": "When visiting Kronenburgerpark, visitors can easily explore surrounding historical landmarks and points of interest, including St. Stephen's Church (Sint Stevenskerk) and the Grote Markt in Nijmegen's old town, the medieval Kruittoren (c. 1425) inside the park itself, and the Museum Het Valkhof with the adjoining Valkhofpark.",
+    "welcome": "If you know the name “Kronenburg Park”, look for Kronenburgerpark on the map of Nijmegen. Head for the west side on Kronenburgersingel from the station. From the old town, start at Joris Ivensplein.",
+    "schedule": "Market dates and hours",
+    "plan": "Winterburg entrance map",
+    "walk": "Into Nijmegen walking directions",
+    "street": "Walk back to Grote Markt via Lange Hezelstraat",
+    "landmarks": "Christmas market in Kronenburgerpark, December 2026. Winterburg lists market stalls on 10–13 and 17–23 December. The festival continues until 27 December, but the stalls close after the 23rd.",
     "hierarchy": "Kronenburgerpark → Nijmegen → Gelderland → Netherlands"
   },
   "faq": {
@@ -665,28 +667,32 @@
     "intro": "Quick answers to the most common questions about visiting Kronenburgerpark in Nijmegen.",
     "items": [
       {
-        "q": "Where exactly is Kronenburgerpark located?",
-        "a": "Kronenburgerpark is located along Kronenburgersingel, 6511 AL, in the centre of Nijmegen, Gelderland, the Netherlands. It is about a 10-minute walk from Nijmegen Central Station and close to the Grote Markt."
+        "q": "Where do I enter from the old town?",
+        "a": "Head for Joris Ivensplein at the end of Lange Hezelstraat. Cross into the park and pick up the path beside the pond."
       },
       {
-        "q": "Is Kronenburgerpark free to visit?",
-        "a": "Yes. Kronenburgerpark is a public park and is free to visit year-round. The park has no gates and no admission fee, and it is open 24 hours a day."
+        "q": "How do I find Kronenburg Park on a map?",
+        "a": "Search for “Kronenburgerpark Nijmegen”. Use Kronenburgersingel if you are meeting someone on the west side."
+      },
+      {
+        "q": "Can I avoid the steps towards Pijkestraat?",
+        "a": "Turn back at the Kruittoren and follow the pond to your starting point. This skips both the climb along Parkweg and the steps at the exit."
       },
       {
         "q": "What is the Kruittoren in Kronenburgerpark?",
         "a": "The Kruittoren (Powder Tower) is a circular medieval tower built around 1425 as part of Nijmegen's city fortifications. It is the park's most famous monument and is protected as a Dutch national monument (rijksmonument)."
       },
       {
-        "q": "What can visitors see at Kronenburgerpark?",
-        "a": "Visitors can see the 15th-century Kruittoren and the surviving city rampart, a pond with swans and waterfowl, open lawns and mature trees, and free-roaming peacocks, fallow deer and grazing goats."
+        "q": "When is the 2026 Christmas market in the park?",
+        "a": "The dates are 10–13 and 17–23 December. There are no market stalls on 14–16 or 24–27 December. Check Winterburg for daily start times."
       },
       {
-        "q": "What are the opening hours of Kronenburgerpark?",
-        "a": "Kronenburgerpark is a public space that is always open. It can be visited 24 hours a day, every day of the year, free of charge."
+        "q": "Which entrance should I use for Winterburg?",
+        "a": "The main entrance is on the west side. The Kruittoren entrance operates from 17:00 to 23:00 only on evenings when the festival opens late."
       },
       {
-        "q": "Are dogs allowed in Kronenburgerpark?",
-        "a": "Yes, dogs are allowed in Kronenburgerpark, but they should be kept on a lead to protect the free-roaming peacocks and other wildlife."
+        "q": "Do I need a ticket for the Christmas market?",
+        "a": "Yes. In 2026 a single entry to Winterburg costs €2. A valid skating or event ticket already includes admission to the grounds."
       }
     ]
   },
