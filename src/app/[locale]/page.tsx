@@ -1,5 +1,7 @@
 import { nearbyEditorial } from '@/lib/nearby-editorial';
-import type { Locale } from '@/i18n/routing';
+import { routing } from '@/i18n/routing';
+import { hasLocale } from 'next-intl';
+import { notFound } from 'next/navigation';
 import { nearbyDisplayName, nearbyPlaces, nearbyText } from '@/lib/nearby';
 import { getMessages, setRequestLocale } from 'next-intl/server';
 import { buildParkGraph, buildFaqPage } from '@/lib/json-ld';
@@ -37,6 +39,8 @@ export default async function HomePage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  // A missing root file can match /[locale]. The page and layout render in parallel.
+  if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
   const featuredPlaces = [
     'velorama', 'muzieum', 'hortus-nijmegen', 'fort-pannerden',
@@ -95,15 +99,15 @@ export default async function HomePage({
                         <a href={`/${locale}/nearby/${slug}`}
                           className="block rounded-xl border p-4 font-semibold underline-offset-4 hover:underline"
                           style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }}>
-                          {nearbyDisplayName(place, locale as Locale)}
-                          <span className="mt-1 block text-sm font-normal">{place.tagline[locale as Locale]}</span>
+                          {nearbyDisplayName(place, locale)}
+                          <span className="mt-1 block text-sm font-normal">{place.tagline[locale]}</span>
                         </a>
                       </li>
                     );
                   })}
                 </ul>
                 <a className="mt-5 inline-block font-semibold underline underline-offset-4" href={`/${locale}/nearby`}>
-                  {nearbyEditorial(locale as Locale).all}
+                  {nearbyEditorial(locale).all}
                 </a>
               </section>
               <MapEmbed />

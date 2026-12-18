@@ -26,6 +26,11 @@ export default {
       }
     }
     if (!needsRedirect) {
+      // Some clients request Apple icons at the root without reading the HTML.
+      if (url.pathname === '/apple-touch-icon.png' || url.pathname === '/apple-touch-icon-precomposed.png') {
+        url.pathname = '/icons/apple-touch-icon.png';
+        return env.ASSETS.fetch(new Request(url, request));
+      }
       return app.fetch(request, env, ctx);
     }
 
